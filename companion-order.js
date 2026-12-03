@@ -2,23 +2,27 @@ const companionGeoOrder=[["Esplanade", "Prairie tranquille", "Plage enchantée",
 (()=>{
  const root=document.getElementById('groups'), panel=document.getElementById('collection');
  const key='ddv15beta-'+activeProfileId+'-companionOrder';
- let mode='alpha';try{if(localStorage.getItem(key)==='geo')mode='geo'}catch{}
+ let mode='geo';try{if(localStorage.getItem(key)==='alpha')mode='alpha'}catch{}
  const closed=new Set(); const norm=s=>s.toLocaleLowerCase('fr').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const cmp=(a,b)=>a.localeCompare(b,'fr');
  const rank=(w,b)=>{let i=(companionGeoOrder[worlds.indexOf(w)]||[]).findIndex(x=>norm(x)===norm(b));return i<0?999:i};
  const label=document.createElement('label');label.style.display='block';label.style.margin='12px 0';label.append('Classement : ');
- const select=document.createElement('select');for(const [v,t] of [['alpha','Alphabétique'],['geo','Univers et biomes']]){let o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}select.value=mode;label.append(select);panel.append(label);
+ const select=document.createElement('select');for(const [v,t] of [['alpha','Alphabétique'],['geo','Univers et biomes']]){let o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}select.value=mode;label.append(select);document.querySelector('#filters .filters').append(label);
  const byId=new Map(animals.map(a=>[a.id,a]));
  function summary(title,entries,icon){const s=document.createElement('summary');s.style.cursor='pointer';s.style.padding='10px 0';s.style.fontWeight='700';if(icon!==undefined){const img=document.createElement('img');img.src=`images/world-${icon}.svg`;img.alt='';img.style.cssText='width:32px;height:32px;vertical-align:middle;margin-right:8px';s.append(img)}const n=entries.filter(a=>state.owned[a.id]).length;s.append(`${title} · ${n}/${entries.length}`);return s}
- function fold(title,entries,k,icon){const d=document.createElement('details');d.dataset.companionGeo=k;d.open=!closed.has(k);d.append(summary(title,entries,icon));d.addEventListener('toggle',()=>{if(!d.isConnected)return;if(d.open)closed.delete(k);else closed.add(k)});return d}
+ function fold(title,entries,k,icon){const d=document.createElement('details');d.dataset.companionGeo=k;d.open=!closed.has(k);d.append(summary(title,entries,icon));const progress=document.createElement('progress');progress.max=entries.length||1;progress.value=entries.filter(a=>state.owned[a.id]).length;d.append(progress);d.addEventListener('toggle',()=>{if(!d.isConnected)return;if(d.open)closed.delete(k);else closed.add(k)});return d}
  let observer;
- function arrange(){const sections=[...root.children].filter(s=>s.classList.contains('family'));if(!sections.length)return;observer.disconnect();try{
+ function arrange(){const sections=[...root.children].filter(s=>s.classList.contains('family')&&!s.hasAttribute('data-companion-geo'));if(!sections.length)return;observer.disconnect();try{
  if(mode==='alpha'){sections.sort((a,b)=>cmp(a.querySelector('[data-fold]').dataset.fold,b.querySelector('[data-fold]').dataset.fold));root.append(...sections);return}
  const buckets=new Map();for(const section of sections){const table=section.querySelector('table');if(!table)continue;for(const row of table.querySelectorAll('tbody tr')){const a=byId.get(row.querySelector('[data-owned]')?.dataset.owned);if(!a)continue;let w=buckets.get(a.world);if(!w)buckets.set(a.world,w=new Map());let b=w.get(a.biome);if(!b)w.set(a.biome,b={table,rows:[]});b.rows.push(row)}}
- if(!buckets.size)return;const fragment=document.createDocumentFragment();for(const w of worlds){const b=buckets.get(w);if(!b)continue;const all=animals.filter(a=>a.world===w);const world=fold(w,all,'w:'+w,worlds.indexOf(w));world.className='family';for(const [name,info] of [...b].sort((a,b)=>rank(w,a[0])-rank(w,b[0])||cmp(a[0],b[0]))){const entries=all.filter(a=>a.biome===name);const d=fold(name,entries,'b:'+w+'|'+name);d.style.margin='0 0 8px 8px';const scroll=document.createElement('div');scroll.className='scroll';const table=info.table.cloneNode(false);table.append(info.table.tHead.cloneNode(true));const body=document.createElement('tbody');body.append(...info.rows);table.append(body);scroll.append(table);d.append(scroll);world.append(d)}fragment.append(world)}root.replaceChildren(fragment);
+ if(!buckets.size)return;const fragment=document.createDocumentFragment();for(const w of worlds){const b=buckets.get(w);if(!b)continue;const all=animals.filter(a=>a.world===w);const world=fold(w,all,'w:'+w,worlds.indexOf(w));world.className='family geo-world';for(const [name,info] of [...b].sort((a,b)=>rank(w,a[0])-rank(w,b[0])||cmp(a[0],b[0]))){const entries=all.filter(a=>a.biome===name);const d=fold(name,entries,'b:'+w+'|'+name);d.className='geo-biome';const scroll=document.createElement('div');scroll.className='scroll';const table=info.table.cloneNode(false);table.append(info.table.tHead.cloneNode(true));const body=document.createElement('tbody');body.append(...info.rows);table.append(body);scroll.append(table);d.append(scroll);world.append(d)}fragment.append(world)}root.replaceChildren(fragment);
  }finally{observer.observe(root,{childList:true})}}
  observer=new MutationObserver(arrange);observer.observe(root,{childList:true});
  select.addEventListener('change',()=>{mode=select.value;try{localStorage.setItem(key,mode)}catch{}render();arrange()});
  for(const [id,open] of [['expand',true],['collapse',false]])document.getElementById(id).addEventListener('click',()=>{if(mode!=='geo')return;arrange();for(const d of root.querySelectorAll('[data-companion-geo]')){d.open=open;if(open)closed.delete(d.dataset.companionGeo);else closed.add(d.dataset.companionGeo)}});
+ const tabs=document.querySelectorAll('[data-companion-tab]');
+ function showTab(tab){for(const b of tabs)b.setAttribute('aria-selected',String(b.dataset.companionTab===tab));for(const [id,t] of [['collection','collection'],['groups','collection'],['availablePanel','available'],['weekPanel','week']]){const el=document.getElementById(id);el.hidden=t!==tab;if(t===tab)el.querySelector('details')?.setAttribute('open','');}document.getElementById('clock').hidden=tab!=='available';}
+ for(const b of tabs)b.addEventListener('click',()=>showTab(b.dataset.companionTab));
+ worldFold=true;worldUI();showTab('collection');
  arrange();
 })();
