@@ -24,10 +24,9 @@ const resourceWorldIndex={"Black_Passion_Lily": ["Dreamlight Valley"], "Blue_Fal
 const materialAliases={"Seaweed":"RawMaterial","Electric_Eel_Kelp": "RawMaterial"};function resCategory(id,s,group){return group==='Matériaux'?materialAliases[id]||s.stats.category:s.stats.category;}const resourceGroups={'Gemmes et minerais':['Gem','ShinyGem','Mineral'],'Fleurs':['Flower'],'Matériaux':['RawMaterial','RefinedMaterial'],'Fruits et légumes':['Fruit','Vegetables'],'Poissons et fruits de mer':['Fish','Seafood'],'Céréales et épices':['Grains','Spices'],'Autres ingrédients':['Protein','Sweets','Frozen','Meat']};
 // Keep original custom artwork where available, and never repeat identical category icons.
 function resourceGroupIcon(k,cs){
- const assets={'Fleurs':'flowers','Matériaux':'resources'};
- const names=[...new Set(cs.slice(0,2).map(c=>cats[c][1]))];
- const unique=names.filter((n,i)=>names.findIndex(m=>D.icons[m]===D.icons[n])===i);
- return `<span class="res-category-art" aria-hidden="true">${assets[k]?`<img class="res-original-art" src="art/${assets[k]}.png" alt="">`:unique.map(icon).join('')}</span>`;
+ const assets={'Fleurs':['art/flowers.png'],'Matériaux':['art/resources.png'],'Poissons et fruits de mer':['art/fish.png','Shrimp'],'Gemmes et minerais':['Diamond','Ruby'],'Fruits et légumes':['Apple','Carrot'],'Céréales et épices':['Wheat','Basil'],'Autres ingrédients':['Egg','Milk']};
+ const sources=(assets[k]||[]).map(id=>id.startsWith('art/')?id:D.images['ressources/'+id]).filter(Boolean);
+ return `<span class="res-category-art" aria-hidden="true">${[...new Set(sources)].map(src=>`<img class="res-original-art" src="${esc(src)}" alt="">`).join('')}</span>`;
 }
 let resourceMode=false,resGroup=null,resLimit=40,resFilterOpen=false;
 const resDefaults=()=>({q:'',cat:'',world:'',biome:'',method:'',ripples:'',weather:'',hours:'',event:'',status:'all',favorite:false,sort:'name'});

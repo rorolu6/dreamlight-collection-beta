@@ -64,3 +64,46 @@ html.ddv-gourmand #resourcePanel .res-universe-panel{margin:8px 0;padding:8px 16
 html.ddv-gourmand #resWorldPanel>summary{min-height:36px;font-weight:700;display:flex;align-items:center;gap:6px;padding-top:4px;padding-bottom:4px}
 html.ddv-gourmand #resWorldCount{font-weight:600;color:var(--accent)}
 #resourcePanel button.tile[data-rgroup] .res-progress-count{align-self:center;white-space:nowrap}
+
+
+/* 09.7: actual category artwork; daily dashboard isolated from collection UI. */
+#resourcePanel button.tile[data-rgroup]{grid-template-rows:80px minmax(2.6em,1fr) 9px auto;min-height:200px}
+#resourcePanel button.tile[data-rgroup] .res-category-art{height:80px;gap:8px;display:flex!important;flex-direction:row!important}
+#resourcePanel button.tile[data-rgroup] .res-original-art{width:76px;height:76px;max-width:45%;object-fit:contain;display:block;flex:none;margin:0}
+#resourcePanel button.tile[data-rgroup] .res-original-art:only-child{max-width:100%}
+#dailyDashboard{margin-top:16px;padding:12px 16px}
+#dailyDashboard .daily-heading{text-align:center;margin:0 0 12px}
+#dailyDashboard .daily-heading h2{font-family:Marcellus,Georgia,serif;font-size:clamp(23px,3vw,32px);font-weight:400;margin:3px 0}
+#dailyDashboard .daily-heading p{margin:4px 0}
+#dailyDashboard .daily-progress{padding:10px 0;margin-bottom:8px}
+#dailyDashboard .daily-progress>div{display:flex;justify-content:space-between;gap:8px}
+#dailyDashboard .daily-progress progress{margin:6px 0}
+#dailyDashboard details{border:1px solid var(--border,#9876D555);border-radius:12px;margin:8px 0;padding:8px 12px}
+#dailyDashboard summary{display:flex;align-items:center;gap:8px;min-height:40px;list-style:none;position:relative;padding-right:25px;cursor:pointer;font-weight:700}
+#dailyDashboard summary::-webkit-details-marker{display:none}
+#dailyDashboard summary::marker{content:''}
+#dailyDashboard summary::after{content:'';position:absolute;right:4px;top:50%;width:12px;height:12px;box-sizing:border-box;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:translateY(-65%) rotate(45deg)}
+#dailyDashboard details[open]>summary::after{transform:translateY(-25%) rotate(225deg)}
+#dailyDashboard summary img{width:32px;height:32px;object-fit:contain;flex:none}
+#dailyDashboard summary small{margin-left:auto;color:var(--accent);font-weight:600;white-space:nowrap}
+#dailyDashboard .daily-content{padding-top:6px;display:grid;gap:8px}
+#dailyDashboard .daily-row{display:flex;align-items:center;gap:10px;min-width:0;padding:7px;border-radius:10px;border:1px solid var(--border,#9876D533)}
+#dailyDashboard .daily-rare{border-color:#C9A768;box-shadow:inset 0 0 0 1px #C9A76855}
+#dailyDashboard .daily-star{color:#D4AA59}
+#dailyDashboard .daily-portrait{padding:0;background:transparent;border:0;flex:none;width:54px;height:54px;min-height:0}
+#dailyDashboard .daily-portrait img{width:100%;height:100%;object-fit:contain;display:block}
+#dailyDashboard .daily-info{display:grid;gap:3px;flex:1;min-width:0;overflow-wrap:anywhere}
+#dailyDashboard .daily-info small{color:var(--accent);font-size:.82rem}
+#dailyDashboard .daily-info progress{height:6px}
+#dailyDashboard input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:#9876D5;margin:0}
+#dailyDashboard .daily-check{display:flex;align-items:center;gap:8px;min-height:32px;margin:4px 0}
+#dailyDashboard .daily-check:has(input:checked)>span{text-decoration:line-through;opacity:.7}
+#dailyDashboard .daily-villager{border:1px solid var(--border,#9876D533);border-radius:10px;padding:8px}
+#dailyDashboard .daily-villager .daily-row{border:0;padding:0 0 5px}
+#dailyDashboard .daily-actions{display:grid;gap:4px}
+#dailyDashboard .daily-gifts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:38px}
+#dailyDashboard .daily-gifts>span{margin-right:auto}
+#dailyDashboard .daily-gifts button{min-width:36px;min-height:34px;padding:3px 8px}
+#dailyDashboard .daily-meal-times{margin-left:28px}
+#dailyTaskSettings{display:block;width:100%;box-sizing:border-box;resize:vertical;font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--border,#9876D555);border-radius:8px;padding:10px;margin:8px 0}
+@media(min-width:850px){#dailyDashboard details[data-daily-panel="companions"] .daily-content,#dailyDashboard details[data-daily-panel="villagers"] .daily-content{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,3 +1,17 @@
+window.ddvVillagerSpans=(()=>{
+ const minute=t=>{let m=t.match(/(\d+):(\d+)\s*(AM|PM)/i);return m?(Number(m[1])%12+(m[3].toUpperCase()==='PM'?12:0))*60+Number(m[2]):null};
+ const kind=t=>/working.*Restaurant/i.test(t)?(/Tiana/i.test(t)?'tiana':'remy'):/restaurant/i.test(t)?'eat':/Scrooge/i.test(t)?'shop':/Exhibition/i.test(t)?'exhibit':/Wandering/i.test(t)?'walk':/Inside.*home/i.test(t)?'home':'unknown';
+ const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ const spans=(v,day)=>{let n=v.name_en,changes=[];const add=(a,b,k)=>{changes.push([a*60,k],[b*60,'walk'])};
+ if(n==='Cheshire Cat')return [[0,1440,'home']];if(n==='Scrooge McDuck')return [[0,1440,'shop']];
+ if(['Captain Jack Sparrow','Megara','Milo'].includes(n)){let h=n==='Megara'?18:20;return [[0,h*60,'unknown'],[h*60,(h+2)*60,'eat'],[(h+2)*60,1440,'unknown']]}
+ if(n==='Gaston'){add(3,7,'home');add(day===0?12:7,day===0?14:9,'eat');add(19,21,'eat')}
+ else if(n==='Rapunzel'){add(2,6,'home');add(8,10,'eat');add(day===6?18:16,day===6?20:18,'eat');add(22,24,'shop')}
+ else if(n==='Peter Pan'){if(day===0||day===1){add(10,12,'eat');add(12,14,'shop');add(14,16,'eat')}else if([2,3,6].includes(day)){add(10,12,'shop');add(12,14,'eat');add(14,16,'shop')}else{add(12,14,'shop');add(14,16,'eat');add(16,18,'shop')}add(20,24,'home')}
+ else{let g=v.schedule_groups?.find(g=>!g.label_en||g.label_en.includes(days[day]));if(!g?.rows?.length)return [[0,1440,'unknown']];changes=g.rows.map(r=>[minute(r[1]),kind(r[2])]).filter(r=>r[0]!==null)}
+ let map=new Map([[0,'walk'],...changes]);let a=[...map].filter(r=>r[0]<1440).sort((a,b)=>a[0]-b[0]);return a.map((r,i)=>[r[0],a[i+1]?.[0]??1440,r[1]]).filter(r=>r[1]>r[0]);};
+ return spans;
+})();
 window.mountVillagers=function(root,config){
  if(root._vLiveTimer)clearInterval(root._vLiveTimer);
  const D=window.VILLAGERS||[], {worlds,key,read,write}=config, esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), roles=['Jardinage','Pêche','Extraction','Cueillette','Minage',...(worlds.includes('Île de l’Éternité')?['Courbage temporel']:[]),...(worlds.includes('Vallon des contes')?['Capture d’anigamis']:[])];
@@ -11,18 +25,8 @@ window.mountVillagers=function(root,config){
  const isOwned=(v,s,i)=>i===0?get(v).level>0:(get(v).styles||[]).includes(s.id);
  const styleCount=v=>v.styles.filter((s,i)=>s.status!=='upcoming'&&isOwned(v,s,i)).length;
  const activities={walk:['Promenade ou visite de sa maison','#92C5A3','#214B32'],eat:['Chez Rémy ou Palais de Tiana','#F3D785','#654B16'],shop:['Boutique de Picsou','#287CA5','#FFFFFF'],home:['Dans sa maison','#6354A4','#FFFFFF'],exhibit:['Grande Exposition','#E5A1CC','#422440'],remy:['Travaille chez Rémy','#F3D785','#654B16'],tiana:['Travaille au Palais de Tiana','#F3D785','#654B16'],unknown:['Horaire inconnu','#ECEDEF','#50545C']};
- const minute=t=>{let m=t.match(/(\d+):(\d+)\s*(AM|PM)/i);return m?(Number(m[1])%12+(m[3].toUpperCase()==='PM'?12:0))*60+Number(m[2]):null};
  const hh=m=>`${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
- const kind=t=>/working.*Restaurant/i.test(t)?(/Tiana/i.test(t)?'tiana':'remy'):/restaurant/i.test(t)?'eat':/Scrooge/i.test(t)?'shop':/Exhibition/i.test(t)?'exhibit':/Wandering/i.test(t)?'walk':/Inside.*home/i.test(t)?'home':'unknown';
- const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
- const spans=(v,day)=>{let n=v.name_en,changes=[];const add=(a,b,k)=>{changes.push([a*60,k],[b*60,'walk'])};
- if(n==='Cheshire Cat')return [[0,1440,'home']];if(n==='Scrooge McDuck')return [[0,1440,'shop']];
- if(['Captain Jack Sparrow','Megara','Milo'].includes(n)){let h=n==='Megara'?18:20;return [[0,h*60,'unknown'],[h*60,(h+2)*60,'eat'],[(h+2)*60,1440,'unknown']]}
- if(n==='Gaston'){add(3,7,'home');add(day===0?12:7,day===0?14:9,'eat');add(19,21,'eat')}
- else if(n==='Rapunzel'){add(2,6,'home');add(8,10,'eat');add(day===6?18:16,day===6?20:18,'eat');add(22,24,'shop')}
- else if(n==='Peter Pan'){if(day===0||day===1){add(10,12,'eat');add(12,14,'shop');add(14,16,'eat')}else if([2,3,6].includes(day)){add(10,12,'shop');add(12,14,'eat');add(14,16,'shop')}else{add(12,14,'shop');add(14,16,'eat');add(16,18,'shop')}add(20,24,'home')}
- else{let g=v.schedule_groups?.find(g=>!g.label_en||g.label_en.includes(days[day]));if(!g?.rows?.length)return [[0,1440,'unknown']];changes=g.rows.map(r=>[minute(r[1]),kind(r[2])]).filter(r=>r[0]!==null)}
- let map=new Map([[0,'walk'],...changes]);let a=[...map].filter(r=>r[0]<1440).sort((a,b)=>a[0]-b[0]);return a.map((r,i)=>[r[0],a[i+1]?.[0]??1440,r[1]]).filter(r=>r[1]>r[0]);};
+ const spans=window.ddvVillagerSpans;
  const current=(v,now=new Date())=>spans(v,now.getDay()).find(r=>r[0]<=now.getHours()*60+now.getMinutes()&&r[1]>now.getHours()*60+now.getMinutes())||[0,1440,'unknown'];
  const pill=k=>`<span class="v-activity" style="background:${activities[k][1]};color:${activities[k][2]}">${activities[k][0]}</span>`;
  let scheduleKind='', simulatedMinute=null;
