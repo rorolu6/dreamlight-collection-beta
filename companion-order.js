@@ -22,7 +22,7 @@ const companionGeoOrder=[["Esplanade", "Prairie tranquille", "Plage enchantée",
  for(const [id,open] of [['expand',true],['collapse',false]])document.getElementById(id).addEventListener('click',()=>{if(mode!=='geo')return;arrange();for(const d of root.querySelectorAll('[data-companion-geo]')){d.open=open;if(open)closed.delete(d.dataset.companionGeo);else closed.add(d.dataset.companionGeo)}});
  const tabs=document.querySelectorAll('[data-companion-tab]');
  function showTab(tab){for(const b of tabs)b.setAttribute('aria-selected',String(b.dataset.companionTab===tab));for(const [id,t] of [['collection','collection'],['groups','collection'],['availablePanel','available'],['weekPanel','week']]){const el=document.getElementById(id);el.hidden=t!==tab;if(t===tab)el.querySelector('details')?.setAttribute('open','');}document.getElementById('clock').hidden=tab!=='available';}
- for(const b of tabs)b.addEventListener('click',()=>showTab(b.dataset.companionTab));
+ for(const b of tabs)b.addEventListener('click',()=>{if(b.getAttribute('aria-selected')!=='true'){worldFold=true;worldUI();}showTab(b.dataset.companionTab)});
  const notice=document.getElementById('storage');
  const cleanNotice=()=>{if(notice.textContent.startsWith('Progression enregistrée sur cet appareil'))notice.textContent='';};
  new MutationObserver(cleanNotice).observe(notice,{childList:true,characterData:true,subtree:true});cleanNotice();
