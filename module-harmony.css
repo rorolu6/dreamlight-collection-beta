@@ -48,3 +48,19 @@ html.ddv-crafting main > header + .panel progress::-webkit-progress-value {backg
 html.ddv-crafting main > header + .panel progress::-moz-progress-bar {background:linear-gradient(90deg,#9876D5,#E5A1CC);border-radius:12px}
 html.ddv-crafting main > header + .panel #extraBar::-webkit-progress-value {background:linear-gradient(90deg,#C69A50,#F4D59A)}
 html.ddv-crafting main > header + .panel #extraBar::-moz-progress-bar {background:linear-gradient(90deg,#C69A50,#F4D59A)}
+
+/* 09.6 — resource portal only, stable rows and original artwork */
+#resourcePanel button.tile[data-rgroup]{display:grid;grid-template-rows:64px minmax(3em,1fr) 9px auto;align-content:stretch;justify-items:center;gap:8px;min-height:190px;text-align:center}
+#resourcePanel button.tile[data-rgroup] .res-category-art{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;width:100%;height:64px}
+#resourcePanel button.tile[data-rgroup] .res-category-art .ico{display:inline-flex;flex:none;width:44px;height:44px;margin:0}
+#resourcePanel button.tile[data-rgroup] .res-original-art{width:64px;height:64px;object-fit:contain;display:block;margin:0}
+#resourcePanel button.tile[data-rgroup] h2{align-self:center;margin:0;line-height:1.2}
+#resourcePanel button.tile[data-rgroup] .bar{margin:0;width:100%}
+.v-module [data-v-place]>summary{min-height:38px;display:flex;align-items:center;gap:8px}
+.v-module [data-v-place]>.v-grid{margin-top:12px}
+.v-module .v-place-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+
+html.ddv-gourmand #resourcePanel .res-universe-panel{margin:8px 0;padding:8px 16px}
+html.ddv-gourmand #resWorldPanel>summary{min-height:36px;font-weight:700;display:flex;align-items:center;gap:6px;padding-top:4px;padding-bottom:4px}
+html.ddv-gourmand #resWorldCount{font-weight:600;color:var(--accent)}
+#resourcePanel button.tile[data-rgroup] .res-progress-count{align-self:center;white-space:nowrap}
