@@ -164,3 +164,9 @@ html.ddv-gourmand .bar{border:0;padding:0;box-shadow:none;overflow:hidden;-webki
 html.ddv-gourmand .bar>i{border:0;box-shadow:none;border-radius:0}
 html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-bar,html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-value{border-radius:0}
 html.ddv-crafting main>header+.panel progress[value]::-moz-progress-bar{border-radius:0}
+
+/* 09.7.3.4 — consistent drawer chevrons */
+#drawer .navrow .subtoggle{display:grid;place-items:center;flex:0 0 42px;min-width:42px;padding:0;box-sizing:border-box}
+#drawer .subtoggle .drawer-chevron{display:block;width:12px;height:12px;box-sizing:border-box;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg)}
+#drawer .subtoggle[aria-expanded="true"] .drawer-chevron{transform:translateY(3px) rotate(225deg)}
+#drawer .subtoggle:focus-visible{outline:2px solid #F4D59A;outline-offset:2px}
