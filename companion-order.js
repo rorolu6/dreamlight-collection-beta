@@ -23,9 +23,9 @@ const companionGeoOrder=[["Esplanade", "Prairie tranquille", "Plage enchantée",
  const tabs=document.querySelectorAll('[data-companion-tab]');
  function showTab(tab){for(const b of tabs)b.setAttribute('aria-selected',String(b.dataset.companionTab===tab));for(const [id,t] of [['collection','collection'],['groups','collection'],['availablePanel','available'],['weekPanel','week']]){const el=document.getElementById(id);el.hidden=t!==tab;if(t===tab)el.querySelector('details')?.setAttribute('open','');}document.getElementById('clock').hidden=tab!=='available';}
  for(const b of tabs)b.addEventListener('click',()=>showTab(b.dataset.companionTab));
- const storageNotice=document.getElementById('storage');
- const cleanStorageNotice=()=>{if(storageNotice.textContent.startsWith('Progression enregistrée sur cet appareil'))storageNotice.textContent='';};
- new MutationObserver(cleanStorageNotice).observe(storageNotice,{childList:true,characterData:true,subtree:true});cleanStorageNotice();
+ const notice=document.getElementById('storage');
+ const cleanNotice=()=>{if(notice.textContent.startsWith('Progression enregistrée sur cet appareil'))notice.textContent='';};
+ new MutationObserver(cleanNotice).observe(notice,{childList:true,characterData:true,subtree:true});cleanNotice();
  worldFold=true;worldUI();showTab('collection');
  arrange();
 })();
