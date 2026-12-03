@@ -1,0 +1,5 @@
+Diagnostic indépendant — aucune écriture dans les données de l'application.
+Extraire le ZIP à la racine du dépôt beta. Commit et push.
+Dans GitHub > Actions > Diagnostic Voies des étoiles > Run workflow.
+Ouvrir l'exécution et télécharger l'artifact starpath-probe-report, même en cas d'échec.
+Le rapport teste l'API, les pages, les titres et les liens candidats. Il ne valide pas encore l'extraction des missions. Aucun calendrier automatique ni permission d'écriture.
