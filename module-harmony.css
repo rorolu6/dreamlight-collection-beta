@@ -118,3 +118,36 @@ html.ddv-gourmand #resWorldCount{font-weight:600;color:var(--accent)}
 #ddvScrollTop[hidden] {display:none!important}
 body.dark #ddvScrollTop,html.ddv-gourmand body:not(.light) #ddvScrollTop,html.ddv-crafting body:not(.light) #ddvScrollTop {background:#39304f;border-color:#d8b778;color:#f4d59a}
 #ddvScrollTop:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+
+/* 09.7.2 — uniform category cards and universe panels */
+#resourcePanel button.tile[data-rgroup]{grid-template-columns:minmax(0,1fr);grid-template-rows:88px minmax(2.6em,1fr) 9px auto;min-height:200px;align-items:center;justify-items:stretch}
+#resourcePanel button.tile[data-rgroup] .res-category-art{height:88px;width:100%;justify-content:center}
+#resourcePanel button.tile[data-rgroup] .res-original-art{width:88px;height:88px;max-width:100%;object-fit:contain;display:block}
+#resourcePanel button.tile[data-rgroup] h2,#resourcePanel button.tile[data-rgroup] .res-progress-count{text-align:center}
+#resourcePanel button.tile[data-rgroup] .bar{width:100%;min-width:0;justify-self:stretch;align-self:center}
+#resCards.resource-world-catalog{display:block;min-width:0}
+#resCards .resource-world-tools{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+#resCards .resource-world{margin:0 0 12px;padding:10px 12px;min-width:0}
+#resCards .resource-world>summary{display:flex;align-items:center;gap:10px;min-height:44px;padding-top:4px;padding-bottom:4px;font-size:1.05rem;font-weight:700}
+#resCards .resource-world>summary img{width:42px;height:42px;object-fit:contain;flex:none}
+#resCards .resource-world-title{flex:1;min-width:0;overflow-wrap:anywhere}
+#resCards .resource-world-count{font-size:.88rem;white-space:nowrap;color:var(--accent);font-weight:600}
+#resCards .resource-world-bar{width:100%;margin:7px 0 0;height:7px}
+#resCards .resource-world-body{margin-top:12px;min-width:0}
+#resCards .resource-world-body.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px}
+#resCards .resource-world-body.list{display:grid;gap:8px}
+@media(max-width:480px){#resCards .resource-world>summary{font-size:1rem;gap:6px}#resCards .resource-world>summary img{width:34px;height:34px}#resourcePanel button.tile[data-rgroup]{min-height:174px;grid-template-rows:68px minmax(2.6em,1fr) 9px auto}#resourcePanel button.tile[data-rgroup] .res-category-art,#resourcePanel button.tile[data-rgroup] .res-original-art{height:68px}#resourcePanel button.tile[data-rgroup] .res-original-art{width:68px}}
+
+/* 09.7.3 — theme control only; no palette or catalog layout changes. */
+.ddv-theme-legacy{display:none!important}
+#ddvThemeSwitch{display:inline-flex;align-items:center;justify-content:center;gap:3px;padding:3px;border:1px solid var(--border,#D9C6EB);border-radius:999px;background:var(--panel,#fff);flex:none;vertical-align:middle;white-space:nowrap;box-sizing:border-box}
+#ddvThemeSwitch button{display:inline-grid;place-items:center;width:34px;height:34px;min-width:34px;min-height:34px;padding:5px;margin:0;border:1.5px solid transparent;border-radius:50%;background:transparent;color:var(--accent,#76549D);box-shadow:none;line-height:1;cursor:pointer}
+#ddvThemeSwitch button svg{width:21px;height:21px;display:block}
+#ddvThemeSwitch button[aria-pressed=true]{border-color:#C49B51;color:#94702E;background:#F9EBCB}
+#ddvThemeSwitch.is-dark button[aria-pressed=true]{border-color:#F4D59A;color:#F4D59A;background:#604881}
+#ddvThemeSwitch button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+html.ddv-crafting main>header>#ddvThemeSwitch{position:absolute;right:0;top:0}
+html.ddv-crafting main>header:has(#ddvThemeSwitch){padding-right:86px;padding-left:86px}
+@media(max-width:480px){#ddvThemeSwitch{gap:1px;padding:2px}#ddvThemeSwitch button{width:30px;height:30px;min-width:30px;min-height:30px;padding:4px}#ddvThemeSwitch button svg{width:19px;height:19px}}
+
+.subnav .validated-subicon{width:26px;height:26px;object-fit:contain;vertical-align:middle;margin-right:6px;flex:none}
