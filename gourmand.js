@@ -60,13 +60,37 @@ function resFilters(){let a=resEligible().filter(([id,s])=>resourceGroups[resGro
 const geoGroups=new Set(['Gemmes et minerais','Fleurs']);
 const openResourceWorlds=new Set();
 function resourceWorldSections(rows,f){return Object.keys(worlds).filter(w=>resSelected(f.world).includes(w)).map(w=>[w,rows.filter(([id,r])=>resourceInWorld(id,r,f,w))]).filter(([,rs])=>rs.length);}
+function resourceBiomeSections(rows,f,w){
+ const groups=new Map();
+ const generalPlaces=new Set(['Partout','Tous les biomes','Tous les lieux']);
+ for(const row of rows){
+  const [id,r]=row, labels=new Set();
+  for(const l of r.loc||[]){
+   if((f.method&&(l.method_fr||frMethod(l.method_original))!==f.method)||(f.ripples&&!resRipples(l).includes(f.ripples))||(f.weather&&resWeather(l)!==f.weather)||(f.hours&&resHours(l)!==f.hours))continue;
+   const places=resPlaces(l);
+   for(const p of places){
+    if(!placeMatches(p,id,w))continue;
+    const general=generalPlaces.has(p);
+    if(f.biome&&p!==f.biome&&!(general&&geoGroups.has(resGroup)&&placeMatches(f.biome,id,w)))continue;
+    labels.add(general?(f.biome||'Tous les biomes'):p===worlds[w]?'Sans biome précis':p);
+   }
+  }
+  if(!labels.size)labels.add('Autres lieux / obtentions');
+  for(const label of labels){if(!groups.has(label))groups.set(label,[]);groups.get(label).push(row)}
+ }
+ const order=Object.keys(placeWorld);
+ return [...groups].sort(([a],[b])=>{const rank=p=>order.includes(p)?order.indexOf(p):10000;return rank(a)-rank(b)||a.localeCompare(b,'fr')});
+}
+function resourceBiomeMarkup(rows,f,w,card){
+ return resourceBiomeSections(rows,f,w).map(([label,rs])=>`<section class="resource-biome-section"><h3 class="resource-biome-title"><span aria-hidden="true">✧</span><span>${esc(label)}</span><span class="resource-biome-rule" aria-hidden="true"></span></h3><div class="resource-world-body ${resourceState.view}">${rs.map(card).join('')}</div></section>`).join('');
+}
 function resourceWorldMarkup(rows,f,card){
  const groups=resourceWorldSections(rows,f);
  if(!groups.length)return '<p>Aucune ressource correspondante.</p>';
  return `<div class="resource-world-tools"><button type="button" data-res-fold="open">Tout déplier</button><button type="button" data-res-fold="close">Tout replier</button></div>`+groups.map(([w,rs])=>{
  const key=resGroup+'|'+w, n=rs.filter(([id])=>resourceState.done.includes(id)).length, i=Object.keys(worlds).indexOf(w);
  const sorted=geoGroups.has(resGroup)&&resGroup==='Gemmes et minerais'?rs.slice().sort((a,b)=>{const base=x=>D.resources[x[0].replace(/^Shiny_/,'')]?.name||x[1].name;return base(a).localeCompare(base(b),'fr')||Number(a[0].startsWith('Shiny_'))-Number(b[0].startsWith('Shiny_'))}):rs;
- return `<details class="panel resource-world" data-res-world-fold="${esc(key)}" ${openResourceWorlds.has(key)?'open':''}><summary><img src="images/world-${i}.svg" alt=""><span class="resource-world-title">${esc(worlds[w])}</span><span class="resource-world-count">${n} / ${rs.length}</span></summary><div class="bar resource-world-bar" role="progressbar" aria-label="Ressources découvertes" aria-valuemin="0" aria-valuemax="${rs.length}" aria-valuenow="${n}"><i style="width:${100*n/rs.length}%"></i></div><div class="resource-world-body ${resourceState.view}">${sorted.map(card).join('')}</div></details>`;
+ return `<details class="panel resource-world" data-res-world-fold="${esc(key)}" ${openResourceWorlds.has(key)?'open':''}><summary><img src="images/world-${i}.svg" alt=""><span class="resource-world-title">${esc(worlds[w])}</span><span class="resource-world-count">${n} / ${rs.length}</span></summary><div class="bar resource-world-bar" role="progressbar" aria-label="Ressources découvertes" aria-valuemin="0" aria-valuemax="${rs.length}" aria-valuenow="${n}"><i style="width:${100*n/rs.length}%"></i></div>${resourceBiomeMarkup(sorted,f,w,card)}</details>`;
  }).join('');
 }
 // Capture native toggle state before rerendering (checkbox/favorite/filter changes).
@@ -82,8 +106,8 @@ function resourceHeader(group){
   const art=document.createElement('div');art.className='resource-header-art';art.innerHTML=resourceGroupIcon(group,resourceGroups[group]);header.insertBefore(art,ornament);
  }
  title.textContent=group||'Mes ressources';
- const descriptions={'Fleurs':'Pétales, bouquets et autres trésors floraux de ma vallée','Gemmes et minerais':'Les trésors scintillants de mes univers','Matériaux':'Les ressources pour toutes mes créations','Fruits et légumes':'Les récoltes de mes univers','Poissons et fruits de mer':'Les trésors de mes eaux','Céréales et épices':'Les saveurs de mes univers','Autres ingrédients':'Les petits secrets de mes recettes'};
- subtitle.textContent=group?descriptions[group]:'Les petits trésors de ma vallée';
+ subtitle.textContent=group?'':'Les petits trésors de ma vallée';
+ subtitle.hidden=Boolean(group);
 }
 function openResources(group){rememberResourceWorlds();resourceMode=true;resGroup=Object.hasOwn(resourceGroups,group)?group:null;resLimit=40;resFilterOpen=false;$('resourcePanel').innerHTML='';$('resourcePanel').hidden=false;$('portal').hidden=true;$('catalog').hidden=true;resourceHeader(resGroup);$('home').textContent='✦ Mes ressources';renderResources()}
 function leaveResources(){resourceHeader(null);resourceMode=false;$('resourcePanel').hidden=true;document.querySelector('header h1').textContent='Mon carnet gourmand';document.querySelector('header h1+div').textContent='Chaque recette a sa petite magie';$('home').textContent='✦ Accueil gourmand'}
