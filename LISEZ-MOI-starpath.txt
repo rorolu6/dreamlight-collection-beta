@@ -1,0 +1,2 @@
+09.8.1 — intégration de test
+Extraire à la racine du dépôt bêta (base 09.7.3.9). Deux fichiers remplacés : index.html et shell.js. Nouveau dossier starpath. Les noms provisoires restent signalés. Les sauvegardes utilisent une nouvelle clé par identifiant de partie, incluse dans les exports. Les progressions du prototype autonome ne sont pas transférées. Ne pas supprimer les autres fichiers.
