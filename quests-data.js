@@ -1,4 +1,3 @@
-/* Catalogue des quêtes — identifiants et ordre des objectifs conservés. */
 window.DDV_QUESTS = [
   {
     "id": "story-welcome-to-dreamlight-valley",
@@ -189,9 +188,7 @@ window.DDV_QUESTS = [
       "Préparer un plat de deux étoiles ou plus",
       "Offrir le plat à Merlin"
     ],
-    "requires": [
-      "Un nouvel enchantement"
-    ],
+    "requires": [],
     "manual": [
       "Débloquer la Plage enchantée"
     ],
@@ -201,7 +198,10 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": false
+    "unknown": false,
+    "rewards": [
+      "360 points d’amitié"
+    ]
   },
   {
     "id": "friendship-merlin-crystal-mystery",
@@ -217,18 +217,17 @@ window.DDV_QUESTS = [
       "Montrer le résultat à Merlin",
       "Offrir l’éclat à un villageois"
     ],
-    "requires": [
-      "Une leçon de frustration"
-    ],
+    "requires": [],
     "manual": [
       "Débloquer la Forêt du courage",
-      "Terminer Perdu dans le bosquet ténébreux (Kristoff)"
+      "Avoir progressé avec Donald (seuil exact non documenté)"
     ],
     "world": "Vallée",
     "category": "Quêtes amitié",
     "villager": "Merlin",
     "characters": [
-      "Merlin"
+      "Merlin",
+      "Donald"
     ],
     "unknown": false,
     "quantities": [
@@ -250,6 +249,9 @@ window.DDV_QUESTS = [
       "Éclat nocturne purifié",
       null,
       null
+    ],
+    "rewards": [
+      "540 points d’amitié"
     ]
   },
   {
@@ -264,9 +266,7 @@ window.DDV_QUESTS = [
       "Arroser 3 petits groupes de champignons",
       "Parler à Merlin"
     ],
-    "requires": [
-      "Mystère du cristal"
-    ],
+    "requires": [],
     "manual": [
       "Débloquer le Bayou de la Confiance"
     ],
@@ -314,9 +314,7 @@ window.DDV_QUESTS = [
       "Arroser un grand groupe de champignons",
       "Parler à Merlin"
     ],
-    "requires": [
-      "Une expérience ténébreuse"
-    ],
+    "requires": [],
     "manual": [],
     "world": "Vallée",
     "category": "Quêtes amitié",
@@ -352,7 +350,8 @@ window.DDV_QUESTS = [
     ],
     "rewards": [
       "Amélioration de l’arrosoir : grands champignons",
-      "Chapeau de sorcier de Merlin"
+      "Chapeau de sorcier de Merlin",
+      "900 points d’amitié"
     ]
   },
   {
