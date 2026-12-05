@@ -6,7 +6,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/abigail-the-goose.png",
-    "source": "https://dreamlightvalleywiki.com/Abigail_the_Goose"
+    "source": "https://dreamlightvalleywiki.com/Abigail_the_Goose",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-amelia-the-goose",
@@ -15,7 +19,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/amelia-the-goose.png",
-    "source": "https://dreamlightvalleywiki.com/Amelia_the_Goose"
+    "source": "https://dreamlightvalleywiki.com/Amelia_the_Goose",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-baby-pegasus",
@@ -24,7 +32,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/baby-pegasus.png",
-    "source": "https://dreamlightvalleywiki.com/Baby_Pegasus"
+    "source": "https://dreamlightvalleywiki.com/Baby_Pegasus",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bb-8",
@@ -33,7 +45,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "remarquables",
     "image": "art/companions-exclusive/bb-8.png",
-    "source": "https://dreamlightvalleywiki.com/BB-8"
+    "source": "https://dreamlightvalleywiki.com/BB-8",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-dinah",
@@ -42,7 +58,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/dinah.png",
-    "source": "https://dreamlightvalleywiki.com/Dinah"
+    "source": "https://dreamlightvalleywiki.com/Dinah",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-fantasia-broomstick",
@@ -51,7 +71,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/fantasia-broomstick.png",
-    "source": "https://dreamlightvalleywiki.com/Fantasia_Broomstick"
+    "source": "https://dreamlightvalleywiki.com/Fantasia_Broomstick",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-figaro",
@@ -60,7 +84,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/figaro.png",
-    "source": "https://dreamlightvalleywiki.com/Figaro"
+    "source": "https://dreamlightvalleywiki.com/Figaro",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-heihei",
@@ -69,7 +97,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/heihei.png",
-    "source": "https://dreamlightvalleywiki.com/Heihei"
+    "source": "https://dreamlightvalleywiki.com/Heihei",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-lucifer",
@@ -78,7 +110,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/lucifer.png",
-    "source": "https://dreamlightvalleywiki.com/Lucifer"
+    "source": "https://dreamlightvalleywiki.com/Lucifer",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-lucky",
@@ -87,7 +123,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/lucky.png",
-    "source": "https://dreamlightvalleywiki.com/Lucky"
+    "source": "https://dreamlightvalleywiki.com/Lucky",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-magic-carpet",
@@ -96,7 +136,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/magic-carpet.png",
-    "source": "https://dreamlightvalleywiki.com/Magic_Carpet"
+    "source": "https://dreamlightvalleywiki.com/Magic_Carpet",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-maleficent-s-raven",
@@ -105,7 +149,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "remarquables",
     "image": "art/companions-exclusive/maleficent-s-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Maleficent%27s_Raven"
+    "source": "https://dreamlightvalleywiki.com/Maleficent%27s_Raven",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-max",
@@ -114,7 +162,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/max.png",
-    "source": "https://dreamlightvalleywiki.com/Max"
+    "source": "https://dreamlightvalleywiki.com/Max",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-meeko",
@@ -123,7 +175,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/meeko.png",
-    "source": "https://dreamlightvalleywiki.com/Meeko"
+    "source": "https://dreamlightvalleywiki.com/Meeko",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-mochi",
@@ -132,7 +188,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/mochi.png",
-    "source": "https://dreamlightvalleywiki.com/Mochi"
+    "source": "https://dreamlightvalleywiki.com/Mochi",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-nana",
@@ -141,7 +201,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/nana.png",
-    "source": "https://dreamlightvalleywiki.com/Nana"
+    "source": "https://dreamlightvalleywiki.com/Nana",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-percy",
@@ -150,7 +214,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/percy.png",
-    "source": "https://dreamlightvalleywiki.com/Percy"
+    "source": "https://dreamlightvalleywiki.com/Percy",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pluto",
@@ -159,7 +227,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/pluto.png",
-    "source": "https://dreamlightvalleywiki.com/Pluto"
+    "source": "https://dreamlightvalleywiki.com/Pluto",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-pua",
@@ -168,7 +240,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/pua.png",
-    "source": "https://dreamlightvalleywiki.com/Pua"
+    "source": "https://dreamlightvalleywiki.com/Pua",
+    "methods": [
+      "quetes"
+    ],
+    "obtention": "Quête d’amitié de Vaiana au niveau 8 : retrouver Pua."
   },
   {
     "id": "exclusive-r2-d2",
@@ -177,7 +253,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/r2-d2.png",
-    "source": "https://dreamlightvalleywiki.com/R2-D2"
+    "source": "https://dreamlightvalleywiki.com/R2-D2",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-rajah",
@@ -186,7 +266,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/rajah.png",
-    "source": "https://dreamlightvalleywiki.com/Rajah"
+    "source": "https://dreamlightvalleywiki.com/Rajah",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-the-footstool",
@@ -195,7 +279,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/the-footstool.png",
-    "source": "https://dreamlightvalleywiki.com/The_Footstool"
+    "source": "https://dreamlightvalleywiki.com/The_Footstool",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-zero",
@@ -204,7 +292,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "remarquables",
     "image": "art/companions-exclusive/zero.png",
-    "source": "https://dreamlightvalleywiki.com/Zero"
+    "source": "https://dreamlightvalleywiki.com/Zero",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-dory",
@@ -213,7 +305,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "aventure",
     "image": "art/companions-exclusive/dory.png",
-    "source": "https://dreamlightvalleywiki.com/Dory"
+    "source": "https://dreamlightvalleywiki.com/Dory",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Conditions précises à confirmer."
   },
   {
     "id": "exclusive-flounder",
@@ -222,7 +318,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "aventure",
     "image": "art/companions-exclusive/flounder.png",
-    "source": "https://dreamlightvalleywiki.com/Flounder"
+    "source": "https://dreamlightvalleywiki.com/Flounder",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-sebastian",
@@ -231,7 +331,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "aventure",
     "image": "art/companions-exclusive/sebastian.png",
-    "source": "https://dreamlightvalleywiki.com/Sebastian"
+    "source": "https://dreamlightvalleywiki.com/Sebastian",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-professor-mouffette",
@@ -240,7 +344,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "quetes",
     "image": "art/companions-exclusive/professor-mouffette.png",
-    "source": "https://dreamlightvalleywiki.com/Professor_Mouffette"
+    "source": "https://dreamlightvalleywiki.com/Professor_Mouffette",
+    "methods": [
+      "quetes"
+    ],
+    "obtention": "Récompense de quête ; intitulé à confirmer."
   },
   {
     "id": "exclusive-rainbow-fox",
@@ -249,7 +357,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "quetes",
     "image": "art/companions-exclusive/rainbow-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Rainbow_Fox"
+    "source": "https://dreamlightvalleywiki.com/Rainbow_Fox",
+    "methods": [
+      "quetes"
+    ],
+    "obtention": "Récompense de quête ; intitulé à confirmer."
   },
   {
     "id": "exclusive-scary-squirrel",
@@ -258,7 +370,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "quetes",
     "image": "art/companions-exclusive/scary-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Scary_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Scary_Squirrel",
+    "methods": [
+      "quetes"
+    ],
+    "obtention": "Récompense de quête ; intitulé à confirmer."
   },
   {
     "id": "exclusive-scholarly-fox",
@@ -267,7 +383,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "quetes",
     "image": "art/companions-exclusive/scholarly-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Scholarly_Fox"
+    "source": "https://dreamlightvalleywiki.com/Scholarly_Fox",
+    "methods": [
+      "quetes"
+    ],
+    "obtention": "Récompense de quête ; intitulé à confirmer."
   },
   {
     "id": "exclusive-ancient-robot",
@@ -276,7 +396,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "artisanat",
     "image": "art/companions-exclusive/ancient-robot.png",
-    "source": "https://dreamlightvalleywiki.com/Ancient_Robot"
+    "source": "https://dreamlightvalleywiki.com/Ancient_Robot",
+    "methods": [
+      "artisanat"
+    ],
+    "obtention": "Fabrication à une station d’artisanat."
   },
   {
     "id": "exclusive-anxiety-squirrel",
@@ -285,7 +409,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/anxiety-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Anxiety_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Anxiety_Squirrel",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-blooming-puppy",
@@ -294,7 +422,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/blooming-puppy.png",
-    "source": "https://dreamlightvalleywiki.com/Blooming_Puppy"
+    "source": "https://dreamlightvalleywiki.com/Blooming_Puppy",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-blue-spring-rabbit",
@@ -303,7 +435,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/blue-spring-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Spring_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Blue_Spring_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-butterfly-companion",
@@ -312,7 +448,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/butterfly-companion.png",
-    "source": "https://dreamlightvalleywiki.com/Butterfly_Companion"
+    "source": "https://dreamlightvalleywiki.com/Butterfly_Companion",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-calico-kitten",
@@ -321,7 +461,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/calico-kitten.png",
-    "source": "https://dreamlightvalleywiki.com/Calico_Kitten"
+    "source": "https://dreamlightvalleywiki.com/Calico_Kitten",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-choco-crocodile",
@@ -330,7 +474,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/choco-crocodile.png",
-    "source": "https://dreamlightvalleywiki.com/Choco_Crocodile"
+    "source": "https://dreamlightvalleywiki.com/Choco_Crocodile",
+    "methods": [
+      "autres"
+    ],
+    "obtention": "Récompense promotionnelle de lancement ; disponibilité actuelle à confirmer."
   },
   {
     "id": "exclusive-dapper-crocodile",
@@ -339,7 +487,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/dapper-crocodile.png",
-    "source": "https://dreamlightvalleywiki.com/Dapper_Crocodile"
+    "source": "https://dreamlightvalleywiki.com/Dapper_Crocodile",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-deep-dark-secret-goose",
@@ -348,7 +500,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/deep-dark-secret-goose.png",
-    "source": "https://dreamlightvalleywiki.com/Deep_Dark_Secret_Goose"
+    "source": "https://dreamlightvalleywiki.com/Deep_Dark_Secret_Goose",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-embarrassment-turtle",
@@ -357,7 +513,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/embarrassment-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Embarrassment_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Embarrassment_Turtle",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-ennui-raven",
@@ -366,7 +526,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/ennui-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Ennui_Raven"
+    "source": "https://dreamlightvalleywiki.com/Ennui_Raven",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-envy-rabbit",
@@ -375,7 +539,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/envy-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Envy_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Envy_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-festive-fox",
@@ -384,7 +552,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/festive-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Festive_Fox"
+    "source": "https://dreamlightvalleywiki.com/Festive_Fox",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-festive-pegasus",
@@ -393,7 +565,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/festive-pegasus.png",
-    "source": "https://dreamlightvalleywiki.com/Festive_Pegasus"
+    "source": "https://dreamlightvalleywiki.com/Festive_Pegasus",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-fiery-raven",
@@ -402,7 +578,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/fiery-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Fiery_Raven"
+    "source": "https://dreamlightvalleywiki.com/Fiery_Raven",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-frosty-rabbit",
@@ -411,7 +591,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/frosty-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Frosty_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Frosty_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-gentle-rabbit",
@@ -420,7 +604,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/gentle-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Gentle_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Gentle_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-hermit-garden-turtle",
@@ -429,7 +617,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/hermit-garden-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Hermit_Garden_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Hermit_Garden_Turtle",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-honey-bunny",
@@ -438,7 +630,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "evenements",
     "image": "art/companions-exclusive/honey-bunny.png",
-    "source": "https://dreamlightvalleywiki.com/Honey_Bunny"
+    "source": "https://dreamlightvalleywiki.com/Honey_Bunny",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-incredisquirrel",
@@ -447,7 +643,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/incredisquirrel.png",
-    "source": "https://dreamlightvalleywiki.com/IncrediSquirrel"
+    "source": "https://dreamlightvalleywiki.com/IncrediSquirrel",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-jester-monkey",
@@ -456,7 +656,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/jester-monkey.png",
-    "source": "https://dreamlightvalleywiki.com/Jester_Monkey"
+    "source": "https://dreamlightvalleywiki.com/Jester_Monkey",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-lieutenant-monkey",
@@ -465,7 +669,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "evenements",
     "image": "art/companions-exclusive/lieutenant-monkey.png",
-    "source": "https://dreamlightvalleywiki.com/Lieutenant_Monkey"
+    "source": "https://dreamlightvalleywiki.com/Lieutenant_Monkey",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-magical-squirrel",
@@ -474,7 +682,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/magical-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Magical_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Magical_Squirrel",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-mystical-phoenix",
@@ -483,7 +695,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/mystical-phoenix.png",
-    "source": "https://dreamlightvalleywiki.com/Mystical_Phoenix"
+    "source": "https://dreamlightvalleywiki.com/Mystical_Phoenix",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-nostalgia-capybara",
@@ -492,7 +708,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/nostalgia-capybara.png",
-    "source": "https://dreamlightvalleywiki.com/Nostalgia_Capybara"
+    "source": "https://dreamlightvalleywiki.com/Nostalgia_Capybara",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-peppy-popcorn-squirrel",
@@ -501,7 +721,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/peppy-popcorn-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Peppy_Popcorn_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Peppy_Popcorn_Squirrel",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-pink-baby-pegasus",
@@ -510,7 +734,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/pink-baby-pegasus.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Baby_Pegasus"
+    "source": "https://dreamlightvalleywiki.com/Pink_Baby_Pegasus",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-pink-spring-rabbit",
@@ -519,7 +747,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/pink-spring-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Spring_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Pink_Spring_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-pirate-crocodile",
@@ -528,7 +760,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/pirate-crocodile.png",
-    "source": "https://dreamlightvalleywiki.com/Pirate_Crocodile"
+    "source": "https://dreamlightvalleywiki.com/Pirate_Crocodile",
+    "methods": [
+      "twitch"
+    ],
+    "obtention": "Twitch Drops du 21 au 28 octobre 2026 : 90 minutes de visionnage éligible. Campagne terminée."
   },
   {
     "id": "exclusive-pirate-monkey",
@@ -537,7 +773,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/pirate-monkey.png",
-    "source": "https://dreamlightvalleywiki.com/Pirate_Monkey"
+    "source": "https://dreamlightvalleywiki.com/Pirate_Monkey",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-pirate-parrot",
@@ -546,7 +786,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/pirate-parrot.png",
-    "source": "https://dreamlightvalleywiki.com/Pirate_Parrot"
+    "source": "https://dreamlightvalleywiki.com/Pirate_Parrot",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-purple-fiery-raven",
@@ -555,7 +799,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/purple-fiery-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Purple_Fiery_Raven"
+    "source": "https://dreamlightvalleywiki.com/Purple_Fiery_Raven",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-relaxing-capybara",
@@ -564,7 +812,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/relaxing-capybara.png",
-    "source": "https://dreamlightvalleywiki.com/Relaxing_Capybara"
+    "source": "https://dreamlightvalleywiki.com/Relaxing_Capybara",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-rock-and-roll-fox",
@@ -573,7 +825,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/rock-and-roll-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Rock_and_Roll_Fox"
+    "source": "https://dreamlightvalleywiki.com/Rock_and_Roll_Fox",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-rock-star-turtle",
@@ -582,7 +838,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/rock-star-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Rock_Star_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Rock_Star_Turtle",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-rosy-cloud-turtle",
@@ -591,7 +851,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/rosy-cloud-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Rosy_Cloud_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Rosy_Cloud_Turtle",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-sakura-blossom-dragon",
@@ -600,7 +864,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/sakura-blossom-dragon.png",
-    "source": "https://dreamlightvalleywiki.com/Sakura_Blossom_Dragon"
+    "source": "https://dreamlightvalleywiki.com/Sakura_Blossom_Dragon",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-snowy-raccoon",
@@ -609,7 +877,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/snowy-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Snowy_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Snowy_Raccoon",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-wind-up-raccoon",
@@ -618,7 +890,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/wind-up-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Wind-Up_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Wind-Up_Raccoon",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
   },
   {
     "id": "exclusive-yellow-spring-rabbit",
@@ -627,7 +903,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "evenements",
     "image": "art/companions-exclusive/yellow-spring-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Yellow_Spring_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Yellow_Spring_Rabbit",
+    "methods": [
+      "evenements"
+    ],
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
   },
   {
     "id": "exclusive-lion-cub-fox",
@@ -636,7 +916,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/lion-cub-fox.png",
-    "source": "https://dreamlightvalleywiki.com/%22Lion%22_Cub_Fox"
+    "source": "https://dreamlightvalleywiki.com/%22Lion%22_Cub_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-anger-raccoon",
@@ -645,7 +929,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/anger-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Anger_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Anger_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-baby-bat",
@@ -654,7 +942,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/baby-bat.png",
-    "source": "https://dreamlightvalleywiki.com/Baby_Bat"
+    "source": "https://dreamlightvalleywiki.com/Baby_Bat",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-baby-lynx",
@@ -663,7 +955,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/baby-lynx.png",
-    "source": "https://dreamlightvalleywiki.com/Baby_Lynx"
+    "source": "https://dreamlightvalleywiki.com/Baby_Lynx",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bambee",
@@ -672,7 +968,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/bambee.png",
-    "source": "https://dreamlightvalleywiki.com/BamBee"
+    "source": "https://dreamlightvalleywiki.com/BamBee",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bee-a-good-witch",
@@ -681,7 +981,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/bee-a-good-witch.png",
-    "source": "https://dreamlightvalleywiki.com/Bee_a_Good_Witch"
+    "source": "https://dreamlightvalleywiki.com/Bee_a_Good_Witch",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bee-an-evil-witch",
@@ -690,7 +994,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/bee-an-evil-witch.png",
-    "source": "https://dreamlightvalleywiki.com/Bee_an_Evil_Witch"
+    "source": "https://dreamlightvalleywiki.com/Bee_an_Evil_Witch",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-crocodile",
@@ -699,7 +1007,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-crocodile.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Crocodile"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Crocodile",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-fox",
@@ -708,7 +1020,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Fox"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-rabbit",
@@ -717,7 +1033,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Rabbit",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-raccoon",
@@ -726,7 +1046,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-raven",
@@ -735,7 +1059,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Raven"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Raven",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-squirrel",
@@ -744,7 +1072,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Squirrel",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-sunbird",
@@ -753,7 +1085,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-sunbird.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Sunbird"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Sunbird",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-blue-whimsical-turtle",
@@ -762,7 +1098,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/blue-whimsical-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Blue_Whimsical_Turtle",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-botanical-pegasus",
@@ -771,7 +1111,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/botanical-pegasus.png",
-    "source": "https://dreamlightvalleywiki.com/Botanical_Pegasus"
+    "source": "https://dreamlightvalleywiki.com/Botanical_Pegasus",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bountiful-croc",
@@ -780,7 +1124,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/bountiful-croc.png",
-    "source": "https://dreamlightvalleywiki.com/Bountiful_Croc"
+    "source": "https://dreamlightvalleywiki.com/Bountiful_Croc",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-bread-and-butterfly",
@@ -789,7 +1137,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/bread-and-butterfly.png",
-    "source": "https://dreamlightvalleywiki.com/Bread_and_Butterfly"
+    "source": "https://dreamlightvalleywiki.com/Bread_and_Butterfly",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-busy-bee-hedgehog",
@@ -798,7 +1150,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/busy-bee-hedgehog.png",
-    "source": "https://dreamlightvalleywiki.com/Busy_Bee_Hedgehog"
+    "source": "https://dreamlightvalleywiki.com/Busy_Bee_Hedgehog",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-celestial-sea-turtle",
@@ -807,7 +1163,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/celestial-sea-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Celestial_Sea_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Celestial_Sea_Turtle",
+    "methods": [
+      "editions"
+    ],
+    "obtention": "Pack fondateur — édition Deluxe."
   },
   {
     "id": "exclusive-corgi-puppy",
@@ -816,7 +1176,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/corgi-puppy.png",
-    "source": "https://dreamlightvalleywiki.com/Corgi_Puppy"
+    "source": "https://dreamlightvalleywiki.com/Corgi_Puppy",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-dancing-lion-fox",
@@ -825,7 +1189,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/dancing-lion-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Dancing_Lion_Fox"
+    "source": "https://dreamlightvalleywiki.com/Dancing_Lion_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-disgust-raccoon",
@@ -834,7 +1202,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/disgust-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Disgust_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Disgust_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-fear-raccoon",
@@ -843,7 +1215,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/fear-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Fear_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Fear_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-fennec-fox",
@@ -852,7 +1228,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/fennec-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Fennec_Fox"
+    "source": "https://dreamlightvalleywiki.com/Fennec_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-flowery-capybara",
@@ -861,7 +1241,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/flowery-capybara.png",
-    "source": "https://dreamlightvalleywiki.com/Flowery_Capybara"
+    "source": "https://dreamlightvalleywiki.com/Flowery_Capybara",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-ghostly-zero-fox",
@@ -870,7 +1254,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/ghostly-zero-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Ghostly_%22Zero%22_Fox"
+    "source": "https://dreamlightvalleywiki.com/Ghostly_%22Zero%22_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-gingerbread-rabbit",
@@ -879,7 +1267,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/gingerbread-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Gingerbread_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Gingerbread_Rabbit",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-good-good-good-puppy",
@@ -888,7 +1280,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/good-good-good-puppy.png",
-    "source": "https://dreamlightvalleywiki.com/Good,_Good,_Good_Puppy"
+    "source": "https://dreamlightvalleywiki.com/Good,_Good,_Good_Puppy",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-green-lovebird",
@@ -897,7 +1293,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/green-lovebird.png",
-    "source": "https://dreamlightvalleywiki.com/Green_Lovebird"
+    "source": "https://dreamlightvalleywiki.com/Green_Lovebird",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-grizzly-bear-cub",
@@ -906,7 +1306,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/grizzly-bear-cub.png",
-    "source": "https://dreamlightvalleywiki.com/Grizzly_Bear_Cub"
+    "source": "https://dreamlightvalleywiki.com/Grizzly_Bear_Cub",
+    "methods": [
+      "inconnu"
+    ],
+    "obtention": "Offre payante limitée ; disponibilité et mode exact à confirmer."
   },
   {
     "id": "exclusive-husky-puppy",
@@ -915,7 +1319,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/husky-puppy.png",
-    "source": "https://dreamlightvalleywiki.com/Husky_Puppy"
+    "source": "https://dreamlightvalleywiki.com/Husky_Puppy",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-jester-skunk",
@@ -924,7 +1332,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/jester-skunk.png",
-    "source": "https://dreamlightvalleywiki.com/Jester_Skunk"
+    "source": "https://dreamlightvalleywiki.com/Jester_Skunk",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-joy-raccoon",
@@ -933,7 +1345,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/joy-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Joy_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Joy_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-knightly-dragon",
@@ -942,7 +1358,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/knightly-dragon.png",
-    "source": "https://dreamlightvalleywiki.com/Knightly_Dragon"
+    "source": "https://dreamlightvalleywiki.com/Knightly_Dragon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-mini-reindeer",
@@ -951,7 +1371,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/mini-reindeer.png",
-    "source": "https://dreamlightvalleywiki.com/Mini_Reindeer"
+    "source": "https://dreamlightvalleywiki.com/Mini_Reindeer",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-crochet-pig",
@@ -960,7 +1384,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/pink-crochet-pig.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Crochet_Pig"
+    "source": "https://dreamlightvalleywiki.com/Pink_Crochet_Pig",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-lovebird",
@@ -969,7 +1397,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-lovebird.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Lovebird"
+    "source": "https://dreamlightvalleywiki.com/Pink_Lovebird",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-crocodile",
@@ -978,7 +1410,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-crocodile.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Crocodile"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Crocodile",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-fox",
@@ -987,7 +1423,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Fox"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-rabbit",
@@ -996,7 +1436,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-rabbit.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Rabbit"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Rabbit",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-raccoon",
@@ -1005,7 +1449,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-raven",
@@ -1014,7 +1462,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-raven.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Raven"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Raven",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-squirrel",
@@ -1023,7 +1475,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-squirrel.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Squirrel"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Squirrel",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-sunbird",
@@ -1032,7 +1488,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-sunbird.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Sunbird"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Sunbird",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pink-whimsical-turtle",
@@ -1041,7 +1501,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pink-whimsical-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Pink_Whimsical_Turtle",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-polar-bear-cub",
@@ -1050,7 +1514,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/polar-bear-cub.png",
-    "source": "https://dreamlightvalleywiki.com/Polar_Bear_Cub"
+    "source": "https://dreamlightvalleywiki.com/Polar_Bear_Cub",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-pooh-adorable-loungefly-harness-fox",
@@ -1059,7 +1527,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/pooh-adorable-loungefly-harness-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Pooh_Adorable_Loungefly_Harness_Fox"
+    "source": "https://dreamlightvalleywiki.com/Pooh_Adorable_Loungefly_Harness_Fox",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-red-riding-hood-wolf",
@@ -1068,7 +1540,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/red-riding-hood-wolf.png",
-    "source": "https://dreamlightvalleywiki.com/Red_Riding_Hood_Wolf"
+    "source": "https://dreamlightvalleywiki.com/Red_Riding_Hood_Wolf",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-regal-fox",
@@ -1077,7 +1553,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/regal-fox.png",
-    "source": "https://dreamlightvalleywiki.com/Regal_Fox"
+    "source": "https://dreamlightvalleywiki.com/Regal_Fox",
+    "methods": [
+      "editions"
+    ],
+    "obtention": "Pack fondateur — édition Ultimate."
   },
   {
     "id": "exclusive-robo-capybara",
@@ -1086,7 +1566,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/robo-capybara.png",
-    "source": "https://dreamlightvalleywiki.com/Robo_Capybara"
+    "source": "https://dreamlightvalleywiki.com/Robo_Capybara",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-sadness-raccoon",
@@ -1095,7 +1579,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/sadness-raccoon.png",
-    "source": "https://dreamlightvalleywiki.com/Sadness_Raccoon"
+    "source": "https://dreamlightvalleywiki.com/Sadness_Raccoon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-sailing-skipper-dachshund",
@@ -1104,7 +1592,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/sailing-skipper-dachshund.png",
-    "source": "https://dreamlightvalleywiki.com/Sailing_Skipper_Dachshund"
+    "source": "https://dreamlightvalleywiki.com/Sailing_Skipper_Dachshund",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-scholarly-baby-dragon",
@@ -1113,7 +1605,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/scholarly-baby-dragon.png",
-    "source": "https://dreamlightvalleywiki.com/Scholarly_Baby_Dragon"
+    "source": "https://dreamlightvalleywiki.com/Scholarly_Baby_Dragon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-scholarly-owl",
@@ -1122,7 +1618,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/scholarly-owl.png",
-    "source": "https://dreamlightvalleywiki.com/Scholarly_Owl"
+    "source": "https://dreamlightvalleywiki.com/Scholarly_Owl",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-scottish-fold-cat",
@@ -1131,7 +1631,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/scottish-fold-cat.png",
-    "source": "https://dreamlightvalleywiki.com/Scottish_Fold_Cat"
+    "source": "https://dreamlightvalleywiki.com/Scottish_Fold_Cat",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-shiba-inu",
@@ -1140,7 +1644,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/shiba-inu.png",
-    "source": "https://dreamlightvalleywiki.com/Shiba_Inu"
+    "source": "https://dreamlightvalleywiki.com/Shiba_Inu",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-star-command-cat",
@@ -1149,7 +1657,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/star-command-cat.png",
-    "source": "https://dreamlightvalleywiki.com/Star_Command_Cat"
+    "source": "https://dreamlightvalleywiki.com/Star_Command_Cat",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-tart-turtle",
@@ -1158,7 +1670,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/tart-turtle.png",
-    "source": "https://dreamlightvalleywiki.com/Tart_Turtle"
+    "source": "https://dreamlightvalleywiki.com/Tart_Turtle",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-tea-party-monkey",
@@ -1167,7 +1683,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/tea-party-monkey.png",
-    "source": "https://dreamlightvalleywiki.com/Tea_Party_Monkey"
+    "source": "https://dreamlightvalleywiki.com/Tea_Party_Monkey",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-tiger-cub",
@@ -1176,7 +1696,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/tiger-cub.png",
-    "source": "https://dreamlightvalleywiki.com/Tiger_Cub"
+    "source": "https://dreamlightvalleywiki.com/Tiger_Cub",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-tinker-bell-capybara",
@@ -1185,7 +1709,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/tinker-bell-capybara.png",
-    "source": "https://dreamlightvalleywiki.com/Tinker_Bell_Capybara"
+    "source": "https://dreamlightvalleywiki.com/Tinker_Bell_Capybara",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-train-conductor-dragon",
@@ -1194,7 +1722,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/train-conductor-dragon.png",
-    "source": "https://dreamlightvalleywiki.com/Train_Conductor_Dragon"
+    "source": "https://dreamlightvalleywiki.com/Train_Conductor_Dragon",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-tremendous-turkey",
@@ -1203,7 +1735,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/tremendous-turkey.png",
-    "source": "https://dreamlightvalleywiki.com/Tremendous_Turkey"
+    "source": "https://dreamlightvalleywiki.com/Tremendous_Turkey",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-winter-fairy-unicorn",
@@ -1212,7 +1748,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/winter-fairy-unicorn.png",
-    "source": "https://dreamlightvalleywiki.com/Winter_Fairy_Unicorn"
+    "source": "https://dreamlightvalleywiki.com/Winter_Fairy_Unicorn",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-witching-owl",
@@ -1221,7 +1761,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/witching-owl.png",
-    "source": "https://dreamlightvalleywiki.com/Witching_Owl"
+    "source": "https://dreamlightvalleywiki.com/Witching_Owl",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-witchy-kitty",
@@ -1230,7 +1774,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/witchy-kitty.png",
-    "source": "https://dreamlightvalleywiki.com/Witchy_Kitty"
+    "source": "https://dreamlightvalleywiki.com/Witchy_Kitty",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-wolf-cub",
@@ -1239,7 +1787,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "a_verifier",
     "category": "premium",
     "image": "art/companions-exclusive/wolf-cub.png",
-    "source": "https://dreamlightvalleywiki.com/Wolf_Cub"
+    "source": "https://dreamlightvalleywiki.com/Wolf_Cub",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   },
   {
     "id": "exclusive-yeehaw-goose",
@@ -1248,6 +1800,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/yeehaw-goose.png",
-    "source": "https://dreamlightvalleywiki.com/Yeehaw_Goose"
+    "source": "https://dreamlightvalleywiki.com/Yeehaw_Goose",
+    "methods": [
+      "premium"
+    ],
+    "obtention": "Achat dans la boutique premium, selon les rotations."
   }
 ];
