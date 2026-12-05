@@ -392,7 +392,7 @@ window.DDV_QUESTS = [
     "name": "Secrets et plans",
     "level": null,
     "steps": [
-      "Ramasser les notes de Merlin près de l’étang au nord du Bayou",
+      "Ramasser les notes de Merlin juste au sud du petit étang situé au nord du Bayou de la Confiance",
       "Remettre les notes à Merlin",
       "Attendre le lendemain",
       "Observer Ursula et Mère Gothel au Bayou",
@@ -411,7 +411,27 @@ window.DDV_QUESTS = [
       "Ursula",
       "Mère Gothel"
     ],
-    "unknown": true
+    "unknown": true,
+    "rewards": [
+      "10 points d’amitié",
+      "200 Dreamlight"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "friendship-merlin-timeless-treasures",
@@ -582,14 +602,17 @@ window.DDV_QUESTS = [
     "world": "Vallée",
     "villager": "Merlin",
     "steps": [
-      "Ramasser la poignée dorée",
+      "Ramasser la poignée dorée dans l’est de la Prairie tranquille",
       "Montrer la poignée à Merlin",
       "Prendre des photos avec trois villageois différents",
       "Offrir leur cadeau favori à deux villageois",
       "Avoir une discussion quotidienne avec deux villageois",
       "Revoir Merlin",
       "Réunir 500 Dreamlight",
-      "Placer Mini-Casita dans la Vallée"
+      "Placer Mini-Casita dans la Vallée",
+      "Remettre les 500 Dreamlight à Merlin",
+      "Accueillir Mirabel",
+      "Parler à Mirabel"
     ],
     "requires": [],
     "manual": [
@@ -606,10 +629,28 @@ window.DDV_QUESTS = [
       2,
       2,
       null,
-      500
+      500,
+      null,
+      null,
+      null,
+      null
     ],
     "rewards": [
+      "500 points d’amitié",
       "Déblocage de Mirabel et de Mini-Casita"
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   },
   {
@@ -625,13 +666,15 @@ window.DDV_QUESTS = [
       "Repérer l’arbre marqué d’une citrouille dans les Terres oubliées",
       "Déposer les quatre poupées dans l’arbre",
       "Accueillir Jack Skellington",
-      "Installer sa maison (5 000 pièces étoile)",
-      "Parler à Jack"
+      "Placer sa maison puis payer sa construction (5 000 pièces étoile)",
+      "Parler à Jack",
+      "Parler à Jack après son arrivée, avant la construction de sa maison"
     ],
     "requires": [],
     "manual": [
       "Avoir trouvé une poupée russe",
-      "Accéder aux Terres oubliées"
+      "Accéder aux Terres oubliées",
+      "Avoir terminé la quête de la Marraine la bonne fée dans laquelle les miracles prennent du temps (intitulé français à confirmer)"
     ],
     "characters": [
       "Merlin"
@@ -644,10 +687,24 @@ window.DDV_QUESTS = [
       null,
       4,
       null,
-      5000
+      5000,
+      null,
+      null
     ],
     "rewards": [
+      "500 points d’amitié",
       "Déblocage de Jack Skellington"
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   },
   {
@@ -659,10 +716,12 @@ window.DDV_QUESTS = [
     "steps": [
       "Récupérer l’orbe de l’Unité au Château ténébreux",
       "Placer l’orbe dans le pilier de l’île du Crâne",
-      "Disposer les sept piliers sur leurs symboles : Amitié, Confiance, Soin, Souvenir, Amour, Courage, Pouvoir",
+      "En mode mobilier, placer les sept piliers restaurés sur leurs symboles. Depuis le radeau, dans le sens horaire : Amitié, Confiance, Soin, Souvenir, Amour, Courage, Pouvoir.",
       "Faire le point avec Merlin"
     ],
-    "requires": [],
+    "requires": [
+      "Le Château ténébreux"
+    ],
     "manual": [
       "Avoir accès au Château ténébreux et récupéré l’orbe de l’Unité"
     ],
@@ -673,7 +732,17 @@ window.DDV_QUESTS = [
     "quantities": [
       null,
       null,
-      7
+      7,
+      null
+    ],
+    "rewards": [
+      "500 points d’amitié"
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
     ]
   },
   {
@@ -686,13 +755,15 @@ window.DDV_QUESTS = [
       "Apporter un hanneton nocturne à Merlin",
       "Recruter Timon et Pumbaa",
       "Retrouver les trois personnages dans la bibliothèque",
-      "Élaborer un plan avec Timon et Pumbaa"
+      "Élaborer un plan avec Timon et Pumbaa",
+      "Parler à Merlin dans la bibliothèque"
     ],
     "requires": [],
     "manual": [
       "Timon — niveau 9",
       "Pumbaa — niveau 10",
-      "Avoir terminé leurs quêtes de niveau 7, dont Terre à terre"
+      "Avoir terminé leurs quêtes de niveau 7, dont Terre à terre",
+      "Avoir ramassé un hanneton nocturne"
     ],
     "characters": [
       "Merlin",
@@ -700,8 +771,20 @@ window.DDV_QUESTS = [
       "Pumbaa"
     ],
     "unknown": true,
-    "rewards": [
-      "Accès à L’infestation, partie 1"
+    "rewards": [],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   },
   {
@@ -715,7 +798,7 @@ window.DDV_QUESTS = [
       "Réunir 32 hannetons nocturnes",
       "Réunir 14 méga hannetons nocturnes",
       "Réunir une reine des hannetons nocturnes",
-      "Remettre les insectes à Merlin",
+      "Remettre la reine des hannetons nocturnes à Merlin",
       "Installer le buffet de hannetons neutralisés",
       "Prendre une photo",
       "Parler à Timon et Pumbaa"
@@ -724,7 +807,7 @@ window.DDV_QUESTS = [
       "Un mystère grouillant et effrayant"
     ],
     "manual": [
-      "Avoir terminé les quêtes de l’infestation de Timon et Pumbaa"
+      "Avoir éliminé les hannetons du Château ténébreux pendant la troisième partie de l’infestation et être revenu dans la Vallée (sans attendre la fin de la quête)"
     ],
     "characters": [
       "Merlin",
@@ -736,17 +819,23 @@ window.DDV_QUESTS = [
       null,
       32,
       14,
-      1
+      1,
+      null,
+      null,
+      null,
+      null
     ],
     "resources": [
       null,
       "Hanneton nocturne",
       "Méga hanneton nocturne",
-      "Reine des hannetons nocturnes"
+      "Reine des hannetons nocturnes",
+      null,
+      null,
+      null,
+      null
     ],
-    "rewards": [
-      "Récompenses de niveau 10 de Timon et Pumbaa"
-    ]
+    "rewards": []
   },
   {
     "id": "friendship-merlin-flying-festival",
@@ -777,7 +866,7 @@ window.DDV_QUESTS = [
     "villager": "Merlin",
     "steps": [
       "Présenter à Merlin la lettre du Tisserand des royaumes ou le fil de Dreamlight",
-      "Chercher la porte fissurée au rez-de-chaussée du Château des rêves",
+      "Chercher la porte mystérieuse à gauche de l’entrée du Château des rêves",
       "Photographier la porte",
       "Montrer la photo à Merlin"
     ],
@@ -788,7 +877,19 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": true
+    "unknown": true,
+    "quantities": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "story-merlin-making-miracles",
