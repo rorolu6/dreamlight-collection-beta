@@ -6,9 +6,20 @@ window.DDV_QUESTS = [
     "world": "Vallée",
     "villager": "Merlin",
     "steps": [
-      "Faire connaissance avec Merlin"
+      "Faire connaissance avec Merlin",
+      "Essayer d’entrer dans la maison en retirant les épines nocturnes de la porte",
+      "Entrer dans la maison",
+      "Demander à Merlin ce qu’il faut faire",
+      "Retirer les épines nocturnes à l’intérieur",
+      "Examiner l’orbe lumineux",
+      "Parler à Merlin du souvenir découvert"
     ],
-    "requires": []
+    "requires": [],
+    "description": "Découvrir la Vallée, retrouver sa maison et faire apparaître un premier souvenir.",
+    "rewards": [
+      "100 points d’amitié",
+      "Cadeau de bienvenue de Merlin (intitulé exact à confirmer)"
+    ]
   },
   {
     "id": "story-the-royal-tools",
@@ -25,6 +36,10 @@ window.DDV_QUESTS = [
     ],
     "requires": [
       "Bienvenue à Dreamlight Valley"
+    ],
+    "description": "La pioche est plantée dans un rocher de l’Esplanade ; la pelle et l’arrosoir se trouvent également sur l’Esplanade. La canne à pêche se trouve dans la Prairie tranquille.",
+    "rewards": [
+      "300 points d’amitié"
     ]
   },
   {
@@ -35,12 +50,30 @@ window.DDV_QUESTS = [
     "villager": "Merlin",
     "steps": [
       "Terminer la quête Les Outils Royaux",
-      "Réunir 2 000 Dreamlight",
+      "Réunir 1 000 Dreamlight",
       "Parler à Merlin",
-      "Ouvrir l’accès au Château des rêves"
+      "Ouvrir l’accès au Château des rêves",
+      "Retrouver Merlin devant le Château des rêves et lui parler",
+      "Suivre Merlin jusqu’au puits",
+      "Accomplir trois missions Dreamlight",
+      "Entrer dans le Château des rêves"
     ],
     "requires": [
-      "Les Outils Royaux"
+      "Bienvenue à Dreamlight Valley"
+    ],
+    "quantities": [
+      null,
+      1000,
+      null,
+      null,
+      null,
+      null,
+      3,
+      null
+    ],
+    "description": "La quête est accessible après l’introduction ; la récupération des outils est un objectif de la quête, et non une condition de déclenchement. Les étapes complémentaires de rencontre et de suivi de Merlin précèdent l’ouverture du château.",
+    "rewards": [
+      "300 points d’amitié"
     ]
   },
   {
@@ -480,7 +513,10 @@ window.DDV_QUESTS = [
       "Récolter les légumes et cuisiner les pâtes végétariennes",
       "Manger le plat",
       "Pêcher l’orbe du pouvoir",
-      "Replacer l’orbe dans son pilier"
+      "Replacer l’orbe dans son pilier",
+      "Parler à Merlin avant l’exploration",
+      "Retourner voir Ursula après avoir restauré le pilier",
+      "Annoncer à Merlin qu’Ursula est libre"
     ],
     "requires": [
       "L’amitié avant tout"
@@ -494,7 +530,7 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
@@ -505,6 +541,9 @@ window.DDV_QUESTS = [
       1,
       1,
       1,
+      null,
+      null,
+      null,
       null,
       null,
       null,
@@ -525,8 +564,16 @@ window.DDV_QUESTS = [
       null,
       null,
       null,
+      null,
+      null,
+      null,
       null
-    ]
+    ],
+    "rewards": [
+      "1 000 points d’amitié",
+      "1 000 Dreamlight"
+    ],
+    "description": "Restaurer le pilier du pouvoir en résolvant les trois énigmes de la grotte mystique et libérer Ursula. Le dialogue initial avec Merlin précède l’exploration."
   },
   {
     "id": "friendship-merlin-golden-doorknob",
@@ -762,11 +809,10 @@ window.DDV_QUESTS = [
     ],
     "unknown": false,
     "rewards": [
-      "Appât de pêche miraculeux",
-      "Cirage pour pioche miraculeux",
-      "Élixir de croissance miraculeux",
-      "Vernis de pelle miraculeux"
-    ]
+      "Déblocage des recettes d’appât de pêche miraculeux, de cirage pour pioche miraculeux et de vernis de pelle miraculeux",
+      "Déblocage des trois variantes renforcées de ces recettes"
+    ],
+    "description": "Merlin explique ses découvertes sur les cristaux de Vitalys et remet des potions pour la pêche, le minage et le creusement. La fabrication des potions n’est pas obligatoire pour terminer cette quête."
   },
   {
     "id": "story-merlin-islands-in-the-sky",
@@ -780,23 +826,34 @@ window.DDV_QUESTS = [
       "Utiliser un puits à vœux pour rejoindre l’île volante de l’Esplanade",
       "Déplacer la bibliothèque de Dreamlight sur l’île",
       "Décorer l’île avec cinq meubles",
-      "Retourner voir Merlin"
+      "Retourner voir Merlin",
+      "Parler à Merlin sur l’île volante avant de la décorer",
+      "Retourner sur l’île volante pour y installer la décoration"
     ],
     "requires": [],
     "manual": [
-      "Avoir reçu le courrier de Merlin"
+      "Avoir reçu le courrier de Merlin",
+      "Avoir terminé la quête de l’histoire principale qui précède le déclenchement des Reliques oubliées (intitulé français à confirmer)"
     ],
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
       null,
       null,
-      5
-    ]
+      5,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "300 points d’amitié",
+      "Accès aux îles volantes"
+    ],
+    "description": "Rejoindre l’île volante de l’Esplanade via un puits, retrouver Merlin sur place puis y déplacer sa bibliothèque et disposer cinq meubles. Les deux objectifs complémentaires précèdent la décoration."
   },
   {
     "id": "story-merlin-forgotten-relics",
