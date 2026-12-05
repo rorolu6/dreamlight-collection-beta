@@ -10,7 +10,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-amelia-the-goose",
@@ -23,7 +26,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-baby-pegasus",
@@ -34,9 +40,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/baby-pegasus.png",
     "source": "https://dreamlightvalleywiki.com/Baby_Pegasus",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Vallon des contes — édition spéciale (Magical Edition, édition magique) ; également inclus dans l’ancienne édition Enchanted. Inclus dans le prix du pack.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-bb-8",
@@ -49,7 +58,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations. Prix du lot : 3000 pierres de lune.",
+    "moonstones": 3000,
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-dinah",
@@ -62,7 +75,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-fantasia-broomstick",
@@ -75,7 +91,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-figaro",
@@ -88,7 +107,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations. Prix du lot : 3000 pierres de lune.",
+    "moonstones": 3000,
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-heihei",
@@ -101,7 +124,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-lucifer",
@@ -114,7 +140,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-lucky",
@@ -127,7 +156,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-magic-carpet",
@@ -140,7 +172,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-maleficent-s-raven",
@@ -153,7 +188,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-max",
@@ -166,7 +204,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-meeko",
@@ -179,7 +220,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-mochi",
@@ -192,7 +236,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-nana",
@@ -205,7 +252,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-percy",
@@ -218,7 +268,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pluto",
@@ -231,7 +284,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-pua",
@@ -244,7 +300,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "quetes"
     ],
-    "obtention": "Quête d’amitié de Vaiana au niveau 8 : retrouver Pua."
+    "obtention": "Quête d’amitié de Vaiana au niveau 8 : retrouver Pua.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-r2-d2",
@@ -257,7 +316,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-rajah",
@@ -270,7 +332,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-the-footstool",
@@ -283,7 +348,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-zero",
@@ -296,7 +364,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-dory",
@@ -309,7 +380,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "inconnu"
     ],
-    "obtention": "Conditions précises à confirmer."
+    "obtention": "Conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-flounder",
@@ -320,9 +394,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/flounder.png",
     "source": "https://dreamlightvalleywiki.com/Flounder",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Mer des souvenirs — éditions Deluxe et Ultimate 2026. Compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-sebastian",
@@ -333,9 +410,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/sebastian.png",
     "source": "https://dreamlightvalleywiki.com/Sebastian",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Mer des souvenirs — éditions Deluxe et Ultimate 2026. Compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-professor-mouffette",
@@ -348,7 +428,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "quetes"
     ],
-    "obtention": "Récompense de quête ; intitulé à confirmer."
+    "obtention": "Terminer la quête La rébellion des mouffettes de Cruella.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-rainbow-fox",
@@ -361,7 +444,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "quetes"
     ],
-    "obtention": "Récompense de quête ; intitulé à confirmer."
+    "obtention": "Remettre la potion arc-en-ciel à la statue de renard dans le Château des ténèbres.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-scary-squirrel",
@@ -374,7 +460,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "quetes"
     ],
-    "obtention": "Récompense de quête ; intitulé à confirmer."
+    "obtention": "Terminer la quête Le grand blizzard d’Olaf.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-scholarly-fox",
@@ -387,7 +476,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "quetes"
     ],
-    "obtention": "Récompense de quête ; intitulé à confirmer."
+    "obtention": "Terminer la grande exposition d’Olaf.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-ancient-robot",
@@ -400,7 +492,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "artisanat"
     ],
-    "obtention": "Fabrication à une station d’artisanat."
+    "obtention": "Fabrication à une station d’artisanat.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-anxiety-squirrel",
@@ -413,7 +508,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-blooming-puppy",
@@ -426,7 +524,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-blue-spring-rabbit",
@@ -439,7 +540,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense de l’événement de Pâques (Eggstravaganza), obtenue en réalisant les missions saisonnières.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-butterfly-companion",
@@ -452,7 +556,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-calico-kitten",
@@ -465,7 +572,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-choco-crocodile",
@@ -478,7 +588,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "autres"
     ],
-    "obtention": "Récompense promotionnelle de lancement ; disponibilité actuelle à confirmer."
+    "obtention": "Récompense promotionnelle de lancement ; disponibilité actuelle à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-dapper-crocodile",
@@ -491,7 +604,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-deep-dark-secret-goose",
@@ -504,7 +620,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-embarrassment-turtle",
@@ -517,7 +636,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-ennui-raven",
@@ -530,7 +652,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-envy-rabbit",
@@ -543,7 +668,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-festive-fox",
@@ -556,7 +684,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-festive-pegasus",
@@ -567,9 +698,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/festive-pegasus.png",
     "source": "https://dreamlightvalleywiki.com/Festive_Pegasus",
     "methods": [
-      "evenements"
+      "starpath"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Voie des étoiles de l’hiver (2025). Récompense saisonnière du parcours premium ; retour éventuel en boutique.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-fiery-raven",
@@ -582,7 +716,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-frosty-rabbit",
@@ -595,7 +732,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-gentle-rabbit",
@@ -608,7 +748,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-hermit-garden-turtle",
@@ -621,7 +764,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-honey-bunny",
@@ -634,7 +780,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-incredisquirrel",
@@ -645,9 +794,13 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/incredisquirrel.png",
     "source": "https://dreamlightvalleywiki.com/IncrediSquirrel",
     "methods": [
-      "evenements"
+      "starpath",
+      "premium"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Voie des étoiles Pixar Fest (2022). Récompense saisonnière du parcours premium ; retour éventuel en boutique. Déjà revenu dans la boutique premium.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-jester-monkey",
@@ -660,7 +813,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-lieutenant-monkey",
@@ -673,7 +829,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-magical-squirrel",
@@ -684,9 +843,13 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/magical-squirrel.png",
     "source": "https://dreamlightvalleywiki.com/Magical_Squirrel",
     "methods": [
-      "evenements"
+      "starpath",
+      "premium"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Voie des étoiles des parcs Disney (2023). Récompense saisonnière du parcours premium ; retour éventuel en boutique. Déjà revenu dans la boutique premium.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-mystical-phoenix",
@@ -699,7 +862,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-nostalgia-capybara",
@@ -712,7 +878,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-peppy-popcorn-squirrel",
@@ -725,7 +894,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-pink-baby-pegasus",
@@ -736,9 +908,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/pink-baby-pegasus.png",
     "source": "https://dreamlightvalleywiki.com/Pink_Baby_Pegasus",
     "methods": [
-      "evenements"
+      "starpath"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Voie des étoiles sur le thème d’Hercule (2026). Récompense saisonnière du parcours premium ; retour éventuel en boutique.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-spring-rabbit",
@@ -751,7 +926,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense de l’événement de Pâques (Eggstravaganza), obtenue en réalisant les missions saisonnières.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-pirate-crocodile",
@@ -764,7 +942,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "twitch"
     ],
-    "obtention": "Twitch Drops du 21 au 28 octobre 2026 : 90 minutes de visionnage éligible. Campagne terminée."
+    "obtention": "Twitch Drops du 21 au 28 octobre 2026 : 90 minutes de visionnage éligible. Campagne terminée.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-pirate-monkey",
@@ -777,7 +958,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-pirate-parrot",
@@ -788,9 +972,13 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/pirate-parrot.png",
     "source": "https://dreamlightvalleywiki.com/Pirate_Parrot",
     "methods": [
-      "evenements"
+      "starpath",
+      "premium"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Voie des étoiles d’Halloween (2023). Récompense saisonnière du parcours premium ; retour éventuel en boutique. Déjà revenu dans la boutique premium.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-purple-fiery-raven",
@@ -803,7 +991,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-relaxing-capybara",
@@ -816,7 +1007,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-rock-and-roll-fox",
@@ -829,7 +1023,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-rock-star-turtle",
@@ -842,7 +1039,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-rosy-cloud-turtle",
@@ -855,7 +1055,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-sakura-blossom-dragon",
@@ -868,7 +1071,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense d’un événement ; conditions précises à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-snowy-raccoon",
@@ -881,7 +1087,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-wind-up-raccoon",
@@ -894,7 +1103,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense événementielle payante ; offre exacte à confirmer."
+    "obtention": "Récompense événementielle payante ; offre exacte à confirmer.",
+    "payments": [
+      "unknown"
+    ]
   },
   {
     "id": "exclusive-yellow-spring-rabbit",
@@ -907,7 +1119,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "evenements"
     ],
-    "obtention": "Récompense d’un événement ; conditions précises à confirmer."
+    "obtention": "Récompense de l’événement de Pâques (Eggstravaganza), obtenue en réalisant les missions saisonnières.",
+    "payments": [
+      "free"
+    ]
   },
   {
     "id": "exclusive-lion-cub-fox",
@@ -920,7 +1135,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-anger-raccoon",
@@ -931,9 +1149,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/anger-raccoon.png",
     "source": "https://dreamlightvalleywiki.com/Anger_Raccoon",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Cozy Edition (édition physique du jeu) : compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-baby-bat",
@@ -946,7 +1167,11 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations. Prix du lot : 2000 pierres de lune.",
+    "moonstones": 2000,
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-baby-lynx",
@@ -959,7 +1184,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-bambee",
@@ -972,7 +1200,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-bee-a-good-witch",
@@ -985,7 +1216,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-bee-an-evil-witch",
@@ -998,7 +1232,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-crocodile",
@@ -1011,7 +1248,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-fox",
@@ -1024,7 +1264,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-rabbit",
@@ -1037,7 +1280,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-raccoon",
@@ -1050,7 +1296,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-raven",
@@ -1063,7 +1312,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-squirrel",
@@ -1076,7 +1328,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-sunbird",
@@ -1089,7 +1344,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-blue-whimsical-turtle",
@@ -1102,7 +1360,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-botanical-pegasus",
@@ -1115,7 +1376,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-bountiful-croc",
@@ -1128,7 +1392,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-bread-and-butterfly",
@@ -1141,7 +1408,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-busy-bee-hedgehog",
@@ -1154,7 +1424,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-celestial-sea-turtle",
@@ -1167,7 +1440,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "editions"
     ],
-    "obtention": "Pack fondateur — édition Deluxe."
+    "obtention": "Pack fondateur — édition Deluxe.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-corgi-puppy",
@@ -1180,7 +1456,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-dancing-lion-fox",
@@ -1193,7 +1472,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-disgust-raccoon",
@@ -1204,9 +1486,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/disgust-raccoon.png",
     "source": "https://dreamlightvalleywiki.com/Disgust_Raccoon",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Cozy Edition (édition physique du jeu) : compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-fear-raccoon",
@@ -1217,9 +1502,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/fear-raccoon.png",
     "source": "https://dreamlightvalleywiki.com/Fear_Raccoon",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Cozy Edition (édition physique du jeu) : compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-fennec-fox",
@@ -1232,7 +1520,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-flowery-capybara",
@@ -1243,9 +1534,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/flowery-capybara.png",
     "source": "https://dreamlightvalleywiki.com/Flowery_Capybara",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Édition Gold (ancienne édition du jeu avec l’Île de l’Éternité) ; également offert aux propriétaires des packs fondateurs lors du lancement de l’édition Gold.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-ghostly-zero-fox",
@@ -1258,7 +1552,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-gingerbread-rabbit",
@@ -1271,7 +1568,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-good-good-good-puppy",
@@ -1284,7 +1584,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-green-lovebird",
@@ -1297,20 +1600,26 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-grizzly-bear-cub",
-    "name": "Grizzly Bear Cub",
+    "name": "Ourson grizzli",
     "name_en": "Grizzly Bear Cub",
     "translation_status": "catalogue_fr",
     "category": "premium",
     "image": "art/companions-exclusive/grizzly-bear-cub.png",
     "source": "https://dreamlightvalleywiki.com/Grizzly_Bear_Cub",
     "methods": [
-      "inconnu"
+      "editions"
     ],
-    "obtention": "Offre payante limitée ; disponibilité et mode exact à confirmer."
+    "obtention": "Lot caritatif Ourson grizzli, en partenariat avec Conservation de la nature Canada. Achat en argent réel, 800 pierres de lune incluses. Offre du 29 juillet au 23 septembre 2026, terminée.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-husky-puppy",
@@ -1323,7 +1632,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-jester-skunk",
@@ -1336,7 +1648,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-joy-raccoon",
@@ -1347,9 +1662,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/joy-raccoon.png",
     "source": "https://dreamlightvalleywiki.com/Joy_Raccoon",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Cozy Edition (édition physique du jeu) : compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-knightly-dragon",
@@ -1362,7 +1680,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-mini-reindeer",
@@ -1375,7 +1696,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-crochet-pig",
@@ -1388,7 +1712,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-lovebird",
@@ -1401,7 +1728,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-crocodile",
@@ -1414,7 +1744,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-fox",
@@ -1427,7 +1760,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-rabbit",
@@ -1440,7 +1776,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-raccoon",
@@ -1453,7 +1792,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-raven",
@@ -1466,7 +1808,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-squirrel",
@@ -1479,7 +1824,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-sunbird",
@@ -1492,7 +1840,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pink-whimsical-turtle",
@@ -1505,7 +1856,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-polar-bear-cub",
@@ -1518,7 +1872,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-pooh-adorable-loungefly-harness-fox",
@@ -1531,7 +1888,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-red-riding-hood-wolf",
@@ -1544,7 +1904,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-regal-fox",
@@ -1557,7 +1920,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "editions"
     ],
-    "obtention": "Pack fondateur — édition Ultimate."
+    "obtention": "Pack fondateur — édition Ultimate.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-robo-capybara",
@@ -1570,7 +1936,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-sadness-raccoon",
@@ -1581,9 +1950,12 @@ window.EXCLUSIVE_COMPANIONS = [
     "image": "art/companions-exclusive/sadness-raccoon.png",
     "source": "https://dreamlightvalleywiki.com/Sadness_Raccoon",
     "methods": [
-      "premium"
+      "editions"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Cozy Edition (édition physique du jeu) : compagnon inclus dans le prix de l’édition.",
+    "payments": [
+      "real"
+    ]
   },
   {
     "id": "exclusive-sailing-skipper-dachshund",
@@ -1596,7 +1968,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-scholarly-baby-dragon",
@@ -1609,7 +1984,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-scholarly-owl",
@@ -1622,7 +2000,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-scottish-fold-cat",
@@ -1635,7 +2016,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-shiba-inu",
@@ -1648,7 +2032,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-star-command-cat",
@@ -1661,7 +2048,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-tart-turtle",
@@ -1674,7 +2064,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-tea-party-monkey",
@@ -1687,7 +2080,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-tiger-cub",
@@ -1700,7 +2096,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-tinker-bell-capybara",
@@ -1713,7 +2112,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-train-conductor-dragon",
@@ -1726,7 +2128,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-tremendous-turkey",
@@ -1739,7 +2144,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-winter-fairy-unicorn",
@@ -1752,7 +2160,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-witching-owl",
@@ -1765,7 +2176,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-witchy-kitty",
@@ -1778,7 +2192,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-wolf-cub",
@@ -1791,7 +2208,10 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   },
   {
     "id": "exclusive-yeehaw-goose",
@@ -1804,6 +2224,9 @@ window.EXCLUSIVE_COMPANIONS = [
     "methods": [
       "premium"
     ],
-    "obtention": "Achat dans la boutique premium, selon les rotations."
+    "obtention": "Achat dans la boutique premium, selon les rotations.",
+    "payments": [
+      "moonstones"
+    ]
   }
 ];
