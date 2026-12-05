@@ -18,7 +18,25 @@ window.DDV_QUESTS = [
     "description": "Découvrir la Vallée, retrouver sa maison et faire apparaître un premier souvenir.",
     "rewards": [
       "100 points d’amitié",
-      "Cadeau de bienvenue de Merlin (intitulé exact à confirmer)"
+      "Paquet de bienvenue de Merlin (1 chaise solide, 5 pommes, 5 biscuits aux pépites de chocolat)"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   {
@@ -40,6 +58,20 @@ window.DDV_QUESTS = [
     "description": "La pioche est plantée dans un rocher de l’Esplanade ; la pelle et l’arrosoir se trouvent également sur l’Esplanade. La canne à pêche se trouve dans la Prairie tranquille.",
     "rewards": [
       "300 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   {
@@ -74,6 +106,31 @@ window.DDV_QUESTS = [
     "description": "La quête est accessible après l’introduction ; la récupération des outils est un objectif de la quête, et non une condition de déclenchement. Les étapes complémentaires de rencontre et de suivi de Merlin précèdent l’ouverture du château.",
     "rewards": [
       "300 points d’amitié"
+    ],
+    "stepDependencies": {
+      "0": [
+        "story-the-royal-tools"
+      ]
+    },
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
     ]
   },
   {
@@ -100,7 +157,17 @@ window.DDV_QUESTS = [
     "requires": [],
     "unknown": true,
     "recurring": true,
-    "preview": true
+    "preview": true,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "friendship-snow-white-next-level7",
@@ -122,7 +189,9 @@ window.DDV_QUESTS = [
       "Progresser avec Cruella"
     ],
     "unknown": true,
-    "preview": true
+    "preview": true,
+    "stepIds": [],
+    "legacyStepIds": []
   },
   {
     "id": "story-friendship-is-everything",
@@ -150,12 +219,46 @@ window.DDV_QUESTS = [
     "quantities": [
       null,
       null,
-      3
+      3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "description": "Rétablir le pilier de l’amitié et lever la malédiction du puits.",
     "rewards": [
       "500 points d’amitié",
       "500 Dreamlight"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
     ]
   },
   {
@@ -195,7 +298,11 @@ window.DDV_QUESTS = [
       4,
       4,
       6,
-      6
+      6,
+      null,
+      null,
+      null,
+      null
     ],
     "resources": [
       "Éclat de rêve",
@@ -205,11 +312,43 @@ window.DDV_QUESTS = [
       "Pissenlit",
       "Marguerite blanche",
       "Pomme",
-      "Banane"
+      "Banane",
+      null,
+      null,
+      null,
+      null
     ],
     "description": "Aider Merlin à étudier les plantes de la vallée et à tester une amélioration temporaire de l’arrosoir.",
     "rewards": [
       "180 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
     ]
   },
   {
@@ -234,6 +373,16 @@ window.DDV_QUESTS = [
     "unknown": false,
     "rewards": [
       "360 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
     ]
   },
   {
@@ -285,6 +434,26 @@ window.DDV_QUESTS = [
     ],
     "rewards": [
       "540 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
     ]
   },
   {
@@ -329,6 +498,22 @@ window.DDV_QUESTS = [
     "rewards": [
       "Amélioration de l’arrosoir : petits champignons",
       "720 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
     ]
   },
   {
@@ -385,6 +570,30 @@ window.DDV_QUESTS = [
       "Amélioration de l’arrosoir : grands champignons",
       "Chapeau de sorcier de Merlin",
       "900 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
     ]
   },
   {
@@ -401,7 +610,7 @@ window.DDV_QUESTS = [
     ],
     "requires": [],
     "manual": [
-      "Avoir trouvé les notes de Merlin"
+      "Ramasser les notes de Merlin au sud du petit étang situé au nord du Bayou de la Confiance"
     ],
     "world": "Vallée",
     "category": "Quêtes amitié",
@@ -411,7 +620,7 @@ window.DDV_QUESTS = [
       "Ursula",
       "Mère Gothel"
     ],
-    "unknown": true,
+    "unknown": false,
     "rewards": [
       "10 points d’amitié",
       "200 Dreamlight"
@@ -431,6 +640,22 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
     ]
   },
   {
@@ -458,6 +683,18 @@ window.DDV_QUESTS = [
       "1 000 points d’amitié",
       "500 Brume",
       "Table de courbage temporel (remise pendant la quête)"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
     ]
   },
   {
@@ -466,9 +703,9 @@ window.DDV_QUESTS = [
     "level": null,
     "steps": [
       "Examiner les débris et parler à Merlin",
-      "Fabriquer et utiliser la potion de pelle pour petits gravats",
-      "Fabriquer et utiliser la potion de pioche pour petites stalagmites de verre",
-      "Fabriquer et utiliser la potion d’arrosoir pour plantes maléfiques",
+      "Fabriquer et utiliser la potion de pelle pour petits gravats (500 Brume et 10 perles)",
+      "Fabriquer et utiliser la potion de pioche pour petites stalagmites de verre (500 Brume et 10 verre d’oasis)",
+      "Fabriquer et utiliser la potion d’arrosoir pour petites plantes maléfiques (500 Brume et 20 bois tropical)",
       "Retrouver Merlin"
     ],
     "requires": [
@@ -486,6 +723,20 @@ window.DDV_QUESTS = [
       "1 000 points d’amitié",
       "1 000 Brume",
       "Améliorations des outils pour les petits débris"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   {
@@ -494,18 +745,18 @@ window.DDV_QUESTS = [
     "level": null,
     "steps": [
       "Parler à Merlin",
-      "Fabriquer et utiliser la potion de sablier pour grands tourbillons",
-      "Fabriquer et utiliser la potion de pioche pour grands rochers de cuivre",
-      "Fabriquer et utiliser la potion de pelle pour grands gravats",
-      "Fabriquer et utiliser la potion de pioche pour grandes stalagmites de verre",
-      "Fabriquer et utiliser la potion d’arrosoir pour grandes plantes maléfiques",
+      "Fabriquer et utiliser la potion de sablier pour grands sables tourbillonnants (1 noyau antique (niveau 1), 1 000 Brume)",
+      "Fabriquer et utiliser la potion de pioche pour gros rochers cuivrés (1 noyau antique (niveau 1), 40 cuivre, 1 000 Brume)",
+      "Fabriquer et utiliser la potion de pelle pour gros gravats (1 noyau antique (niveau 1), 20 perles, 1 000 Brume)",
+      "Fabriquer et utiliser la potion de pioche pour grandes stalagmites de verre (1 noyau antique (niveau 1), 20 verres d’oasis, 1 000 Brume)",
+      "Fabriquer et utiliser la potion d’arrosoir pour grandes plantes maléfiques (1 noyau antique (niveau 1), 40 bois tropicaux, 500 Brume)",
       "Retrouver Merlin"
     ],
     "requires": [
       "Projet du village : Des déchets intemporels"
     ],
     "manual": [
-      "Avoir amélioré le sablier royal au moins une fois"
+      "Avoir amélioré le sablier royal (niveau 2 nécessaire pour la potion des grands sables tourbillonnants)"
     ],
     "world": "Île de l’éternité",
     "category": "Quêtes amitié",
@@ -517,6 +768,24 @@ window.DDV_QUESTS = [
     "rewards": [
       "1 000 points d’amitié",
       "2 000 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   {
@@ -597,7 +866,45 @@ window.DDV_QUESTS = [
       "1 000 points d’amitié",
       "1 000 Dreamlight"
     ],
-    "description": "Restaurer le pilier du pouvoir en résolvant les trois énigmes de la grotte mystique et libérer Ursula. Le dialogue initial avec Merlin précède l’exploration."
+    "description": "Restaurer le pilier du pouvoir en résolvant les trois énigmes de la grotte mystique et libérer Ursula. Le dialogue initial avec Merlin précède l’exploration.",
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17"
+    ]
   },
   {
     "id": "friendship-merlin-golden-doorknob",
@@ -613,19 +920,19 @@ window.DDV_QUESTS = [
       "Avoir une discussion quotidienne avec deux villageois",
       "Revoir Merlin",
       "Réunir 500 Dreamlight",
-      "Placer Mini-Casita dans la Vallée",
       "Remettre les 500 Dreamlight à Merlin",
+      "Placer Mini-Casita dans la Vallée",
       "Accueillir Mirabel",
       "Parler à Mirabel"
     ],
     "requires": [],
     "manual": [
-      "Avoir trouvé la poignée dorée"
+      "Ramasser la poignée dorée à l’est de la Prairie tranquille"
     ],
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
@@ -655,6 +962,32 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s9",
+      "s8",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
     ]
   },
   {
@@ -670,20 +1003,20 @@ window.DDV_QUESTS = [
       "Repérer l’arbre marqué d’une citrouille dans les Terres oubliées",
       "Déposer les quatre poupées dans l’arbre",
       "Accueillir Jack Skellington",
+      "Parler à Jack après son arrivée, avant la construction de sa maison",
       "Placer sa maison puis payer sa construction (5 000 pièces étoile)",
-      "Parler à Jack",
-      "Parler à Jack après son arrivée, avant la construction de sa maison"
+      "Parler à Jack"
     ],
     "requires": [],
     "manual": [
       "Avoir trouvé une poupée russe",
       "Accéder aux Terres oubliées",
-      "Avoir terminé la quête de la Marraine la bonne fée dans laquelle les miracles prennent du temps (intitulé français à confirmer)"
+      "Avoir terminé Les miracles demandent du temps (Marraine la Fée)"
     ],
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
@@ -691,13 +1024,14 @@ window.DDV_QUESTS = [
       null,
       4,
       null,
-      5000,
       null,
+      5000,
       null
     ],
     "rewards": [
       "500 points d’amitié",
-      "Déblocage de Jack Skellington"
+      "Déblocage de Jack Skellington",
+      "Déblocage de la maison de Jack Skellington"
     ],
     "resources": [
       null,
@@ -709,6 +1043,28 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s9",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
     ]
   },
   {
@@ -727,12 +1083,12 @@ window.DDV_QUESTS = [
       "Le Château ténébreux"
     ],
     "manual": [
-      "Avoir accès au Château ténébreux et récupéré l’orbe de l’Unité"
+      "Terminer Le Château ténébreux, récupérer l’orbe de l’Unité puis l’insérer dans le pilier de l’Unité près du Rocher du Crâne"
     ],
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
@@ -747,6 +1103,18 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
     ]
   },
   {
@@ -774,7 +1142,7 @@ window.DDV_QUESTS = [
       "Timon",
       "Pumbaa"
     ],
-    "unknown": true,
+    "unknown": false,
     "rewards": [],
     "quantities": [
       null,
@@ -789,7 +1157,22 @@ window.DDV_QUESTS = [
       null,
       null,
       null
-    ]
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "friendship-merlin-end-of-the-infestation",
@@ -818,7 +1201,7 @@ window.DDV_QUESTS = [
       "Timon",
       "Pumbaa"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       32,
@@ -839,7 +1222,28 @@ window.DDV_QUESTS = [
       null,
       null
     ],
-    "rewards": []
+    "rewards": [],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "friendship-merlin-flying-festival",
@@ -859,8 +1263,19 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
-    "event": true
+    "unknown": false,
+    "event": true,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "friendship-merlin-tangled-thread",
@@ -881,7 +1296,7 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": true,
+    "unknown": false,
     "quantities": [
       null,
       null,
@@ -893,7 +1308,20 @@ window.DDV_QUESTS = [
       null,
       null,
       null
-    ]
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "story-merlin-making-miracles",
@@ -903,7 +1331,7 @@ window.DDV_QUESTS = [
     "villager": "Merlin",
     "steps": [
       "Parler à Merlin après la quête de Scar",
-      "Recevoir les potions d’amélioration temporaire des outils"
+      "Recevoir les potions d’amélioration temporaire des outils (remises par Merlin, sans fabrication obligatoire)"
     ],
     "requires": [],
     "manual": [
@@ -917,7 +1345,15 @@ window.DDV_QUESTS = [
       "Déblocage des recettes d’appât de pêche miraculeux, de cirage pour pioche miraculeux et de vernis de pelle miraculeux",
       "Déblocage des trois variantes renforcées de ces recettes"
     ],
-    "description": "Merlin explique ses découvertes sur les cristaux de Vitalys et remet des potions pour la pêche, le minage et le creusement. La fabrication des potions n’est pas obligatoire pour terminer cette quête."
+    "description": "Merlin explique ses découvertes sur les cristaux de Vitalys et remet des potions pour la pêche, le minage et le creusement. La fabrication des potions n’est pas obligatoire pour terminer cette quête.",
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-merlin-islands-in-the-sky",
@@ -929,16 +1365,16 @@ window.DDV_QUESTS = [
       "Lire le courrier de Merlin",
       "Parler à Merlin",
       "Utiliser un puits à vœux pour rejoindre l’île volante de l’Esplanade",
+      "Parler à Merlin sur l’île volante avant de la décorer",
+      "Retourner sur l’île volante pour y installer la décoration",
       "Déplacer la bibliothèque de Dreamlight sur l’île",
       "Décorer l’île avec cinq meubles",
-      "Retourner voir Merlin",
-      "Parler à Merlin sur l’île volante avant de la décorer",
-      "Retourner sur l’île volante pour y installer la décoration"
+      "Retourner voir Merlin"
     ],
     "requires": [],
     "manual": [
       "Avoir reçu le courrier de Merlin",
-      "Avoir terminé la quête de l’histoire principale qui précède le déclenchement des Reliques oubliées (intitulé français à confirmer)"
+      "Avoir terminé Ce qu’on laisse derrière (Marraine la Fée)"
     ],
     "characters": [
       "Merlin"
@@ -949,16 +1385,36 @@ window.DDV_QUESTS = [
       null,
       null,
       null,
+      null,
+      null,
       5,
-      null,
-      null,
       null
     ],
     "rewards": [
       "300 points d’amitié",
       "Accès aux îles volantes"
     ],
-    "description": "Rejoindre l’île volante de l’Esplanade via un puits, retrouver Merlin sur place puis y déplacer sa bibliothèque et disposer cinq meubles. Les deux objectifs complémentaires précèdent la décoration."
+    "description": "Rejoindre l’île volante de l’Esplanade via un puits, retrouver Merlin sur place puis y déplacer sa bibliothèque et disposer cinq meubles. Les deux objectifs complémentaires précèdent la décoration.",
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s7",
+      "s8",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ]
   },
   {
     "id": "story-merlin-forgotten-relics",
@@ -978,7 +1434,21 @@ window.DDV_QUESTS = [
       "Attendre une journée après ces quêtes"
     ],
     "characters": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "noRewardConfirmed": true,
+    "rewards": []
   },
   {
     "id": "story-forgotten-relics-storybook",
@@ -997,7 +1467,15 @@ window.DDV_QUESTS = [
     "characters": [
       "Mickey"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-forgotten-relics-beach-toys",
@@ -1018,7 +1496,17 @@ window.DDV_QUESTS = [
       "Ursula",
       "Vaiana"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "story-forgotten-relics-blanket",
@@ -1039,7 +1527,17 @@ window.DDV_QUESTS = [
       "Olaf",
       "Elsa"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "story-forgotten-relics-drawing",
@@ -1058,7 +1556,15 @@ window.DDV_QUESTS = [
     "characters": [
       "Scar"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-merlin-dark-castle",
@@ -1091,7 +1597,40 @@ window.DDV_QUESTS = [
     ],
     "manual": [],
     "characters": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "story-merlin-odds-and-ends",
@@ -1109,7 +1648,21 @@ window.DDV_QUESTS = [
     ],
     "manual": [],
     "characters": [],
-    "unknown": false
+    "unknown": false,
+    "rewards": [
+      "1 000 points d’amitié",
+      "10 000 Dreamlight"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "story-merlin-port-of-many-worlds",
@@ -1137,6 +1690,20 @@ window.DDV_QUESTS = [
     "unknown": false,
     "rewards": [
       "500 points d’amitié"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   {
@@ -1200,6 +1767,32 @@ window.DDV_QUESTS = [
     "rewards": [
       "1 000 points d’amitié",
       "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
     ]
   },
   {
@@ -1261,6 +1854,38 @@ window.DDV_QUESTS = [
       "Pièces mécaniques",
       "Lingot de laiton",
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
     ]
   },
   {
@@ -1310,6 +1935,30 @@ window.DDV_QUESTS = [
       "Spinelle",
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
     ]
   },
   {
@@ -1368,6 +2017,36 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
     ]
   },
   {
@@ -1428,6 +2107,39 @@ window.DDV_QUESTS = [
     "rewards": [
       "1 000 points d’amitié",
       "500 Brume"
+    ],
+    "stepDependencies": {
+      "0": [
+        "story-does-not-compute",
+        "story-hero-pose",
+        "story-all-right-notes"
+      ]
+    },
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
     ]
   },
   {
@@ -1437,7 +2149,10 @@ window.DDV_QUESTS = [
     "world": "Île de l’éternité",
     "villager": "Merlin",
     "steps": [
-      "Parler à Merlin puis à EVE, Gaston et Raiponce",
+      "Parler à Merlin",
+      "Parler à EVE",
+      "Parler à Gaston",
+      "Parler à Raiponce",
       "Photographier les livres noirs et blancs dans la chambre secrète derrière la cascade des Quais",
       "Photographier les caisses monochromes près de l’épave de Gaston au Désert",
       "Photographier le bateau monochrome dans les arbres du Bosquet",
@@ -1448,7 +2163,33 @@ window.DDV_QUESTS = [
       "Terminer L’Étincelle de l’imagination (Oswald)"
     ],
     "characters": [],
-    "unknown": false
+    "unknown": false,
+    "rewards": [
+      "2 000 points d’amitié",
+      "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s1-part2",
+      "s1-part3",
+      "s1-part4",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "stepAliases": {
+      "s1-part2": "s1",
+      "s1-part3": "s1",
+      "s1-part4": "s1"
+    }
   },
   {
     "id": "friendship-minnie-language-flowers",
@@ -1504,6 +2245,28 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
     ]
   },
   {
@@ -1569,6 +2332,36 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
     ]
   },
   {
@@ -1621,6 +2414,26 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
     ]
   },
   {
@@ -1678,6 +2491,28 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
     ]
   },
   {
@@ -1729,6 +2564,24 @@ window.DDV_QUESTS = [
       "Éclat de rêve",
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   {
@@ -1788,6 +2641,32 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
     ]
   },
   {
@@ -1866,6 +2745,44 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17"
     ]
   },
   {
@@ -1922,7 +2839,29 @@ window.DDV_QUESTS = [
       "2 graines de blé",
       "Chapeau de pêche vert pâle"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ]
   },
   {
     "id": "friendship-goofy-warm-welcome",
@@ -1964,7 +2903,21 @@ window.DDV_QUESTS = [
     "rewards": [
       "180 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
   },
   {
     "id": "friendship-goofy-photographic-memory",
@@ -2023,7 +2976,35 @@ window.DDV_QUESTS = [
     "rewards": [
       "360 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ]
   },
   {
     "id": "friendship-goofy-mysterious-wreck",
@@ -2082,7 +3063,33 @@ window.DDV_QUESTS = [
     "rewards": [
       "500 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ]
   },
   {
     "id": "friendship-goofy-dinner-with-a-friend",
@@ -2125,7 +3132,23 @@ window.DDV_QUESTS = [
     "rewards": [
       "540 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
   },
   {
     "id": "friendship-goofy-photo-fervor",
@@ -2197,7 +3220,39 @@ window.DDV_QUESTS = [
     "rewards": [
       "720 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ]
   },
   {
     "id": "friendship-goofy-scrapbook-blitz",
@@ -2235,7 +3290,19 @@ window.DDV_QUESTS = [
       "810 points d’amitié",
       "Chapeau distinctif de Dingo"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
   },
   {
     "id": "story-goofy-give-me-a-sign",
@@ -2290,7 +3357,29 @@ window.DDV_QUESTS = [
       "5 graines de céleri",
       "5 graines d’igname"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ]
   },
   {
     "id": "story-scrooge-making-cents",
@@ -2339,7 +3428,27 @@ window.DDV_QUESTS = [
     "rewards": [
       "300 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ]
   },
   {
     "id": "story-scrooge-grand-reopening",
@@ -2405,7 +3514,37 @@ window.DDV_QUESTS = [
       "Panneau mural du magasin de Picsou",
       "Station d’artisanat en fer"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ]
   },
   {
     "id": "friendship-scrooge-economy-101",
@@ -2445,7 +3584,19 @@ window.DDV_QUESTS = [
       "110 points d’amitié",
       "Accès aux améliorations de maison"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
   },
   {
     "id": "friendship-scrooge-customers-know-best",
@@ -2478,7 +3629,17 @@ window.DDV_QUESTS = [
     "rewards": [
       "210 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "friendship-scrooge-forgotten-combination",
@@ -2514,7 +3675,19 @@ window.DDV_QUESTS = [
       "320 points d’amitié",
       "500 pièces étoiles"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
   },
   {
     "id": "friendship-scrooge-haunting",
@@ -2546,7 +3719,17 @@ window.DDV_QUESTS = [
     "rewards": [
       "500 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "friendship-scrooge-bad-business",
@@ -2598,7 +3781,27 @@ window.DDV_QUESTS = [
     "rewards": [
       "420 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ]
   },
   {
     "id": "friendship-scrooge-treasure-hunt",
@@ -2645,7 +3848,25 @@ window.DDV_QUESTS = [
     "rewards": [
       "790 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
   },
   {
     "id": "friendship-scrooge-treasure-hunt-2",
@@ -2714,7 +3935,35 @@ window.DDV_QUESTS = [
       "Coffre-fort de secours de Picsou",
       "Verres des ténèbres"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ]
   },
   {
     "id": "friendship-donald-house",
@@ -2781,7 +4030,39 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ]
   },
   {
     "id": "friendship-donald-fishy-dispute",
@@ -2830,7 +4111,27 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ]
   },
   {
     "id": "friendship-donald-forgotten-project",
@@ -2897,7 +4198,37 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ]
   },
   {
     "id": "friendship-donald-fountain",
@@ -2960,7 +4291,35 @@ window.DDV_QUESTS = [
     "rewards": [
       "Veste de marin de Donald"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ]
   },
   {
     "id": "friendship-donald-stolen-socks",
@@ -2997,7 +4356,19 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
   },
   {
     "id": "friendship-daisy-trouble",
@@ -3065,7 +4436,37 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ]
   },
   {
     "id": "friendship-daisy-bowtique",
@@ -3140,7 +4541,39 @@ window.DDV_QUESTS = [
     "rewards": [
       "Chemise Maison des nœuds"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ]
   },
   {
     "id": "friendship-daisy-ask",
@@ -3230,7 +4663,49 @@ window.DDV_QUESTS = [
     "rewards": [
       "Boîte à conseils de Daisy"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19"
+    ]
   },
   {
     "id": "friendship-daisy-glitter",
@@ -3294,7 +4769,33 @@ window.DDV_QUESTS = [
     "rewards": [
       "Robe Maison des nœuds"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ]
   },
   {
     "id": "story-mickey-memories",
@@ -3335,7 +4836,23 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
   },
   {
     "id": "story-mickey-foodception",
@@ -3387,7 +4904,29 @@ window.DDV_QUESTS = [
     "rewards": [
       "Cuisinière"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ]
   },
   {
     "id": "friendship-mickey-hangin",
@@ -3430,7 +4969,23 @@ window.DDV_QUESTS = [
     "rewards": [
       "150 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
   },
   {
     "id": "friendship-mickey-missing-minnie",
@@ -3470,7 +5025,21 @@ window.DDV_QUESTS = [
     "rewards": [
       "310 points d’amitié"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
   },
   {
     "id": "friendship-mickey-shadows-bows",
@@ -3516,7 +5085,25 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
   },
   {
     "id": "friendship-mickey-secret-door",
@@ -3570,7 +5157,29 @@ window.DDV_QUESTS = [
     "rewards": [
       "Fontaine féérique"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ]
   },
   {
     "id": "friendship-mickey-flower-power",
@@ -3608,7 +5217,21 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-meadow",
@@ -3637,7 +5260,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-beach",
@@ -3666,7 +5297,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-forest",
@@ -3695,7 +5334,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-glade",
@@ -3724,7 +5371,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-plateau",
@@ -3753,7 +5408,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-heights",
@@ -3782,7 +5445,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-rebuild-forgotten",
@@ -3811,7 +5482,15 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
   },
   {
     "id": "story-scrooge-new-adventures",
@@ -3860,7 +5539,27 @@ window.DDV_QUESTS = [
     "rewards": [
       "Magasin de Picsou sur l’Île de l’éternité"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+    ]
   },
   {
     "id": "friendship-donald-sock-thief",
@@ -3901,7 +5600,21 @@ window.DDV_QUESTS = [
       null
     ],
     "rewards": [],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
   },
   {
     "id": "friendship-donald-built-to-destroy",
@@ -3971,7 +5684,37 @@ window.DDV_QUESTS = [
       "Stitch",
       "Réserve de chaussettes de Stitch"
     ],
-    "unknown": false
+    "unknown": false,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ]
   },
   {
     "id": "story-merlin-the-remembered",
@@ -3988,13 +5731,33 @@ window.DDV_QUESTS = [
     "unknown": false,
     "steps": [
       "Se diriger vers la lumière",
-      "Échanger avec l’Oublié près du bac à sable et utiliser sa magie",
-      "Rejoindre le lit et y concentrer sa magie",
-      "Rejoindre le bureau et y concentrer sa magie",
-      "Rejoindre la bibliothèque et y concentrer sa magie",
+      "Échanger avec l’Oublié près du bac à sable",
+      "Utiliser sa magie près du bac à sable",
+      "Échanger avec l’Oublié sur le souvenir du bac à sable",
+      "Rejoindre le lit",
+      "Parler à l’Oublié près du lit",
+      "Y concentrer sa magie",
+      "Évoquer le souvenir du lit avec l’Oublié",
+      "Rejoindre le bureau",
+      "Parler à l’Oublié près du bureau",
+      "Y concentrer sa magie",
+      "Évoquer le souvenir du bureau avec l’Oublié",
+      "Rejoindre la bibliothèque",
+      "Parler à l’Oublié près de la bibliothèque",
+      "Y concentrer sa magie",
       "Parler à l’Oublié"
     ],
     "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
@@ -4008,11 +5771,53 @@ window.DDV_QUESTS = [
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "rewards": [
       "Fin de l’intrigue principale et générique"
-    ]
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s2-part2",
+      "sandbox-after",
+      "s3",
+      "bed-before",
+      "s3-part2",
+      "bed-after",
+      "s4",
+      "desk-before",
+      "s4-part2",
+      "desk-after",
+      "s5",
+      "books-before",
+      "s5-part2",
+      "s6"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "stepAliases": {
+      "s2-part2": "s2",
+      "s3-part2": "s3",
+      "s4-part2": "s4",
+      "s5-part2": "s5"
+    }
   },
   {
     "id": "story-merlin-the-memento",
@@ -4028,7 +5833,7 @@ window.DDV_QUESTS = [
     "characters": [],
     "unknown": false,
     "steps": [
-      "Trouver un premier objet souvenir au cours d’une quête",
+      "Avoir obtenu un premier objet souvenir (condition de déclenchement déjà remplie si la quête est disponible)",
       "Présenter cet objet à Merlin"
     ],
     "quantities": [
@@ -4039,7 +5844,16 @@ window.DDV_QUESTS = [
       null,
       null
     ],
-    "rewards": []
+    "rewards": [],
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ],
+    "noRewardConfirmed": true
   },
   {
     "id": "story-merlin-the-moose-hunt",
@@ -4052,13 +5866,19 @@ window.DDV_QUESTS = [
       "L’objet souvenir"
     ],
     "manual": [
-      "Avoir trouvé les six objets souvenirs"
+      "Avoir terminé les six quêtes d’origine des souvenirs (dont A Curious Dish de Lady)"
     ],
     "characters": [],
     "unknown": false,
     "steps": [
       "Discuter des objets souvenirs avec Merlin",
-      "Réunir les six objets souvenirs",
+      "Réunir les six objets souvenirs (compteur global)",
+      "Préparer : Machine à coudre de la peluche spéciale (Tristesse)",
+      "Préparer : Journal secret (Jasmine)",
+      "Préparer : Kaléidoscope (Alice)",
+      "Préparer : Invitation d’anniversaire (La Belle et la Bête)",
+      "Préparer : Photos instantanées nostalgiques (Cendrillon)",
+      "Préparer : Collier de Pluto (Lady)",
       "Réunir des pierres",
       "Réunir des cristaux de Vitalys",
       "Retrouver Merlin dans les mines de Vitalys",
@@ -4071,6 +5891,12 @@ window.DDV_QUESTS = [
     "quantities": [
       null,
       6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       15,
       10,
       null,
@@ -4081,6 +5907,12 @@ window.DDV_QUESTS = [
       null
     ],
     "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       "Pierre",
@@ -4095,7 +5927,45 @@ window.DDV_QUESTS = [
     "rewards": [
       "Pluto (compagnon)",
       "Étagère d’exposition"
-    ]
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "memento-1",
+      "memento-2",
+      "memento-3",
+      "memento-4",
+      "memento-5",
+      "memento-6",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
+    ],
+    "stepAliases": {
+      "memento-1": "s2",
+      "memento-2": "s2",
+      "memento-3": "s2",
+      "memento-4": "s2",
+      "memento-5": "s2",
+      "memento-6": "s2"
+    }
   },
   {
     "id": "story-merlin-on-the-path-of-stars",
@@ -4108,7 +5978,11 @@ window.DDV_QUESTS = [
     "manual": [
       "Avoir accès à la quête dans le jeu"
     ],
-    "characters": [],
+    "characters": [
+      "Mickey",
+      "Dingo",
+      "Picsou"
+    ],
     "unknown": false,
     "steps": [
       "Discuter avec Merlin du Tableau des événements",
@@ -4157,6 +6031,37 @@ window.DDV_QUESTS = [
     ],
     "rewards": [
       "Accès au Tableau des événements"
+    ],
+    "description": "Cette quête concerne le Voyage de l’astronome, distinct des voies des étoiles saisonnières.",
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13"
     ]
   },
   {
@@ -4168,22 +6073,27 @@ window.DDV_QUESTS = [
     "steps": [
       "Consulter Merlin au sujet des anomalies temporelles",
       "Interroger Mickey sur sa transformation",
-      "Revenir auprès de Merlin et le suivre jusqu’à la trappe de la Promenade",
+      "Revenir auprès de Merlin",
+      "Suivre Merlin jusqu’à la trappe de la Promenade, puis parler à Merlin",
       "Demander conseil à Oswald",
-      "Consulter Raiponce, Gaston, EVE et Mickey",
+      "Consulter Raiponce",
+      "Consulter Gaston",
+      "Consulter EVE",
+      "Consulter Mickey",
       "Refermer la faille de Raiponce (Utiliser ton imagination)",
       "Refermer la faille de Gaston (Utiliser ton imagination)",
       "Refermer la faille d’EVE (Utiliser ton imagination)",
       "Refermer la faille de Mickey (Utiliser ton imagination)",
-      "Rejoindre Merlin et retourner à l’entrée du palais",
+      "Rejoindre Merlin",
+      "Suivre Merlin jusqu’à l’entrée secrète du palais dans la Promenade",
       "Parler à Merlin"
     ],
     "requires": [
       "Le mystère monochrome"
     ],
     "manual": [
-      "Terminer A New Directive (quête d’EVE, intitulé français à confirmer)",
-      "Terminer Center of Attention (quête de Gaston, intitulé français à confirmer)",
+      "Terminer Une nouvelle directive (quête d’amitié d’EVE, niveau 2)",
+      "Terminer Au centre de l’attention (quête d’amitié de Gaston, niveau 2)",
       "Terminer Les nombreuses dimensions d’Oswald",
       "Ouvrir la Promenade, le Bosquet et le Lagon"
     ],
@@ -4210,6 +6120,11 @@ window.DDV_QUESTS = [
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "resources": [
@@ -4223,8 +6138,65 @@ window.DDV_QUESTS = [
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
-    ]
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s3-part2",
+      "s4",
+      "s5",
+      "s5-part2",
+      "s5-part3",
+      "s5-part4",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s10-part2",
+      "s11"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11"
+    ],
+    "stepAliases": {
+      "s3-part2": "s3",
+      "s5-part2": "s5",
+      "s5-part3": "s5",
+      "s5-part4": "s5",
+      "s10-part2": "s10"
+    },
+    "stepDependencies": {
+      "9": [
+        "story-imagination-rapunzel"
+      ],
+      "10": [
+        "story-imagination-gaston"
+      ],
+      "11": [
+        "story-imagination-eve"
+      ],
+      "12": [
+        "story-imagination-mickey"
+      ]
+    }
   },
   {
     "id": "story-merlin-palace-of-time",
@@ -4273,6 +6245,33 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepDependencies": {
+      "7": [
+        "story-merlin-jafar-laboratory"
+      ]
+    },
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9"
     ]
   },
   {
@@ -4327,6 +6326,30 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
     ]
   },
   {
@@ -4389,6 +6412,34 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
     ]
   },
   {
@@ -4431,7 +6482,27 @@ window.DDV_QUESTS = [
       null,
       null
     ],
-    "unknown_title": true
+    "unknown_title": true,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "noRewardConfirmed": true,
+    "description": "Cette quête présente les avantages de l’amitié : déplacement rapide, collecte par les villageois, aura de meilleur ami et énergie quotidienne illimitée."
   },
   {
     "id": "daily-merlin-valley-valentines",
@@ -4466,7 +6537,17 @@ window.DDV_QUESTS = [
       null
     ],
     "event": true,
-    "recurring": true
+    "recurring": true,
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3"
+    ]
   },
   {
     "id": "event-merlin-picture-pursuit",
@@ -4497,6 +6578,415 @@ window.DDV_QUESTS = [
       null,
       null
     ],
-    "event": true
+    "event": true,
+    "stepIds": [
+      "s1",
+      "s2"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  {
+    "id": "story-imagination-rapunzel",
+    "name": "Utilise ton imagination : Raiponce",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Raiponce",
+    "steps": [
+      "Suivre Raiponce vers la faille près de l’île du cadran solaire",
+      "Récolter du bois tropical",
+      "Récolter du bambou",
+      "Préparer des cordes",
+      "Fabriquer une lanterne flottante",
+      "Avoir la lanterne dans son inventaire",
+      "Remettre la lanterne à Raiponce",
+      "Demander son souhait à Mickey",
+      "Demander son souhait à Gaston",
+      "Demander son souhait à Oswald",
+      "Demander son souhait à EVE",
+      "Retourner voir Raiponce",
+      "La suivre jusqu’à la faille",
+      "Parler à Raiponce"
+    ],
+    "quantities": [
+      null,
+      25,
+      10,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      "Bois tropical",
+      "Bambou",
+      "Corde",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "requires": [],
+    "characters": [
+      "Raiponce"
+    ],
+    "unknown": false,
+    "rewards": [
+      "500 points d’amitié",
+      "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14"
+    ],
+    "startedRequires": [
+      "story-merlin-mysterious-mickey"
+    ]
+  },
+  {
+    "id": "story-imagination-gaston",
+    "name": "Utilise ton imagination : Gaston",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Gaston",
+    "steps": [
+      "Suivre Gaston vers la faille de son camp",
+      "Parler à Oswald",
+      "Retourner voir Gaston",
+      "Suivre Gaston vers le lieu de son naufrage",
+      "Parler à Gaston",
+      "Suivre Gaston vers les hauteurs",
+      "Parler à Gaston",
+      "Récolter du bois tendre",
+      "Préparer du verre",
+      "Remettre les matériaux à Gaston",
+      "Le suivre jusqu’à la faille du camp",
+      "Parler à Gaston"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      20,
+      8,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Bois tendre",
+      "Verre",
+      null,
+      null,
+      null
+    ],
+    "requires": [],
+    "characters": [
+      "Gaston"
+    ],
+    "unknown": false,
+    "rewards": [
+      "500 points d’amitié",
+      "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "startedRequires": [
+      "story-merlin-mysterious-mickey"
+    ]
+  },
+  {
+    "id": "story-imagination-eve",
+    "name": "Utilise ton imagination : EVE",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "EVE",
+    "steps": [
+      "Entrer dans les ruines antiques des quais",
+      "Suivre EVE jusqu’à la faille",
+      "Parler à WALL-E",
+      "Avoir le projecteur dans son inventaire",
+      "Apporter le projecteur à EVE",
+      "Photographier EVE et WALL-E ensemble dans les ruines antiques",
+      "Photographier EVE et WALL-E ensemble chez WALL-E",
+      "Photographier EVE et WALL-E ensemble chez EVE",
+      "Récolter des débris de plastique",
+      "Préparer des pièces mécaniques",
+      "Fabriquer la bobine de film",
+      "Avoir la bobine dans son inventaire",
+      "Remettre la bobine à EVE",
+      "Retrouver les deux robots près de la faille",
+      "Parler à EVE"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      8,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Débris de plastique",
+      "Pièces mécaniques",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "requires": [],
+    "characters": [
+      "EVE"
+    ],
+    "unknown": false,
+    "rewards": [
+      "500 points d’amitié",
+      "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15"
+    ],
+    "startedRequires": [
+      "story-merlin-mysterious-mickey"
+    ]
+  },
+  {
+    "id": "story-imagination-mickey",
+    "name": "Utilise ton imagination : Mickey",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Mickey",
+    "steps": [
+      "Suivre Mickey vers la faille de la plage isolée",
+      "Préparer des lingots de laiton",
+      "Préparer des lingots de bronze",
+      "Fabriquer le chariot à hot-dogs",
+      "Avoir le chariot dans son inventaire",
+      "Remettre le chariot à Mickey",
+      "Rassembler Gibier",
+      "Rassembler Volaille",
+      "Rassembler Porc",
+      "Rassembler Blé",
+      "Rassembler Sauce Toon",
+      "Cuisiner des hot-dogs",
+      "Avoir les hot-dogs dans son inventaire",
+      "Apporter les hot-dogs à Mickey",
+      "Suivre Mickey jusqu’à la faille",
+      "Parler à Mickey"
+    ],
+    "quantities": [
+      null,
+      8,
+      8,
+      null,
+      null,
+      null,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      "Lingot de laiton",
+      "Lingot de bronze",
+      null,
+      null,
+      null,
+      "Gibier",
+      "Volaille",
+      "Porc",
+      "Blé",
+      "Sauce Toon",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "requires": [],
+    "characters": [
+      "Mickey"
+    ],
+    "unknown": false,
+    "rewards": [
+      "500 points d’amitié",
+      "500 Brume"
+    ],
+    "stepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16"
+    ],
+    "legacyStepIds": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16"
+    ],
+    "startedRequires": [
+      "story-merlin-mysterious-mickey"
+    ]
   }
 ];
