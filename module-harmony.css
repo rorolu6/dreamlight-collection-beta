@@ -155,15 +155,15 @@ html.ddv-crafting main>header:has(#ddvThemeSwitch){padding-right:86px;padding-le
 
 /* 09.7.3.3 — Safari/iPad: clip the rounded track and suppress native end caps. */
 progress[value]{-webkit-appearance:none;appearance:none;border:0;padding:0;box-shadow:none;overflow:hidden;border-radius:999px;background-color:var(--track,var(--line,#493958));-webkit-clip-path:inset(0 round 999px);clip-path:inset(0 round 999px)}
-progress[value]::-webkit-progress-bar{border:0;box-shadow:none;background:var(--track,var(--line,#493958));border-radius:0}
-progress[value]::-webkit-progress-value{border:0;box-shadow:none;background:linear-gradient(90deg,#9876D5,#E5A1CC);border-radius:0}
+progress[value]::-webkit-progress-bar{border:0;box-shadow:none;background:var(--track,var(--line,#493958));border-radius:999px}
+progress[value]::-webkit-progress-value{border:0;box-shadow:none;background:linear-gradient(90deg,#9876D5,#E5A1CC);border-radius:999px}
 progress.goldprogress[value]::-webkit-progress-value,html.ddv-crafting #extraBar[value]::-webkit-progress-value{background:linear-gradient(90deg,#C69A50,#F4D59A)}
-progress[value]::-moz-progress-bar{border:0;box-shadow:none;border-radius:0;background:linear-gradient(90deg,#9876D5,#E5A1CC)}
+progress[value]::-moz-progress-bar{border:0;box-shadow:none;border-radius:999px;background:linear-gradient(90deg,#9876D5,#E5A1CC)}
 progress.goldprogress[value]::-moz-progress-bar,html.ddv-crafting #extraBar[value]::-moz-progress-bar{background:linear-gradient(90deg,#C69A50,#F4D59A)}
 html.ddv-gourmand .bar{border:0;padding:0;box-shadow:none;overflow:hidden;-webkit-clip-path:inset(0 round 999px);clip-path:inset(0 round 999px)}
-html.ddv-gourmand .bar>i{border:0;box-shadow:none;border-radius:0}
-html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-bar,html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-value{border-radius:0}
-html.ddv-crafting main>header+.panel progress[value]::-moz-progress-bar{border-radius:0}
+html.ddv-gourmand .bar>i{border:0;box-shadow:none;border-radius:999px}
+html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-bar,html.ddv-crafting main>header+.panel progress[value]::-webkit-progress-value{border-radius:999px}
+html.ddv-crafting main>header+.panel progress[value]::-moz-progress-bar{border-radius:999px}
 
 /* 09.7.3.4 — consistent drawer chevrons */
 #drawer .navrow .subtoggle{display:grid;place-items:center;flex:0 0 42px;min-width:42px;padding:0;box-sizing:border-box}
