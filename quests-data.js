@@ -1685,5 +1685,853 @@ window.DDV_QUESTS = [
       null,
       null
     ]
+  },
+  {
+    "id": "story-goofy-fishing-expedition",
+    "name": "Excursion de pêche",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": null,
+    "characters": [
+      "Dingo"
+    ],
+    "requires": [
+      "Bienvenue à Dreamlight Valley"
+    ],
+    "manual": [],
+    "steps": [
+      "Ramasser la canne abîmée dans la Prairie tranquille",
+      "Rapporter la canne à Dingo",
+      "Accompagner Dingo au bord de l’eau",
+      "Pêcher une prise",
+      "Montrer le poisson à Dingo",
+      "Rejoindre son stand",
+      "Discuter avec Dingo",
+      "Rénover gratuitement le stand via le panneau de Picsou",
+      "Reparler à Dingo"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "300 points d’amitié",
+      "2 graines de carotte",
+      "2 graines de laitue",
+      "2 graines de blé",
+      "Chapeau de pêche vert pâle"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-warm-welcome",
+    "name": "Un accueil chaleureux",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": null,
+    "characters": [
+      "Dingo",
+      "Mickey",
+      "Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Progresser avec Mickey et Merlin"
+    ],
+    "steps": [
+      "Cueillir 3 basilics",
+      "Cueillir 3 origans",
+      "Retrouver Dingo",
+      "Préparer un plat contenant du basilic ou de l’origan",
+      "Présenter le plat à Dingo"
+    ],
+    "quantities": [
+      3,
+      3,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Basilic",
+      "Origan",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "180 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-photographic-memory",
+    "name": "Souvenir photographique",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": 4,
+    "characters": [
+      "Dingo"
+    ],
+    "requires": [],
+    "manual": [],
+    "steps": [
+      "Photographier un pommier chargé de fruits",
+      "Photographier un framboisier chargé de fruits",
+      "Photographier un bananier chargé de fruits",
+      "Montrer les clichés à Dingo",
+      "Photographier un écureuil",
+      "Photographier un lapin",
+      "Reparler à Dingo",
+      "Photographier une marguerite rouge",
+      "Photographier un penstemon montant vert",
+      "Photographier un penstemon tombant blanc et rose",
+      "Photographier un pissenlit",
+      "Présenter les photos à Dingo"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "360 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-mysterious-wreck",
+    "name": "L’épave mystérieuse",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": null,
+    "characters": [
+      "Dingo"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Plage enchantée",
+      "Ramasser la rame mystérieuse"
+    ],
+    "steps": [
+      "Trouver la rame près du Rocher du Crâne",
+      "Demander de l’aide à Dingo",
+      "Réunir 30 bois durs",
+      "Réunir 7 cordes",
+      "Réunir 25 argiles",
+      "Réunir 10 lingots de fer",
+      "Revoir Dingo",
+      "Fabriquer le kit de réparation du radeau",
+      "Consulter Dingo",
+      "Réparer le radeau de la Plage enchantée",
+      "Reparler à Dingo"
+    ],
+    "quantities": [
+      null,
+      null,
+      30,
+      7,
+      25,
+      10,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      "Bois dur",
+      "Corde",
+      "Argile",
+      "Lingot de fer",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "500 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-dinner-with-a-friend",
+    "name": "Dîner entre amis",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": 6,
+    "characters": [
+      "Dingo"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Plage enchantée"
+    ],
+    "steps": [
+      "Pêcher 2 crevettes avec Dingo",
+      "Ramasser 2 palourdes",
+      "Ramasser 2 coquilles Saint-Jacques",
+      "Retrouver Dingo",
+      "Cuisiner 2 bouillabaisses",
+      "Remettre les deux plats à Dingo"
+    ],
+    "quantities": [
+      2,
+      2,
+      2,
+      null,
+      2,
+      null
+    ],
+    "resources": [
+      "Crevette",
+      "Palourde",
+      "Coquille Saint-Jacques",
+      null,
+      "Bouillabaisse",
+      null
+    ],
+    "rewards": [
+      "540 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-photo-fervor",
+    "name": "Ferveur photographique",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": 8,
+    "characters": [
+      "Dingo",
+      "Rémy",
+      "Picsou"
+    ],
+    "requires": [],
+    "manual": [
+      "Progresser avec Rémy et Picsou",
+      "Débloquer le Plateau ensoleillé",
+      "Débloquer la Forêt du courage",
+      "Débloquer le Bayou de la confiance"
+    ],
+    "steps": [
+      "Photographier le saule géant du Bayou",
+      "Photographier le cimetière des éléphants",
+      "Photographier le magasin de Picsou",
+      "Photographier le restaurant de Rémy",
+      "Photographier le Château des rêves",
+      "Revoir Dingo",
+      "Photographier le pilier de l’amitié",
+      "Photographier le pilier du pouvoir",
+      "Photographier le pilier du courage",
+      "Photographier le pilier de la confiance",
+      "Discuter avec Dingo",
+      "Mettre un chapeau",
+      "Prendre un selfie avec Dingo",
+      "Montrer le selfie à Dingo"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "720 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-goofy-scrapbook-blitz",
+    "name": "Blitz du scrapbook",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Dingo",
+    "level": 10,
+    "characters": [
+      "Dingo",
+      "Mickey",
+      "Donald"
+    ],
+    "requires": [],
+    "manual": [],
+    "steps": [
+      "Photographier 6 villageois, dont Mickey et Donald",
+      "Retrouver Dingo",
+      "Installer l’album dans la Vallée",
+      "Lancer la fête avec les villageois"
+    ],
+    "quantities": [
+      6,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "810 points d’amitié",
+      "Chapeau distinctif de Dingo"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-goofy-give-me-a-sign",
+    "name": "En plein dans le panneau",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Dingo",
+    "level": null,
+    "characters": [
+      "Dingo"
+    ],
+    "requires": [],
+    "manual": [
+      "Trouver le panneau du stand sur les quais du Port antique"
+    ],
+    "steps": [
+      "Récupérer le panneau du stand sur les quais",
+      "Apporter le panneau à Dingo",
+      "Suivre Dingo jusqu’au stand",
+      "Discuter avec lui",
+      "Pêcher 12 morceaux de plastique hors des cercles",
+      "Miner 25 cuivres",
+      "Donner les matériaux à Dingo",
+      "Rouvrir le stand via le panneau de Picsou",
+      "Reparler à Dingo"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      12,
+      25,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      "Morceau de plastique",
+      "Cuivre",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "500 points d’amitié",
+      "5 graines de raisin",
+      "5 graines de céleri",
+      "5 graines d’igname"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-making-cents",
+    "name": "Par ici la monnaie",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": null,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [
+      "Bienvenue à Dreamlight Valley"
+    ],
+    "manual": [],
+    "steps": [
+      "Rencontrer Dingo dans la Prairie tranquille",
+      "Aider Dingo à rouvrir son stand",
+      "Retrouver Picsou",
+      "Gagner 1 000 pièces étoiles",
+      "Rénover le magasin en utilisant son panneau",
+      "Parler à Picsou",
+      "Acheter un article en boutique",
+      "Revoir Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      1000,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "300 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-grand-reopening",
+    "name": "Grande réouverture de Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": null,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [
+      "Par ici la monnaie"
+    ],
+    "manual": [],
+    "steps": [
+      "Discuter avec Picsou",
+      "Enfiler son t-shirt publicitaire",
+      "Montrer la tenue à Picsou",
+      "Collecter 12 bois tendres",
+      "Retourner auprès de Picsou",
+      "Fabriquer 4 panneaux publicitaires",
+      "Installer les 4 panneaux dans la Vallée",
+      "Revoir Picsou",
+      "Cueillir 2 pissenlits",
+      "Cueillir 2 penstemons montants violets",
+      "Fabriquer 2 pots de fleurs demandés",
+      "Installer les pots près du magasin",
+      "Faire le bilan avec Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      12,
+      null,
+      4,
+      4,
+      null,
+      2,
+      2,
+      2,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      "Bois tendre",
+      null,
+      null,
+      null,
+      null,
+      "Pissenlit",
+      "Penstemon montant violet",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "500 points d’amitié",
+      "Panneau mural du magasin de Picsou",
+      "Station d’artisanat en fer"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-economy-101",
+    "name": "Cours d’économie de Dreamlight Valley",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": null,
+    "characters": [
+      "Picsou",
+      "Dingo"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la pioche",
+      "Progresser avec Dingo"
+    ],
+    "steps": [
+      "Vendre 7 gemmes au stand de Dingo",
+      "Consulter Picsou",
+      "Agrandir sa maison grâce à l’ascenseur intérieur (1 000 pièces étoiles)",
+      "Informer Picsou de l’investissement"
+    ],
+    "quantities": [
+      7,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "110 points d’amitié",
+      "Accès aux améliorations de maison"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-customers-know-best",
+    "name": "Le client est roi",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 2,
+    "characters": [
+      "Picsou",
+      "Merlin"
+    ],
+    "requires": [],
+    "manual": [],
+    "steps": [
+      "Acheter un meuble bleu destiné au bureau de Merlin",
+      "Livrer le meuble à Merlin",
+      "Revenir auprès de Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "210 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-forgotten-combination",
+    "name": "La combinaison oubliée",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 4,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [],
+    "manual": [],
+    "steps": [
+      "Demander à Dingo sa date préférée (25 mai)",
+      "Compter les étangs de la Prairie tranquille (3)",
+      "Trouver le nombre de télescopes nécessaires à Merlin (1)",
+      "Donner les réponses à Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "320 points d’amitié",
+      "500 pièces étoiles"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-haunting",
+    "name": "La hantise de Dreamlight Valley",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 5,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [],
+    "manual": [],
+    "steps": [
+      "Aller voir Picsou",
+      "Chercher le spectre près de la fontaine en haut des escaliers du Château des rêves",
+      "Discuter avec Vanellope"
+    ],
+    "quantities": [
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "500 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-bad-business",
+    "name": "Pas bon pour les affaires",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 6,
+    "characters": [
+      "Picsou",
+      "Ursula",
+      "Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Progresser avec Merlin et Ursula",
+      "Débloquer la Plage enchantée"
+    ],
+    "steps": [
+      "Négocier avec Ursula",
+      "Cueillir un hortensia blanc et rouge",
+      "Donner la fleur à Ursula",
+      "Recevoir son poisson-chat",
+      "Présenter le poisson à Picsou",
+      "Accompagner Picsou auprès d’Ursula",
+      "Écouter leur conversation",
+      "Reparler à Picsou"
+    ],
+    "quantities": [
+      null,
+      1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      "Hortensia blanc et rouge",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "420 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-treasure-hunt",
+    "name": "La chasse au trésor",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 8,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Plage enchantée",
+      "Débloquer le Bayou de la confiance"
+    ],
+    "steps": [
+      "Examiner la pièce d’or dans le sac",
+      "Discuter du souvenir avec Picsou",
+      "Déterrer l’indice près du lac nord du Bayou",
+      "Ramasser l’indice devant le bureau de Merlin",
+      "Déterrer l’indice sur la plage près de l’entrée de la Forêt du courage",
+      "Apporter les indices à Picsou",
+      "Faire le point avec Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "790 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-scrooge-treasure-hunt-2",
+    "name": "La chasse au trésor, 2e partie",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Picsou",
+    "level": 10,
+    "characters": [
+      "Picsou"
+    ],
+    "requires": [
+      "La chasse au trésor"
+    ],
+    "manual": [
+      "Débloquer la Forêt du courage",
+      "Débloquer les Hauteurs glacées",
+      "Débloquer le Bayou de la confiance",
+      "Débloquer les Terres oubliées"
+    ],
+    "steps": [
+      "Recevoir la carte de Picsou",
+      "Faire déchiffrer la carte par Merlin",
+      "Examiner la carte dans le sac",
+      "Observer le souvenir",
+      "Demander les Verres des ténèbres à Picsou",
+      "Porter les lunettes",
+      "Déterrer le coffre aux Hauteurs glacées",
+      "Déterrer les 2 morceaux de clé dans le Bayou et la Forêt du courage",
+      "Retrouver Picsou",
+      "Réunir 2 lingots d’or",
+      "Réparer la clé à l’atelier",
+      "Livrer la clé et le coffre à Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2,
+      null,
+      2,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Lingot d’or",
+      null,
+      null
+    ],
+    "rewards": [
+      "790 points d’amitié",
+      "2 000 pièces étoiles",
+      "Coffre-fort de secours de Picsou",
+      "Verres des ténèbres"
+    ],
+    "unknown": false
   }
 ];
