@@ -3976,5 +3976,237 @@ window.DDV_QUESTS = [
     "rewards": [
       "Accès au Tableau des événements"
     ]
+  },
+  {
+    "id": "story-merlin-mysterious-mickey",
+    "name": "Mickey mystérieux",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Consulter Merlin au sujet des anomalies temporelles",
+      "Interroger Mickey sur sa transformation",
+      "Revenir auprès de Merlin et le suivre jusqu’à la trappe de la Promenade",
+      "Demander conseil à Oswald",
+      "Consulter Raiponce, Gaston, EVE et Mickey",
+      "Refermer la faille de Raiponce (Utiliser ton imagination)",
+      "Refermer la faille de Gaston (Utiliser ton imagination)",
+      "Refermer la faille d’EVE (Utiliser ton imagination)",
+      "Refermer la faille de Mickey (Utiliser ton imagination)",
+      "Rejoindre Merlin et retourner à l’entrée du palais",
+      "Parler à Merlin"
+    ],
+    "requires": [
+      "Le mystère monochrome"
+    ],
+    "manual": [
+      "Terminer A New Directive (quête d’EVE, intitulé français à confirmer)",
+      "Terminer Center of Attention (quête de Gaston, intitulé français à confirmer)",
+      "Terminer Les nombreuses dimensions d’Oswald",
+      "Ouvrir la Promenade, le Bosquet et le Lagon"
+    ],
+    "characters": [
+      "Rémy",
+      "Oswald",
+      "Mickey",
+      "EVE",
+      "Gaston",
+      "Raiponce"
+    ],
+    "unknown": false,
+    "rewards": [
+      "500 Brume"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-merlin-palace-of-time",
+    "name": "Le Palais du Temps",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Passer par la trappe de la Promenade",
+      "Rétablir le pont grâce au premier sablier",
+      "Ouvrir la première porte avec le second sablier",
+      "Dans la pièce suivante, passer dans le passé et rétablir le circuit au sol",
+      "Orienter le miroir deux fois, puis repasser au présent",
+      "Franchir la porte et gagner la salle du trône en utilisant le dernier sablier",
+      "Examiner la grille fermée pour déclencher Laboratoire de Jafar",
+      "Récupérer la clé dans le laboratoire",
+      "Ouvrir la grille et emprunter la faille temporelle"
+    ],
+    "requires": [
+      "Mickey mystérieux"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "rewards": [
+      "500 Brume"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-merlin-jafar-laboratory",
+    "name": "Laboratoire de Jafar",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Chercher la clé dans l’aile ouest du palais",
+      "Monter jusqu’au corbeau et lire les indications près de lui",
+      "Prendre une carotte et une tomate mûres dans le passé",
+      "Prendre un poisson et une palourde avariés dans le présent",
+      "Préparer le repas du corbeau et le lui apporter",
+      "Installer la bobine récupérée sur le socle inférieur",
+      "Faire tourner le support du circuit au sol",
+      "Dans le passé, orienter le miroir deux fois",
+      "Repasser au présent et récupérer la clé derrière la porte",
+      "Déverrouiller la grille de la salle du trône"
+    ],
+    "requires": [
+      "Mickey mystérieux"
+    ],
+    "manual": [
+      "Avoir atteint la grille verrouillée pendant Le Palais du Temps"
+    ],
+    "characters": [],
+    "unknown": false,
+    "rewards": [
+      "500 Brume"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-merlin-now-and-then",
+    "name": "Le passé et le présent",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Explorer l’île monochrome et retrouver Mickey",
+      "Ramasser le projecteur près de Mickey et le lui remettre",
+      "Briser le rocher de la plage pour obtenir la lanterne de Raiponce",
+      "Pêcher la clé du coffre près de la plage",
+      "Dégager la grotte et récupérer le bateau de Gaston dans le coffre",
+      "Briser le rocher en haut de l’île et creuser pour retrouver le chariot de Mickey",
+      "Remettre les trois objets à Mickey",
+      "Rejoindre la salle du trône et confronter Jafar",
+      "Échanger avec Mickey",
+      "Ramasser la lampe de Jafar",
+      "Récupérer l’Étincelle de l’imagination",
+      "Parler à Merlin dans le palais puis à l’extérieur"
+    ],
+    "requires": [
+      "Le Palais du Temps",
+      "Laboratoire de Jafar"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "rewards": [
+      "1 000 Brume",
+      "Bateau à vapeur de Mickey",
+      "Style de rêve de Mickey (bateau à vapeur)",
+      "Lampe de Jafar"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
   }
 ];
