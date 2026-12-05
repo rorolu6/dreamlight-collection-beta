@@ -3113,5 +3113,682 @@ window.DDV_QUESTS = [
       "Robe Maison des nœuds"
     ],
     "unknown": false
+  },
+  {
+    "id": "story-mickey-memories",
+    "name": "Souvenirs de Mickey",
+    "villager": "Mickey",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Les Outils Royaux"
+    ],
+    "manual": [],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Entrer chez Mickey et retirer les épines nocturnes",
+      "Examiner le souvenir apparu",
+      "Discuter avec Mickey",
+      "Déterrer la recette près du restaurant de Rémy",
+      "Apprendre la recette de salade de fruits",
+      "Retrouver Mickey"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-mickey-foodception",
+    "name": "Passion culinaire",
+    "villager": "Mickey",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Souvenirs de Mickey"
+    ],
+    "manual": [],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Rejoindre Mickey au jardin",
+      "Retirer les épines nocturnes",
+      "Apprendre la recette des crackers",
+      "Planter et arroser le blé puis le récolter",
+      "Cueillir des pommes",
+      "Retrouver Mickey chez toi",
+      "Installer la cuisinière",
+      "Préparer des crackers et une salade de fruits",
+      "Parler à Mickey"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Cuisinière"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-mickey-hangin",
+    "name": "Sortir avec Mickey",
+    "villager": "Mickey",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": 2,
+    "requires": [],
+    "manual": [
+      "Progresser avec Picsou"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Réunir des marguerites blanches",
+      "Réunir des penstemons tombants bleus",
+      "Réunir du bois tendre",
+      "Construire un grand nichoir à un établi",
+      "Installer le nichoir dans la vallée",
+      "Retrouver Mickey"
+    ],
+    "quantities": [
+      3,
+      3,
+      8,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Marguerite blanche",
+      "Penstemon tombant bleu",
+      "Bois tendre",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "150 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-mickey-missing-minnie",
+    "name": "Minnie a disparu",
+    "villager": "Mickey",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": 3,
+    "requires": [
+      "Sortir avec Mickey"
+    ],
+    "manual": [],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Cuisiner des sandwichs au poisson",
+      "Préparer des crudités",
+      "Remettre les plats à Mickey",
+      "Accompagner Mickey au lieu du pique-nique dans la Prairie tranquille",
+      "Discuter avec Mickey"
+    ],
+    "quantities": [
+      2,
+      5,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Sandwich au poisson",
+      "Crudités",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "310 points d’amitié"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-mickey-shadows-bows",
+    "name": "Ombre et Nœuds",
+    "villager": "Mickey",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": 6,
+    "requires": [
+      "Minnie a disparu"
+    ],
+    "manual": [],
+    "characters": [
+      "Mickey",
+      "Dingo",
+      "Picsou"
+    ],
+    "steps": [
+      "Récupérer le nœud enchanté auprès de Mickey",
+      "Évoquer Minnie avec Dingo",
+      "Évoquer Minnie avec Picsou",
+      "Retrouver Mickey",
+      "Rejoindre le puits de l’Esplanade avec Mickey",
+      "Discuter avec Minnie",
+      "Assister à leurs retrouvailles"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-mickey-secret-door",
+    "name": "La porte secrète",
+    "villager": "Mickey",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": 10,
+    "requires": [
+      "Amplification de souvenirs"
+    ],
+    "manual": [
+      "Débloquer le Plateau ensoleillé"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Ouvrir le coffre magique de Mickey et examiner le souvenir",
+      "Repérer le rideau cachant la porte dans le Château des rêves",
+      "Parler à Mickey",
+      "Trouver une aigue-marine",
+      "Trouver un grenat",
+      "Trouver une citrine",
+      "Trouver une tourmaline",
+      "Insérer les gemmes dans les emplacements de la porte",
+      "Entrer et retrouver Mickey"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      1,
+      1,
+      1,
+      1,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      "Aigue-marine",
+      "Grenat",
+      "Citrine",
+      "Tourmaline",
+      null,
+      null
+    ],
+    "rewards": [
+      "Fontaine féérique"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-mickey-flower-power",
+    "name": "Le pouvoir des fleurs",
+    "villager": "Mickey",
+    "category": "Quêtes amitié",
+    "world": "Île de l’éternité",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Débloquer la Promenade dans les Méandres sauvages"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "steps": [
+      "Cueillir des fleurs de verre bleues",
+      "Cueillir des oiseaux de paradis oranges",
+      "Cueillir des attrape-mouches vertes",
+      "Remettre les fleurs à Mickey",
+      "Offrir les fleurs à Merlin ou Ursula"
+    ],
+    "quantities": [
+      6,
+      6,
+      6,
+      null,
+      null
+    ],
+    "resources": [
+      "Fleur de verre bleue",
+      "Oiseau de paradis orange",
+      "Attrape-mouche verte",
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-meadow",
+    "name": "Reconstruction de la vallée : Prairie tranquille",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "L’amitié avant tout"
+    ],
+    "manual": [],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Prairie tranquille avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-beach",
+    "name": "Reconstruction de la vallée : Plage enchantée",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Avec de grands pouvoirs"
+    ],
+    "manual": [],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Plage enchantée avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-forest",
+    "name": "Reconstruction de la vallée : Forêt du Courage",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Terminer la quête Perdu dans le bosquet ténébreux"
+    ],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Forêt du Courage avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-glade",
+    "name": "Reconstruction de la vallée : Bayou de la Confiance",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Terminer la quête La malédiction"
+    ],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Bayou de la Confiance avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-plateau",
+    "name": "Reconstruction de la vallée : Plateau ensoleillé",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Terminer la quête Nature et soin"
+    ],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Plateau ensoleillé avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-heights",
+    "name": "Reconstruction de la vallée : Hauteurs glacées",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Terminer la quête Le grand blizzard"
+    ],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Hauteurs glacées avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-rebuild-forgotten",
+    "name": "Reconstruction de la vallée : Terres oubliées",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Deux, trois choses à régler"
+    ],
+    "manual": [],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Décorer le biome Terres oubliées avec des meubles",
+      "Retrouver Picsou"
+    ],
+    "quantities": [
+      10,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "story-scrooge-new-adventures",
+    "name": "C’est parti pour de nouvelles aventures",
+    "villager": "Picsou",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Accéder au Port antique"
+    ],
+    "characters": [
+      "Picsou"
+    ],
+    "steps": [
+      "Ramasser le panneau du magasin abandonné au Port antique",
+      "Présenter le panneau à Picsou",
+      "Extraire du quartz",
+      "Extraire du cuivre",
+      "Déterrer des perles",
+      "Livrer les matériaux à Picsou",
+      "Activer le panneau du magasin",
+      "Parler à Picsou"
+    ],
+    "quantities": [
+      null,
+      null,
+      15,
+      25,
+      24,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      "Quartz",
+      "Cuivre",
+      "Perle",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Magasin de Picsou sur l’Île de l’éternité"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-sock-thief",
+    "name": "Le voleur de chaussettes extraterrestre frappe encore !",
+    "villager": "Donald",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Le mystère des chaussettes volées"
+    ],
+    "manual": [
+      "Attendre cinq jours après la première quête et trouver la deuxième chaussette"
+    ],
+    "characters": [
+      "Donald",
+      "Dingo"
+    ],
+    "steps": [
+      "Ramasser la deuxième chaussette dans la Prairie tranquille",
+      "Rapporter la chaussette à Dingo",
+      "Enlever les déchets chez Dingo",
+      "Récupérer la fourrure bleue",
+      "Confier la fourrure à Donald"
+    ],
+    "quantities": [
+      null,
+      null,
+      5,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-built-to-destroy",
+    "name": "Fait pour tout détruire !",
+    "villager": "Donald",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "level": null,
+    "requires": [
+      "Le voleur de chaussettes extraterrestre frappe encore !"
+    ],
+    "manual": [
+      "Attendre cinq jours après la deuxième quête et trouver la troisième chaussette"
+    ],
+    "characters": [
+      "Donald",
+      "Mickey",
+      "Kristoff",
+      "Merlin"
+    ],
+    "steps": [
+      "Ramasser la troisième chaussette",
+      "Interroger Mickey",
+      "Interroger Kristoff",
+      "Rendre la chaussette à Merlin",
+      "Débarrasser la bibliothèque de Merlin",
+      "Ramasser la griffe mystérieuse",
+      "Remettre la griffe à Donald",
+      "Installer la balise sur le Rocher du Crâne",
+      "Rencontrer Stitch",
+      "Retourner voir Donald",
+      "Placer la maison de Stitch",
+      "Payer la construction de la maison",
+      "Retrouver Stitch"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10000,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Stitch",
+      "Réserve de chaussettes de Stitch"
+    ],
+    "unknown": false
   }
 ];
