@@ -1267,5 +1267,423 @@ window.DDV_QUESTS = [
     ],
     "characters": [],
     "unknown": false
+  },
+  {
+    "id": "friendship-minnie-language-flowers",
+    "name": "Le langage des fleurs",
+    "villager": "Minnie",
+    "level": 2,
+    "steps": [
+      "Accompagner Minnie dans la forêt",
+      "Réunir 6 × Lys étoilé bleu",
+      "Remettre les lys à Minnie",
+      "Réunir 1 × Hydrangée blanche et rouge",
+      "Réunir 4 × Campanule rouge",
+      "Utiliser le pot spécial fourni par Minnie pour fabriquer la composition florale",
+      "Présenter la composition à Minnie",
+      "Offrir la composition à Mickey",
+      "Retrouver Minnie"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Forêt du courage",
+      "Débloquer la Plage enchantée",
+      "Progresser avec Merlin et Mickey"
+    ],
+    "characters": [
+      "Minnie",
+      "Mickey",
+      "Merlin"
+    ],
+    "rewards": [
+      "260 points d’amitié"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      null,
+      6,
+      null,
+      1,
+      4,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      "Lys étoilé bleu",
+      null,
+      "Hydrangée blanche et rouge",
+      "Campanule rouge",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-minnie-memory-trail",
+    "name": "Sur la trace du souvenir de Minnie",
+    "villager": "Minnie",
+    "level": 4,
+    "steps": [
+      "Accompagner Minnie près de l’étang de la Prairie tranquille",
+      "Discuter avec Minnie",
+      "Emprunter l’amplificateur de Dreamlight à Mickey",
+      "Examiner la canne à pêche scintillante dans la Prairie",
+      "Parler à Minnie",
+      "Examiner le chapeau scintillant sur la plage",
+      "Parler à Minnie",
+      "Examiner le paquet scintillant dans la forêt",
+      "Parler à Minnie",
+      "Accompagner Minnie auprès de Mickey",
+      "Écouter leur échange",
+      "Parler à Mickey",
+      "Parler à Minnie"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Forêt du courage",
+      "Débloquer la Plage enchantée"
+    ],
+    "characters": [
+      "Minnie"
+    ],
+    "rewards": [
+      "530 points d’amitié"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-minnie-old-times",
+    "name": "En souvenir du bon vieux temps",
+    "villager": "Minnie",
+    "level": 7,
+    "steps": [
+      "Réunir 10 × Pierre",
+      "Réunir 10 × Bois dur",
+      "Réunir 10 × Lingot de fer",
+      "Réunir 10 × Argile",
+      "Discuter avec Minnie",
+      "Construire une horloge rustique",
+      "Installer l’horloge dans la Vallée",
+      "Retrouver Minnie"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer le Bayou de la Confiance",
+      "Débloquer le Plateau ensoleillé"
+    ],
+    "characters": [
+      "Minnie"
+    ],
+    "rewards": [
+      "1320 points d’amitié",
+      "Chapeau de paille",
+      "Salopette en jean"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      10,
+      10,
+      10,
+      10,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Pierre",
+      "Bois dur",
+      "Lingot de fer",
+      "Argile",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-minnie-club-renewal",
+    "name": "Le renouveau du comité",
+    "villager": "Minnie",
+    "level": 10,
+    "steps": [
+      "Chercher la vieille bannière au pied d’un arbre à gauche de la maison de Mère Gothel",
+      "La montrer à Minnie",
+      "Réunir 20 × Tissu",
+      "Réunir 10 × Pépite d’or",
+      "Fabriquer la teinture rouge",
+      "Créer la nouvelle bannière",
+      "Installer la bannière chez soi",
+      "Organiser la réunion du comité",
+      "Discuter avec Minnie"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer le Bayou de la Confiance",
+      "Débloquer le Plateau ensoleillé",
+      "Débloquer les Hauteurs glacées"
+    ],
+    "characters": [
+      "Minnie",
+      "Anna",
+      "Woody"
+    ],
+    "rewards": [
+      "1850 points d’amitié",
+      "Robe de soirée de Minnie"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      20,
+      10,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      "Tissu",
+      "Pépite d’or",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-minnie-very-magical",
+    "name": "Une Minnie très magique",
+    "villager": "Minnie",
+    "level": null,
+    "steps": [
+      "Trouver le livre jaune près du puits de l’Esplanade",
+      "Remettre le livre à Minnie",
+      "Consulter Merlin",
+      "Parler à Vaiana, Anna et Elsa",
+      "Réunir 6 × Éclat de rêve",
+      "Remettre les éclats à Merlin",
+      "Rassurer Minnie"
+    ],
+    "requires": [
+      "Sur la trace du souvenir de Minnie"
+    ],
+    "manual": [],
+    "characters": [
+      "Minnie",
+      "Merlin",
+      "Vaiana",
+      "Anna",
+      "Elsa"
+    ],
+    "rewards": [
+      "50 argiles",
+      "500 pièces étoiles"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      6,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      "Éclat de rêve",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-mickey-memory-magnification",
+    "name": "Amplification de souvenirs",
+    "villager": "Mickey",
+    "level": 8,
+    "steps": [
+      "Réunir 1 × Émeraude",
+      "Réunir 2 × Bois dur",
+      "Réunir 6 × Pièce de bricolage",
+      "Fabriquer l’amplificateur de Dreamlight",
+      "Parler à Mickey",
+      "Trouver Minnie et lui parler",
+      "Retourner auprès de Mickey",
+      "Placer la maison de Minnie",
+      "Financer sa construction (5 000 pièces étoiles)",
+      "Accueillir Minnie",
+      "Faire le point avec Mickey"
+    ],
+    "requires": [],
+    "manual": [
+      "Débloquer la Forêt du courage"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "rewards": [
+      "770 points d’amitié",
+      "Déblocage de Minnie et de sa maison"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      1,
+      2,
+      6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Émeraude",
+      "Bois dur",
+      "Pièce de bricolage",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "friendship-mickey-you-have-mail",
+    "name": "Tu as du courrier !",
+    "villager": "Mickey",
+    "level": null,
+    "steps": [
+      "Parler à Mickey",
+      "Placer la maison de Daisy",
+      "Financer la construction (20 000 pièces étoiles)",
+      "Accueillir Daisy",
+      "Parler à Daisy chez elle",
+      "Réunir 3 × Éclat de rêve",
+      "Réunir 5 × Carotte",
+      "Réunir 3 × Topaze",
+      "Réunir 3 × Marguerite blanche",
+      "Fabriquer et utiliser l’élixir d’amplification",
+      "Arroser la boutique miniature",
+      "Ramasser la boutique puis la placer dans la Vallée",
+      "Entrer dans la boutique et parler à Daisy",
+      "Exposer une création personnalisée",
+      "Parler à Daisy",
+      "Réaliser un défi de la boutique avec des vêtements et meubles non personnalisés",
+      "Faire le point avec Daisy"
+    ],
+    "requires": [],
+    "manual": [
+      "Terminer Foi, confiance et poussière de pixels (Vanellope)",
+      "Placer la station de visite de la Vallée"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "rewards": [
+      "500 points d’amitié",
+      "Déblocage de Daisy, de sa maison et de la boutique"
+    ],
+    "world": "Vallée",
+    "category": "Quêtes amitié",
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      3,
+      5,
+      3,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Éclat de rêve",
+      "Carotte",
+      "Topaze",
+      "Marguerite blanche",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
   }
 ];
