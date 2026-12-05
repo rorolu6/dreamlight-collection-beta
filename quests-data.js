@@ -943,7 +943,7 @@ window.DDV_QUESTS = [
       "Retourner voir Merlin"
     ],
     "requires": [
-      "Le Château ténébreux"
+      "Le Remémoré"
     ],
     "manual": [],
     "characters": [],
@@ -3790,5 +3790,191 @@ window.DDV_QUESTS = [
       "Réserve de chaussettes de Stitch"
     ],
     "unknown": false
+  },
+  {
+    "id": "story-merlin-the-remembered",
+    "name": "Le Remémoré",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "level": null,
+    "requires": [
+      "Le Château ténébreux"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "steps": [
+      "Se diriger vers la lumière",
+      "Échanger avec l’Oublié près du bac à sable et utiliser sa magie",
+      "Rejoindre le lit et y concentrer sa magie",
+      "Rejoindre le bureau et y concentrer sa magie",
+      "Rejoindre la bibliothèque et y concentrer sa magie",
+      "Parler à l’Oublié"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Fin de l’intrigue principale et générique"
+    ]
+  },
+  {
+    "id": "story-merlin-the-memento",
+    "name": "L’objet souvenir",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Avoir obtenu un objet souvenir"
+    ],
+    "characters": [],
+    "unknown": false,
+    "steps": [
+      "Trouver un premier objet souvenir au cours d’une quête",
+      "Présenter cet objet à Merlin"
+    ],
+    "quantities": [
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "rewards": []
+  },
+  {
+    "id": "story-merlin-the-moose-hunt",
+    "name": "La Chasse à l’élan",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "level": null,
+    "requires": [
+      "L’objet souvenir"
+    ],
+    "manual": [
+      "Avoir trouvé les six objets souvenirs"
+    ],
+    "characters": [],
+    "unknown": false,
+    "steps": [
+      "Discuter des objets souvenirs avec Merlin",
+      "Réunir les six objets souvenirs",
+      "Réunir des pierres",
+      "Réunir des cristaux de Vitalys",
+      "Retrouver Merlin dans les mines de Vitalys",
+      "Suivre Mickey vers le portail",
+      "Choisir Pluto comme compagnon actif",
+      "Faire le point avec Merlin",
+      "Installer l’étagère d’exposition dans la Vallée",
+      "Terminer la discussion avec Merlin"
+    ],
+    "quantities": [
+      null,
+      6,
+      15,
+      10,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      "Pierre",
+      "Cristal de Vitalys",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Pluto (compagnon)",
+      "Étagère d’exposition"
+    ]
+  },
+  {
+    "id": "story-merlin-on-the-path-of-stars",
+    "name": "Sur la voie des étoiles",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "level": null,
+    "requires": [],
+    "manual": [
+      "Avoir accès à la quête dans le jeu"
+    ],
+    "characters": [],
+    "unknown": false,
+    "steps": [
+      "Discuter avec Merlin du Tableau des événements",
+      "Installer le tableau dans la Vallée",
+      "Revoir Merlin",
+      "Consulter le Voyage de l’astronome depuis le tableau",
+      "Récupérer les jetons du devoir d’installation",
+      "Échanger des jetons contre une première récompense",
+      "Discuter avec Merlin des fragments stellaires",
+      "Obtenir quatre récompenses de la première page",
+      "Revoir Merlin",
+      "Porter un vêtement du Voyage de l’astronome",
+      "Accomplir trois devoirs de routine",
+      "Obtenir toutes les récompenses de cette voie",
+      "Parler une dernière fois à Merlin"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4,
+      null,
+      null,
+      3,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Accès au Tableau des événements"
+    ]
   }
 ];
