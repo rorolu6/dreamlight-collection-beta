@@ -797,5 +797,475 @@ window.DDV_QUESTS = [
       null,
       5
     ]
+  },
+  {
+    "id": "story-merlin-forgotten-relics",
+    "name": "Les Reliques oubliées",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin et le suivre chez Mickey",
+      "Ramasser le livre sur la table basse",
+      "Présenter le livre à Merlin",
+      "Terminer les quatre quêtes de reliques"
+    ],
+    "requires": [],
+    "manual": [
+      "Terminer Les miracles demandent du temps et Ce qu’on laisse derrière (Marraine la Fée)",
+      "Attendre une journée après ces quêtes"
+    ],
+    "characters": [],
+    "unknown": false
+  },
+  {
+    "id": "story-forgotten-relics-storybook",
+    "name": "Reliques oubliées : Livre d’histoires",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Récupérer le livre chez Mickey",
+      "Parler à Mickey de son origine"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir commencé Les Reliques oubliées"
+    ],
+    "characters": [
+      "Mickey"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-forgotten-relics-beach-toys",
+    "name": "Reliques oubliées : Jouets de plage",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Ramasser les jouets dans la grotte maudite de la Plage enchantée",
+      "Interroger Ursula",
+      "Discuter avec Vaiana"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir commencé Les Reliques oubliées"
+    ],
+    "characters": [
+      "Ursula",
+      "Vaiana"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-forgotten-relics-blanket",
+    "name": "Reliques oubliées : Couverture",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Trouver la couverture dans la chambre secrète des Hauteurs glacées",
+      "Parler à Olaf",
+      "Parler à Elsa"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir commencé Les Reliques oubliées"
+    ],
+    "characters": [
+      "Olaf",
+      "Elsa"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-forgotten-relics-drawing",
+    "name": "Reliques oubliées : Le dessin",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Récupérer le dessin dans la grotte de Scar au Plateau ensoleillé",
+      "Montrer le dessin à Scar"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir commencé Les Reliques oubliées"
+    ],
+    "characters": [
+      "Scar"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "story-merlin-dark-castle",
+    "name": "Le Château ténébreux",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Remettre les quatre reliques à Merlin",
+      "Suivre Merlin au puits de l’Esplanade et entrer dans le portail",
+      "Éliminer les épines qui gênent le passage",
+      "Enfiler une couronne et des ailes (ou récupérer les accessoires en carton dans les armoires)",
+      "Franchir la première porte",
+      "Prendre la laitue, le sel et les pousses disponibles dans le château",
+      "Préparer la salade de pousses d’épines nocturnes et la donner à Frédégonde",
+      "Photographier la porte invisible pour la révéler",
+      "Briser les pics de glace et récupérer les quatre torches",
+      "Placer les torches autour du puits en suivant les symboles lunaires",
+      "Pêcher la clé dans le cercle orange du puits",
+      "Ouvrir la porte verrouillée",
+      "Rejoindre l’Oublié",
+      "Utiliser la magie sur le bac à sable, le lit, le bureau et la bibliothèque en parlant à l’Oublié"
+    ],
+    "requires": [
+      "Les Reliques oubliées",
+      "Reliques oubliées : Livre d’histoires",
+      "Reliques oubliées : Jouets de plage",
+      "Reliques oubliées : Couverture",
+      "Reliques oubliées : Le dessin"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false
+  },
+  {
+    "id": "story-merlin-odds-and-ends",
+    "name": "Deux, trois choses à régler",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Discuter avec l’Oublié pour recevoir l’orbe du Souvenir",
+      "Placer l’orbe dans le pilier des Terres oubliées",
+      "Retourner voir Merlin"
+    ],
+    "requires": [
+      "Le Château ténébreux"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false
+  },
+  {
+    "id": "story-merlin-port-of-many-worlds",
+    "name": "Le Port des mondes multiples",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin après avoir rencontré l’hologramme de Jafar",
+      "Rejoindre Merlin au Château des rêves",
+      "Suivre Merlin au deuxième étage jusqu’au portail",
+      "Discuter avec Merlin pour ouvrir le passage au Port de la poussière d’étoiles",
+      "Parler une dernière fois à Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir rencontré Jafar sous forme d’hologramme"
+    ],
+    "characters": [],
+    "unknown": false
+  },
+  {
+    "id": "story-merlin-sunken-ruins",
+    "name": "Les ruines submergées",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin dans sa bibliothèque",
+      "Trouver 3 flammèches dans les royaumes de Vaiana, Ratatouille ou WALL-E",
+      "Trouver 4 flammèches près du puits de l’Esplanade",
+      "Trouver 4 flammèches près du puits des Quais du Port antique",
+      "Apporter les flammèches à Merlin",
+      "Suivre Merlin jusqu’aux Ruines antiques et ouvrir l’accès",
+      "Entrer puis parler à Merlin",
+      "Photographier le piédestal de la salle ouest",
+      "Photographier le terminal de la salle nord",
+      "Photographier les notes de musique de la salle est",
+      "Retourner voir Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Terminer Ton éternelle récompense (Jafar)"
+    ],
+    "characters": [],
+    "unknown": false,
+    "quantities": [
+      null,
+      3,
+      4,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-does-not-compute",
+    "name": "Incompatible",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "EVE",
+    "steps": [
+      "Parler à EVE et examiner sa carte",
+      "Pêcher la dalle antique près du jardin secret de WALL-E et EVE",
+      "Extraire le dictionnaire antique près du camp de Gaston",
+      "Trouver le plan du processeur derrière la cascade avec le sablier",
+      "Déterrer le cristal du processeur sur la plage de la Cour",
+      "Déterrer la sphère énergétique près de la statue des Prés",
+      "Fabriquer le processeur antique à la table de courbage temporel et le donner à EVE",
+      "Photographier la table basse, le lit et la lampe chez EVE",
+      "Collecter 10 verres d’oasis",
+      "Collecter 15 morceaux de plastique",
+      "Collecter 15 cuivres",
+      "Fabriquer 3 pièces mécaniques",
+      "Fabriquer 2 lingots de laiton",
+      "Fabriquer l’adaptateur universel et le remettre à EVE"
+    ],
+    "requires": [
+      "Les ruines submergées"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10,
+      15,
+      15,
+      3,
+      2,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Verre d’oasis",
+      "Morceau de plastique",
+      "Cuivre",
+      "Pièces mécaniques",
+      "Lingot de laiton",
+      null
+    ]
+  },
+  {
+    "id": "story-hero-pose",
+    "name": "Pose de héros",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Gaston",
+    "steps": [
+      "Parler à Gaston",
+      "Récupérer les œufs dorés, le fromage précieux, le gibier vieilli, le lait doré et le poivron doré dans la grotte",
+      "Cuisiner une omelette dorée et la donner à Gaston",
+      "Fabriquer 5 lingots de bronze",
+      "Réunir 3 jades",
+      "Réunir 1 miellite",
+      "Réunir 1 alexandrite",
+      "Réunir 1 spinelle",
+      "Ramasser la peinture près du chevalet de Raiponce",
+      "Fabriquer LeFou Brillant et le remettre à Gaston"
+    ],
+    "requires": [
+      "Les ruines submergées"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      5,
+      3,
+      1,
+      1,
+      1,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      "Lingot de bronze",
+      "Jade",
+      "Miellite",
+      "Alexandrite",
+      "Spinelle",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-all-right-notes",
+    "name": "Les notes justes",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Raiponce",
+    "steps": [
+      "Parler à Raiponce",
+      "Récupérer la recette de Mère Gothel dans sa tour et la lire",
+      "Retourner voir Raiponce",
+      "Déterrer les graines violettes sur la Promenade, les planter et les arroser",
+      "Attendre 20 minutes puis récolter",
+      "Réunir 2 majesthés",
+      "Réunir 1 paprika",
+      "Réunir 1 igname",
+      "Réunir 1 navet",
+      "Réunir 1 agave",
+      "Préparer la soupe et la tisane de Mère Gothel",
+      "Donner les préparations à Raiponce",
+      "Attendre environ 5 minutes et lui reparler"
+    ],
+    "requires": [
+      "Les ruines submergées"
+    ],
+    "manual": [],
+    "characters": [],
+    "unknown": false,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      2,
+      1,
+      1,
+      1,
+      1,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Majesthé",
+      "Paprika",
+      "Igname",
+      "Navet",
+      "Agave",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-merlin-bit-of-help",
+    "name": "Un peu d’aide de tes amis",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Retourner aux Ruines antiques et parler à EVE, Gaston et Raiponce",
+      "Dans la salle nord, récupérer les trois bobines en brisant les rochers dans les salles nord, centrale et immergée",
+      "Installer les bobines dans les niches et monter sur la dalle derrière la console",
+      "Parler à EVE",
+      "Dans la salle ouest, dégager le piédestal et parler à Gaston",
+      "Placer LeFou Brillant à droite et se tenir sur le piédestal gauche",
+      "Dans la salle est, retirer les débris et lire l’indice",
+      "Monter les trois notes respectivement de 2, 5 et 4 crans",
+      "Se placer sur la dalle à gauche et parler à Raiponce",
+      "Se placer sur la dalle face à l’entrée pour ouvrir la trappe",
+      "Descendre et rejoindre Oswald"
+    ],
+    "requires": [
+      "Les ruines submergées",
+      "Incompatible",
+      "Pose de héros",
+      "Les notes justes"
+    ],
+    "manual": [],
+    "characters": [
+      "EVE",
+      "Gaston",
+      "Raiponce"
+    ],
+    "unknown": false,
+    "quantities": [
+      null,
+      3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "story-merlin-monochrome-mystery",
+    "name": "Le mystère monochrome",
+    "category": "Quêtes histoires",
+    "world": "Île de l’éternité",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin puis à EVE, Gaston et Raiponce",
+      "Photographier les livres noirs et blancs dans la chambre secrète derrière la cascade des Quais",
+      "Photographier les caisses monochromes près de l’épave de Gaston au Désert",
+      "Photographier le bateau monochrome dans les arbres du Bosquet",
+      "Faire le point avec Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Terminer L’Étincelle de l’imagination (Oswald)"
+    ],
+    "characters": [],
+    "unknown": false
   }
 ];
