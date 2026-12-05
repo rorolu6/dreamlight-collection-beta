@@ -2533,5 +2533,585 @@ window.DDV_QUESTS = [
       "Verres des ténèbres"
     ],
     "unknown": false
+  },
+  {
+    "id": "friendship-donald-house",
+    "name": "Une maison digne d’un canard",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Donald",
+    "level": 1,
+    "requires": [],
+    "characters": [
+      "Donald",
+      "Picsou"
+    ],
+    "manual": [
+      "Avancer avec Kristoff",
+      "Ouvrir la Plage enchantée"
+    ],
+    "steps": [
+      "Consulter Picsou au sujet du bateau",
+      "Réunir 16 × Bois tendre",
+      "Réunir 8 × Bois dur",
+      "Réunir 2 × Lingot de fer",
+      "Réunir 4 × Corde",
+      "Fabriquer le kit de réparation",
+      "Remettre le kit à Donald",
+      "Réparer le bateau via le panneau de Picsou",
+      "Ramasser les trophées",
+      "Ramasser les cruches",
+      "Ramasser le livre et le bric-à-brac",
+      "Remettre les objets à Donald",
+      "Examiner la capsule rouillée",
+      "Discuter du souvenir avec Donald"
+    ],
+    "quantities": [
+      null,
+      16,
+      8,
+      2,
+      4,
+      null,
+      null,
+      null,
+      2,
+      2,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      "Bois tendre",
+      "Bois dur",
+      "Lingot de fer",
+      "Corde",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-fishy-dispute",
+    "name": "Une dispute qui sent le poisson",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Donald",
+    "level": 4,
+    "requires": [
+      "Une maison digne d’un canard"
+    ],
+    "characters": [
+      "Donald"
+    ],
+    "manual": [
+      "Ouvrir le Plateau ensoleillé"
+    ],
+    "steps": [
+      "Porter les cuissardes vertes",
+      "Pêcher en mer sur la Plage enchantée",
+      "Retrouver Donald",
+      "Pêcher au cercle orange indiqué",
+      "Examiner la capsule trouvée",
+      "Discuter du souvenir",
+      "Creuser au sud du puits du Plateau",
+      "Remettre la capsule scellée à Donald"
+    ],
+    "quantities": [
+      null,
+      10,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-forgotten-project",
+    "name": "Le projet oublié",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Donald",
+    "level": 6,
+    "requires": [
+      "Une dispute qui sent le poisson"
+    ],
+    "characters": [
+      "Donald",
+      "Merlin",
+      "Mickey"
+    ],
+    "manual": [
+      "Avancer avec Mickey",
+      "Ouvrir le Bayou de la confiance"
+    ],
+    "steps": [
+      "Consulter Merlin",
+      "Réunir 2 × Bromélie jaune",
+      "Réunir 3 × Joubarbe rose",
+      "Réunir 2 × Asclépiade blanche",
+      "Réunir 3 × Hydrangée bleue",
+      "Réunir 1 × Fiole vide",
+      "Fabriquer Odorous Magnificus",
+      "Remettre le mélange à Merlin",
+      "Ouvrir la capsule et consulter Donald",
+      "Repérer les caisses au Plateau ensoleillé",
+      "Emprunter l’amplificateur de Mickey",
+      "Extraire les caisses avec l’amplificateur",
+      "Rendre les caisses à Donald"
+    ],
+    "quantities": [
+      null,
+      2,
+      3,
+      2,
+      3,
+      1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      3,
+      null
+    ],
+    "resources": [
+      null,
+      "Bromélie jaune",
+      "Joubarbe rose",
+      "Asclépiade blanche",
+      "Hydrangée bleue",
+      "Fiole vide",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-fountain",
+    "name": "La fontaine de Dreamlight",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Donald",
+    "level": 10,
+    "requires": [
+      "Le projet oublié"
+    ],
+    "characters": [
+      "Donald"
+    ],
+    "manual": [
+      "Ouvrir les Terres oubliées"
+    ],
+    "steps": [
+      "Inspecter le camp du Plateau avec Donald",
+      "Lui remettre les trouvailles",
+      "Déterrer les plans au camp des Terres oubliées",
+      "Examiner le souvenir et consulter Donald",
+      "Réunir 35 × Pierre",
+      "Réunir 5 × Lingot de fer",
+      "Réunir 18 × Terre",
+      "Réunir 8 × Bois dur",
+      "Réunir 10 × Argile",
+      "Construire la fontaine",
+      "Remettre la fontaine à Donald",
+      "Installer le ruban et célébrer l’inauguration"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      35,
+      5,
+      18,
+      8,
+      10,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      "Pierre",
+      "Lingot de fer",
+      "Terre",
+      "Bois dur",
+      "Argile",
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Veste de marin de Donald"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-donald-stolen-socks",
+    "name": "Le mystère des chaussettes volées",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Donald",
+    "level": null,
+    "requires": [
+      "Une maison digne d’un canard"
+    ],
+    "characters": [
+      "Donald"
+    ],
+    "manual": [
+      "Trouver la chaussette gluante sur la Plage enchantée"
+    ],
+    "steps": [
+      "Identifier le propriétaire de la chaussette",
+      "Enlever les déchets du bateau",
+      "Récupérer l’appareil inconnu",
+      "Présenter l’appareil à Donald"
+    ],
+    "quantities": [
+      null,
+      5,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-daisy-trouble",
+    "name": "Prise de bec",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Daisy",
+    "level": 2,
+    "requires": [
+      "Tu as du courrier !"
+    ],
+    "characters": [
+      "Daisy",
+      "Donald",
+      "Kristoff",
+      "Rémy"
+    ],
+    "manual": [
+      "Avancer avec Kristoff et Rémy",
+      "Ouvrir la Plage enchantée"
+    ],
+    "steps": [
+      "Récupérer les mochas chez Rémy",
+      "Livrer les boissons et consulter le couple",
+      "Nettoyer les taches",
+      "Ramasser les pots brisés",
+      "Discuter avec Daisy puis Donald",
+      "Réunir 5 × Éclat de rêve",
+      "Réunir 25 × Bois dur",
+      "Réunir 6 × Pièce de bricolage",
+      "Réunir 4 × Lingot de fer",
+      "Cultiver puis récolter du blé, des carottes et de la canne à sucre (quantités à vérifier en jeu)",
+      "Livrer les légumes à Daisy",
+      "Assister à la surprise de Donald",
+      "Parler à Daisy"
+    ],
+    "quantities": [
+      2,
+      null,
+      4,
+      3,
+      null,
+      5,
+      25,
+      6,
+      4,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Mocha",
+      null,
+      null,
+      null,
+      null,
+      "Éclat de rêve",
+      "Bois dur",
+      "Pièce de bricolage",
+      "Lingot de fer",
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [],
+    "unknown": false
+  },
+  {
+    "id": "friendship-daisy-bowtique",
+    "name": "Maison des nœuds",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Daisy",
+    "level": 4,
+    "requires": [
+      "Prise de bec"
+    ],
+    "characters": [
+      "Daisy",
+      "Minnie",
+      "Mirabel",
+      "Anna",
+      "Picsou",
+      "Ursula",
+      "Rémy"
+    ],
+    "manual": [
+      "Avancer avec Mickey et Merlin"
+    ],
+    "steps": [
+      "Réunir 30 × Fibre",
+      "Réunir 30 × Bois tendre",
+      "Réunir 3 × Hydrangée bleue",
+      "Réunir 5 × Penstemon tombant rouge",
+      "Emprunter la machine à coudre de Mirabel",
+      "Livrer le matériel à Minnie",
+      "Proposer la collection à Picsou",
+      "Porter la chemise et prendre des clichés",
+      "Installer des meubles amusants sur la plage",
+      "Photographier la tenue décontractée sur la plage",
+      "Photographier la tenue élégante violette au château",
+      "Distribuer les cartes à Ursula, Anna et Rémy en tenue de la marque",
+      "Assister à la discussion avec Picsou",
+      "Retrouver Daisy"
+    ],
+    "quantities": [
+      30,
+      30,
+      3,
+      5,
+      null,
+      null,
+      null,
+      3,
+      4,
+      3,
+      3,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      "Fibre",
+      "Bois tendre",
+      "Hydrangée bleue",
+      "Penstemon tombant rouge",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Chemise Maison des nœuds"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-daisy-ask",
+    "name": "Questions à Daisy",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Daisy",
+    "level": 7,
+    "requires": [
+      "Maison des nœuds"
+    ],
+    "characters": [
+      "Daisy",
+      "Anna",
+      "Merlin",
+      "Minnie",
+      "Vanellope",
+      "Kristoff",
+      "Mère Gothel"
+    ],
+    "manual": [
+      "Ouvrir les Hauteurs glacées et le Plateau ensoleillé"
+    ],
+    "steps": [
+      "Réunir 15 × Bois dur",
+      "Réunir 3 × Lingot de fer",
+      "Réunir 5 × Améthyste",
+      "Construire et livrer la boîte à conseils",
+      "Photographier le Saule géant",
+      "Photographier le pilier de l’Amitié",
+      "Photographier une statue de la Grotte mystique",
+      "Remettre les photos à Minnie",
+      "Consulter le courrier",
+      "Réunir 10 × Tissu",
+      "Réunir 3 × Lingot d’or",
+      "Réunir 10 × Bromélie",
+      "Aider Vanellope",
+      "Terminer Kristoff : un romantique en devenir",
+      "Remettre la lettre suivante à Daisy",
+      "Installer un siège extérieur dans le Bayou",
+      "Installer une table extérieure dans le Bayou",
+      "Installer des décorations décontractées dans le Bayou",
+      "Consulter Mère Gothel puis Daisy"
+    ],
+    "quantities": [
+      15,
+      3,
+      5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10,
+      3,
+      10,
+      null,
+      null,
+      null,
+      1,
+      1,
+      3,
+      null
+    ],
+    "resources": [
+      "Bois dur",
+      "Lingot de fer",
+      "Améthyste",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "Tissu",
+      "Lingot d’or",
+      "Bromélie",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Boîte à conseils de Daisy"
+    ],
+    "unknown": false
+  },
+  {
+    "id": "friendship-daisy-glitter",
+    "name": "Le gala pailleté",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Daisy",
+    "level": 10,
+    "requires": [
+      "Questions à Daisy"
+    ],
+    "characters": [
+      "Daisy",
+      "Stitch",
+      "Rémy",
+      "Minnie",
+      "Vanellope",
+      "Kristoff",
+      "Picsou"
+    ],
+    "manual": [],
+    "steps": [
+      "Récupérer le banquet chez Rémy",
+      "Porter la chemise de la marque et trois vêtements élégants",
+      "Participer au gala au château",
+      "Photographier les invités",
+      "Interroger Vanellope puis Kristoff",
+      "Informer Daisy et questionner Picsou",
+      "Suivre les paillettes jusqu’à la plage",
+      "Inspecter la Grotte maudite",
+      "Présenter l’indice à Daisy",
+      "Interroger Stitch puis retrouver Daisy",
+      "Assister à la discussion dans la grotte"
+    ],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "rewards": [
+      "Robe Maison des nœuds"
+    ],
+    "unknown": false
   }
 ];
