@@ -1,4 +1,4 @@
-/* Catalogue des quêtes — conserver les identifiants et l’ordre des objectifs pour les sauvegardes. */
+/* Catalogue des quêtes — identifiants et ordre des objectifs conservés. */
 window.DDV_QUESTS = [
   {
     "id": "story-welcome-to-dreamlight-valley",
@@ -527,6 +527,275 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ]
+  },
+  {
+    "id": "friendship-merlin-golden-doorknob",
+    "name": "La poignée de porte dorée",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Ramasser la poignée dorée",
+      "Montrer la poignée à Merlin",
+      "Prendre des photos avec trois villageois différents",
+      "Offrir leur cadeau favori à deux villageois",
+      "Avoir une discussion quotidienne avec deux villageois",
+      "Revoir Merlin",
+      "Réunir 500 Dreamlight",
+      "Placer Mini-Casita dans la Vallée"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir trouvé la poignée dorée"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true,
+    "quantities": [
+      null,
+      null,
+      3,
+      2,
+      2,
+      null,
+      500
+    ],
+    "rewards": [
+      "Déblocage de Mirabel et de Mini-Casita"
+    ]
+  },
+  {
+    "id": "friendship-merlin-something-comes-a-knocking",
+    "name": "Quelque chose vient frapper",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Trouver une poupée russe",
+      "Interroger Merlin",
+      "Rassembler les quatre poupées russes",
+      "Repérer l’arbre marqué d’une citrouille dans les Terres oubliées",
+      "Déposer les quatre poupées dans l’arbre",
+      "Accueillir Jack Skellington",
+      "Installer sa maison (5 000 pièces étoile)",
+      "Parler à Jack"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir trouvé une poupée russe",
+      "Accéder aux Terres oubliées"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true,
+    "quantities": [
+      null,
+      null,
+      4,
+      null,
+      4,
+      null,
+      5000
+    ],
+    "rewards": [
+      "Déblocage de Jack Skellington"
+    ]
+  },
+  {
+    "id": "friendship-merlin-between-a-skull-rock-and-a-hard-place",
+    "name": "Entre le Rocher du Crâne et l’enclume",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Récupérer l’orbe de l’Unité au Château ténébreux",
+      "Placer l’orbe dans le pilier de l’île du Crâne",
+      "Disposer les sept piliers sur leurs symboles : Amitié, Confiance, Soin, Souvenir, Amour, Courage, Pouvoir",
+      "Faire le point avec Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir accès au Château ténébreux et récupéré l’orbe de l’Unité"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true,
+    "quantities": [
+      null,
+      null,
+      7
+    ]
+  },
+  {
+    "id": "friendship-merlin-creepy-crawly-mystery",
+    "name": "Un mystère grouillant et effrayant",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Apporter un hanneton nocturne à Merlin",
+      "Recruter Timon et Pumbaa",
+      "Retrouver les trois personnages dans la bibliothèque",
+      "Élaborer un plan avec Timon et Pumbaa"
+    ],
+    "requires": [],
+    "manual": [
+      "Timon — niveau 9",
+      "Pumbaa — niveau 10",
+      "Avoir terminé leurs quêtes de niveau 7, dont Terre à terre"
+    ],
+    "characters": [
+      "Merlin",
+      "Timon",
+      "Pumbaa"
+    ],
+    "unknown": true,
+    "rewards": [
+      "Accès à L’infestation, partie 1"
+    ]
+  },
+  {
+    "id": "friendship-merlin-end-of-the-infestation",
+    "name": "La fin de l’infestation",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Retrouver Merlin dans sa bibliothèque",
+      "Réunir 32 hannetons nocturnes",
+      "Réunir 14 méga hannetons nocturnes",
+      "Réunir une reine des hannetons nocturnes",
+      "Remettre les insectes à Merlin",
+      "Installer le buffet de hannetons neutralisés",
+      "Prendre une photo",
+      "Parler à Timon et Pumbaa"
+    ],
+    "requires": [
+      "Un mystère grouillant et effrayant"
+    ],
+    "manual": [
+      "Avoir terminé les quêtes de l’infestation de Timon et Pumbaa"
+    ],
+    "characters": [
+      "Merlin",
+      "Timon",
+      "Pumbaa"
+    ],
+    "unknown": true,
+    "quantities": [
+      null,
+      32,
+      14,
+      1
+    ],
+    "resources": [
+      null,
+      "Hanneton nocturne",
+      "Méga hanneton nocturne",
+      "Reine des hannetons nocturnes"
+    ],
+    "rewards": [
+      "Récompenses de niveau 10 de Timon et Pumbaa"
+    ]
+  },
+  {
+    "id": "friendship-merlin-flying-festival",
+    "name": "Le Festival volant !",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin",
+      "Le suivre jusqu’au portail du Festival volant",
+      "Parler à Merlin près du portail ou entrer dans le portail"
+    ],
+    "requires": [],
+    "manual": [
+      "Un Festival volant saisonnier est actif"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true
+  },
+  {
+    "id": "friendship-merlin-tangled-thread",
+    "name": "Un tissu emmêlé",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Présenter à Merlin la lettre du Tisserand des royaumes ou le fil de Dreamlight",
+      "Chercher la porte fissurée au rez-de-chaussée du Château des rêves",
+      "Photographier la porte",
+      "Montrer la photo à Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir terminé Le retour d’un raton laveur (Pocahontas) OU Une vraie pagaille divine (royaume d’Hercule)"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true
+  },
+  {
+    "id": "story-merlin-making-miracles",
+    "name": "Faire des miracles",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin après la quête de Scar",
+      "Recevoir les potions d’amélioration temporaire des outils"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir terminé Nature et soin (Scar)"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": false,
+    "rewards": [
+      "Appât de pêche miraculeux",
+      "Cirage pour pioche miraculeux",
+      "Élixir de croissance miraculeux",
+      "Vernis de pelle miraculeux"
+    ]
+  },
+  {
+    "id": "story-merlin-islands-in-the-sky",
+    "name": "Des îles dans le ciel",
+    "category": "Quêtes histoires",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Lire le courrier de Merlin",
+      "Parler à Merlin",
+      "Utiliser un puits à vœux pour rejoindre l’île volante de l’Esplanade",
+      "Déplacer la bibliothèque de Dreamlight sur l’île",
+      "Décorer l’île avec cinq meubles",
+      "Retourner voir Merlin"
+    ],
+    "requires": [],
+    "manual": [
+      "Avoir reçu le courrier de Merlin"
+    ],
+    "characters": [
+      "Merlin"
+    ],
+    "unknown": true,
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      5
     ]
   }
 ];
