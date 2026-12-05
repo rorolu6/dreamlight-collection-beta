@@ -445,7 +445,7 @@ window.DDV_QUESTS = [
     ],
     "requires": [],
     "manual": [
-      "Avoir obtenu le sablier royal"
+      "Avoir atteint la fin de la quête de Jafar consacrée aux sables du sablier royal"
     ],
     "world": "Île de l’éternité",
     "category": "Quêtes amitié",
@@ -455,8 +455,9 @@ window.DDV_QUESTS = [
     ],
     "unknown": false,
     "rewards": [
-      "Table de courbage temporel",
-      "Brume (quantité à vérifier)"
+      "1 000 points d’amitié",
+      "500 Brume",
+      "Table de courbage temporel (remise pendant la quête)"
     ]
   },
   {
@@ -482,6 +483,8 @@ window.DDV_QUESTS = [
     ],
     "unknown": false,
     "rewards": [
+      "1 000 points d’amitié",
+      "1 000 Brume",
       "Améliorations des outils pour les petits débris"
     ]
   },
@@ -512,7 +515,8 @@ window.DDV_QUESTS = [
     ],
     "unknown": false,
     "rewards": [
-      "Brume (quantité à vérifier)"
+      "1 000 points d’amitié",
+      "2 000 Brume"
     ]
   },
   {
@@ -1114,18 +1118,26 @@ window.DDV_QUESTS = [
     "world": "Île de l’éternité",
     "villager": "Merlin",
     "steps": [
-      "Parler à Merlin après avoir rencontré l’hologramme de Jafar",
+      "Parler à Merlin au sujet du port",
       "Rejoindre Merlin au Château des rêves",
       "Suivre Merlin au deuxième étage jusqu’au portail",
-      "Discuter avec Merlin pour ouvrir le passage au Port de la poussière d’étoiles",
-      "Parler une dernière fois à Merlin"
+      "Franchir le portail vers le Port de la poussière d’étoiles",
+      "Parler à Merlin dans le port"
     ],
-    "requires": [],
+    "requires": [
+      "Le Château des rêves",
+      "Par ici la monnaie",
+      "Excursion de pêche",
+      "Grande réouverture de Picsou"
+    ],
     "manual": [
-      "Avoir rencontré Jafar sous forme d’hologramme"
+      "Posséder au moins une extension donnant accès au port"
     ],
     "characters": [],
-    "unknown": false
+    "unknown": false,
+    "rewards": [
+      "500 points d’amitié"
+    ]
   },
   {
     "id": "story-merlin-sunken-ruins",
@@ -1134,11 +1146,11 @@ window.DDV_QUESTS = [
     "world": "Île de l’éternité",
     "villager": "Merlin",
     "steps": [
-      "Parler à Merlin dans sa bibliothèque",
+      "Attendre la fin des recherches de Merlin, puis lui parler dans sa bibliothèque",
       "Trouver 3 flammèches dans les royaumes de Vaiana, Ratatouille ou WALL-E",
       "Trouver 4 flammèches près du puits de l’Esplanade",
       "Trouver 4 flammèches près du puits des Quais du Port antique",
-      "Apporter les flammèches à Merlin",
+      "Vérifier que les 12 flammèches sont dans l’inventaire (dont celle remise par Merlin), puis les lui apporter",
       "Suivre Merlin jusqu’aux Ruines antiques et ouvrir l’accès",
       "Entrer puis parler à Merlin",
       "Photographier le piédestal de la salle ouest",
@@ -1148,9 +1160,16 @@ window.DDV_QUESTS = [
     ],
     "requires": [],
     "manual": [
-      "Terminer Ton éternelle récompense (Jafar)"
+      "Terminer Ton éternelle récompense (Jafar)",
+      "Terminer la première quête d’amitié d’EVE",
+      "Terminer la première quête d’amitié de Gaston",
+      "Terminer la première quête d’amitié de Raiponce"
     ],
-    "characters": [],
+    "characters": [
+      "EVE",
+      "Gaston",
+      "Raiponce"
+    ],
     "unknown": false,
     "quantities": [
       null,
@@ -1177,6 +1196,10 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "rewards": [
+      "1 000 points d’amitié",
+      "500 Brume"
     ]
   },
   {
@@ -1354,7 +1377,7 @@ window.DDV_QUESTS = [
     "world": "Île de l’éternité",
     "villager": "Merlin",
     "steps": [
-      "Retourner aux Ruines antiques et parler à EVE, Gaston et Raiponce",
+      "Retrouver EVE, Gaston et Raiponce, puis terminer Incompatible, Pose de héros et Les notes justes avant de résoudre les salles des ruines",
       "Dans la salle nord, récupérer les trois bobines en brisant les rochers dans les salles nord, centrale et immergée",
       "Installer les bobines dans les niches et monter sur la dalle derrière la console",
       "Parler à EVE",
@@ -1367,10 +1390,7 @@ window.DDV_QUESTS = [
       "Descendre et rejoindre Oswald"
     ],
     "requires": [
-      "Les ruines submergées",
-      "Incompatible",
-      "Pose de héros",
-      "Les notes justes"
+      "Les ruines submergées"
     ],
     "manual": [],
     "characters": [
@@ -1404,6 +1424,10 @@ window.DDV_QUESTS = [
       null,
       null,
       null
+    ],
+    "rewards": [
+      "1 000 points d’amitié",
+      "500 Brume"
     ]
   },
   {
