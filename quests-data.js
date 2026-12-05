@@ -607,7 +607,7 @@ window.DDV_QUESTS = [
   {
     "id": "friendship-merlin-between-a-skull-rock-and-a-hard-place",
     "name": "Entre le Rocher du Crâne et l’enclume",
-    "category": "Quêtes amitié",
+    "category": "Quêtes histoires",
     "world": "Vallée",
     "villager": "Merlin",
     "steps": [
@@ -720,7 +720,8 @@ window.DDV_QUESTS = [
     "characters": [
       "Merlin"
     ],
-    "unknown": true
+    "unknown": true,
+    "event": true
   },
   {
     "id": "friendship-merlin-tangled-thread",
@@ -823,7 +824,7 @@ window.DDV_QUESTS = [
     "name": "Reliques oubliées : Livre d’histoires",
     "category": "Quêtes histoires",
     "world": "Vallée",
-    "villager": "Merlin",
+    "villager": "Mickey",
     "steps": [
       "Récupérer le livre chez Mickey",
       "Parler à Mickey de son origine"
@@ -842,7 +843,7 @@ window.DDV_QUESTS = [
     "name": "Reliques oubliées : Jouets de plage",
     "category": "Quêtes histoires",
     "world": "Vallée",
-    "villager": "Merlin",
+    "villager": "Ursula",
     "steps": [
       "Ramasser les jouets dans la grotte maudite de la Plage enchantée",
       "Interroger Ursula",
@@ -863,7 +864,7 @@ window.DDV_QUESTS = [
     "name": "Reliques oubliées : Couverture",
     "category": "Quêtes histoires",
     "world": "Vallée",
-    "villager": "Merlin",
+    "villager": "Olaf",
     "steps": [
       "Trouver la couverture dans la chambre secrète des Hauteurs glacées",
       "Parler à Olaf",
@@ -884,7 +885,7 @@ window.DDV_QUESTS = [
     "name": "Reliques oubliées : Le dessin",
     "category": "Quêtes histoires",
     "world": "Vallée",
-    "villager": "Merlin",
+    "villager": "Scar",
     "steps": [
       "Récupérer le dessin dans la grotte de Scar au Plateau ensoleillé",
       "Montrer le dessin à Scar"
@@ -4208,5 +4209,113 @@ window.DDV_QUESTS = [
       null,
       null
     ]
+  },
+  {
+    "id": "friendship-merlin-magic-of-friendship",
+    "name": "La magie de l’amitié",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Parler à Merlin",
+      "Demander à un villageois de niveau 7 ou plus de récupérer une ressource",
+      "Le lendemain, récupérer la ressource auprès de ce villageois",
+      "Retourner voir Merlin",
+      "Atteindre le niveau 10 avec un villageois",
+      "Remplir la jauge de meilleur ami par des interactions (cadeaux favoris, discussion), puis passer du temps avec ce villageois lorsque son aura est active",
+      "Revenir auprès de Merlin"
+    ],
+    "requires": [],
+    "characters": [
+      "Merlin"
+    ],
+    "manual": [],
+    "unknown": false,
+    "rewards": [],
+    "quantities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "resources": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "unknown_title": true
+  },
+  {
+    "id": "daily-merlin-valley-valentines",
+    "name": "Valentins de la Vallée : Merlin",
+    "category": "Quêtes quotidiennes",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Réunir 5 éclats de rêve",
+      "Réunir 5 fioles vides",
+      "Remettre le matériel de recherche à Merlin"
+    ],
+    "requires": [],
+    "characters": [
+      "Merlin"
+    ],
+    "manual": [
+      "L’événement Valentins de la Vallée est actif et cette mission est proposée aujourd’hui"
+    ],
+    "unknown": false,
+    "rewards": [
+      "Chocolats en forme de cœur"
+    ],
+    "quantities": [
+      5,
+      5,
+      null
+    ],
+    "resources": [
+      "Éclat de rêve",
+      "Fiole vide",
+      null
+    ],
+    "event": true,
+    "recurring": true
+  },
+  {
+    "id": "event-merlin-picture-pursuit",
+    "name": "Chasse aux photos : Merlin",
+    "category": "Quêtes amitié",
+    "world": "Vallée",
+    "villager": "Merlin",
+    "steps": [
+      "Photographier les 4 motifs de morse dans le Château des rêves : pilier à gauche de l’entrée, près de la porte secrète de Mickey, au-dessus de l’accès au port de poussière d’étoile côté gauche, pilier à droite de l’escalier au dernier étage",
+      "Retourner voir Merlin"
+    ],
+    "requires": [],
+    "characters": [
+      "Merlin"
+    ],
+    "manual": [
+      "L’événement Chasse aux photos est actif et la quête est proposée"
+    ],
+    "unknown": false,
+    "rewards": [
+      "Sac de motif (motif de Merlin en morse)"
+    ],
+    "quantities": [
+      4,
+      null
+    ],
+    "resources": [
+      null,
+      null
+    ],
+    "event": true
   }
 ];
