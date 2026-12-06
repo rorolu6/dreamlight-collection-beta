@@ -1,53 +1,17 @@
-DREAMLIGHT VALLEY COLLECTION — Correctif cumulatif 09.13.20
-Bois de Lumiel | base 09.13.19.1 + moteur 09.13.19.3
+DREAMLIGHT COLLECTION BÊTA — 09.13.21 — VALLON DES CONTES
 
-INSTALLATION GITHUB (branche main, à la racine du dépôt)
-1. Décompresser cette archive.
-2. Remplacer uniquement quests-data.js et quests.js par les fichiers fournis.
-3. Dans le fichier index.html déjà présent dans le dépôt, utiliser le crayon
-   d'édition et remplacer les valeurs v= des deux scripts par 191320 :
-      quests-data.js?v=191320
-      quests.js?v=191320
-   Modifier le texte « Web — bêta 09.13.19.3 » (ou le numéro affiché actuel)
-   en « Web — bêta 09.13.20 ».
-   Ne pas remplacer index.html par une ancienne copie : le fichier actuellement
-   déployé n'a pas pu être comparé à la copie locale 09.13.18.
-4. Commit/push, vérifier le déploiement GitHub Pages et rafraîchir la page.
-5. Dans Mes univers, activer Bois de Lumiel. Désactiver « masquer terminées »
-   si nécessaire. Vérifier les 19 quêtes d'histoire (commerce inclus) et les
-   13 quêtes d'amitié de l'extension.
+Base : correctif 09.13.20 Bois de Lumiel.
+Remplacer quests-data.js et quests.js à la racine du dépôt.
+Dans index.html ACTUEL, mettre à jour les références de scripts :
+  quests-data.js?v=191321
+  quests.js?v=191321
+  Web — bêta 09.13.21 (numéro affiché)
+Ne pas remplacer index.html par une ancienne version.
 
-CONTENU
-- 141 quêtes précédentes conservées à l'identique, 32 nouvelles = 173.
-- 718 nouveaux objectifs, dont 289 compteurs de quantité.
-- 18 quêtes de la trame principale et 1 quête de commerce.
-- Amitié : Winnie 5 (dont La nouvelle expédition), Bourriquet 4, Porcinet 4.
-- Miniatures et regroupements par villageois de la .19.3 conservés.
-- Pas de modification des autres modules, du stockage ou de la sauvegarde.
+225 quêtes au total : les 173 précédentes sont inchangées ; 52 nouvelles, dont 29 d’histoire, 21 d’amitié des cinq villageois et 2 secrètes. 945 nouveaux objectifs et 255 compteurs.
+Le Port des mondes multiples conserve son identifiant et peut apparaître avec le filtre Vallon des contes, sans doublon lorsque les deux extensions sont cochées.
+Les épreuves des Trois Petits Cochons et des trois fées se répercutent automatiquement sur les objectifs correspondants de la quête principale ; validation manuelle conservée.
 
-SOURCES ET LIMITES
-- Archives françaises Neko'Antre fournies : histoire et amitié des 3 villageois.
-- Archives Wiki anglaises fournies : inventaire de Lumiel et The New Expedition.
-- Objectifs reformulés en checklists, avec quantités distinctes. Les suggestions
-  facultatives restent dans les descriptions, sans bloquer la progression.
-- La nouvelle expédition : titre retenu, objectifs et noms des objets traduits
-  depuis l'anglais ; terminologie exacte à confirmer en jeu. Le prérequis de la
-  quête finale de Tigrou est manuel tant que cette quête n'est pas au catalogue.
-- Première quête de Bourriquet et de Porcinet : niveau exact non confirmé,
-  aucun niveau arbitraire imposé. Déblocage du personnage requis.
-- Croquis : Commerce des bois : les seules étapes documentées dans le guide
-  français fourni sont reprises ; détail exhaustif à confirmer.
-- Donneurs des quêtes d'histoire affectés selon les personnages centraux du
-  guide ; certaines attributions restent à confirmer en jeu.
-- Les compteurs utilisent le moteur existant (validation manuelle et boutons
-  +/-), ils ne lisent pas directement l'inventaire du jeu.
+Sources : archives fournies IGN, Neko’Antre, Dreamlight Valley Wiki et jeuxvideo.com. Objectifs adaptés en checklist. Quelques titres/attributions et détails de guides restent à confirmer en jeu ; notamment la mini-quête des Trois Petits Cochons (titre provisoire) et A Hoot and a Half (titre anglais conservé). Les donneurs non jouables (Codicole, vitraux des fées) n’ont pas de portrait dans le catalogue des villageois. Les quantités non précisées restent sans compteur. Les guides français résument certaines étapes ; exhaustivité des objectifs officiels non garantie. Certains prérequis sont manuels.
 
-TESTS EFFECTUES
-- Syntaxe Node.js des deux scripts : OK.
-- 173 identifiants de quête uniques ; 141 objets historiques inchangés : OK.
-- 32 nouvelles quêtes, 718 objectifs et 289 compteurs : OK.
-- Alignement des objectifs, quantités et identifiants stables : OK.
-- Références des nouveaux prérequis internes présentes : OK.
-- Filtre Bois de Lumiel : nom exact du catalogue d'univers ; 32 entrées : OK.
-- Portraits Winnie/Bourriquet/Porcinet/Dingo présents dans l'archive de référence : OK.
-- Tests sur iPad, rendu réel et déploiement GitHub Pages : non effectués.
+Contrôles : syntaxe JavaScript, intégrité ZIP, identifiants uniques, tableaux d’objectifs et compteurs alignés, références des nouvelles quêtes et absence de cycle dans les dépendances de fin, conservation intégrale des 173 anciennes entrées. Pas de test navigateur/iPad ni modification de GitHub ou de sauvegarde.
