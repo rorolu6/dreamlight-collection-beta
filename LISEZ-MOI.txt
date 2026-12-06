@@ -1,13 +1,8 @@
-09.13.24 — Vallée : histoire et premier lot de villageois
-
-Remplacer quests-data.js et quests.js à la racine. Dans index.html : v=191324 pour les deux scripts, version affichée Web — bêta 09.13.24.
-
-Catalogue : 331 quêtes (+20), dont 45 quêtes d’histoire de la Vallée, concordant avec l’inventaire Wiki archivé. 311 identifiants historiques préservés, ainsi que les identifiants d’objectifs et leur correspondance historique. 23 anciennes fiches ajustées.
-
-Audit : guides Neko’Antre de Merlin, Mickey, Minnie, Donald, Daisy, Dingo, Picsou, histoire principale et guides de déblocage transmis ; inventaire Quests et Merlin Wiki ; pages complémentaires du Wiki pour les récompenses, Flower Power, Developed Decorating, Remembering Old Times, A Garden in the Desert et The Ones That Got Away.
-
-Minnie : 10 de chaque matériau depuis la 1.25, contrairement à l’ancien guide français. Les quêtes en cours anciennes peuvent différer.
-Le pouvoir des fleurs : deux collectes, choix du destinataire. Sous-quêtes de reliques : démarrage de la principale et validation automatique des quatre sous-quêtes. Deux intitulés français restent non confirmés (Developed Decorating, Village Project: Gear Loose and Fancy Free), affichés en anglais.
-Les prérequis vers Sulli, les royaumes, Timon/Pumbaa, Pocahontas, Hercule, Kristoff, etc. restent manuels tant que les fiches correspondantes ne sont pas intégrées. Les événements saisonniers, quêtes secrètes globales et récurrentes sont reportés à l’audit final. Certaines récompenses non renseignées et quantités divergentes restent à confirmer. Les guides sont des résumés, pas une transcription exhaustive du journal de jeu.
-
-Contrôles : syntaxe JS, unicité des IDs, conservation des objectifs historiques, références résolues, absence de cycles des prérequis de fin. Pas de test navigateur/iPad ni de déploiement GitHub effectué.
+09.13.25 — La Petite Sirène et La Reine des neiges
+Remplacer quests-data.js et quests.js à la racine (correctif cumulatif depuis 09.13.24).
+index.html : quests-data.js?v=191325 ; quests.js?v=191325 ; Web — bêta 09.13.25.
+55 nouvelles fiches : 48 quêtes (dont 8 payantes, 4 du royaume et 4 du musée), 7 suivis de collections indépendants.
+Les 331 identifiants et identifiants d'objectifs précédents sont conservés. Deux anciennes fiches ajustées : Questions à Daisy (lien automatique vers Kristoff) et Les hiboux de la Reliure (titre français).
+Les lots de rêve sont consultables mais non modifiables sans activation dans Filtres et tris. Le choix est propre à chaque sauvegarde, désactivé par défaut. Les bonus Deluxe restent indépendants. Les sept fiches musée sont dans une catégorie séparée, hors compteur global des quêtes.
+Sources : 13 archives utilisateur (Neko’Antre et Dreamlight Valley Wiki), inventaire Quests déjà archivé. Les guides français résument les objectifs ; les récompenses absentes et les niveaux/prérequis non précisés restent non renseignés ou manuels. Les quantités du musée sont celles du guide, non vérifiées en jeu ; les variantes florales bicolores sont regroupées. A Holiday Treat for Olaf reste en anglais. Le lien avec Sulli et Jack sera automatisable lors de leurs lots. Les quêtes événementielles seront auditées à la fin. Les autres lots de rêve seront ajoutés à leurs lots respectifs.
+Tests : syntaxe JavaScript, intégrité ZIP, identifiants, correspondance noms des villageois et références des nouvelles quêtes vérifiés ; pas de test réel sur iPad, ni de modification directe GitHub.
