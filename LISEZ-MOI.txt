@@ -1,7 +1,19 @@
-09.13.28 — Aladdin, Alice au pays des merveilles et Cendrillon
+Dreamlight Collection — bêta 09.13.29
+Encanto, Hercule, Vice-Versa et La Princesse et la Grenouille
 
-516 fiches (509 quêtes hors fiches musée) ; +35 fiches ; 7199 objectifs ; +524 objectifs ; +150 compteurs ; 481 identifiants préservés ; 3 anciennes fiches modifiées.
+Remplacer quests-data.js et quests.js à la racine du dépôt.
+Dans index.html, actualiser les paramètres de cache : quests-data.js?v=191329 et quests.js?v=191329.
+Version affichée : Web — bêta 09.13.29.
 
-Installation : remplacer quests-data.js et quests.js à la racine. Dans index.html, actualiser les paramètres ?v=191328 pour les deux scripts, ainsi que Web — bêta 09.13.28. Ne pas supprimer la sauvegarde.
+550 fiches (33 nouvelles quêtes officielles et une fiche secret Bing Bong), 7912 objectifs (697 nouveaux), 210 compteurs numériques dans les nouvelles fiches.
+516 anciens identifiants de fiches et d'objectifs préservés ; seul le prérequis alternatif de Merlin est enrichi, avec validation automatique si Une vraie pagaille divine est terminée. La validation manuelle reste possible pour Pocahontas, à raccorder lors de son lot.
+La lettre d'Antonio est classée dans l'Île de l'Éternité. Bing Bong est classé dans Secrets des royaumes et exclu du total de quêtes permanentes.
 
-24 quêtes d’amitié, 10 quêtes de royaume, déblocage de Cendrillon. Les titres des royaumes restent en anglais faute de titres français dans les archives ; découpage selon le wiki, à contrôler en jeu. Les conditions exactes non indiquées dans les guides, récompenses manquantes, éventuelles alternatives sans DLC et quêtes secrètes/événementielles restent à auditer. Les anciennes quêtes Mannequin maniaque, Chaos en cuisine, Chatastrophe et Campagne de Jasmine ne sont pas dupliquées. Raccordements de Mannequin maniaque, Un livre perdu et Campagne de Jasmine. Moteur conservé de la 09.13.27. Aucun test visuel en navigateur/iPad.
+Sources : neuf guides HTML Neko'Antre fournis par Aude, index Quests du Dreamlight Valley Wiki déjà archivé. Compléments web (Tiana, Antonio) :
+https://dreamlightvalleywiki.com/Back_from_the_Bayou
+https://dreamlightvalleywiki.com/Little_Louis%27s_Big_Break
+https://dreamlightvalleywiki.com/Dreamlight_Gastronomy
+https://dreamlightvalleywiki.com/Villagers_on_Parade
+https://dreamlightvalleywiki.com/A_Letter_for_Antonio
+
+Vérifications : node --check sur les deux JS, unicité des IDs, objectifs et anciennes positions sauvegardés, dépendances nommées nouvelles résolues, absence de cycle parmi les nouvelles quêtes. Pas de test sur iPad ni en jeu. Certaines récompenses, quantités non explicitées par les guides et prérequis restent à confirmer ; les titres français des récompenses traduites du wiki sont descriptifs. Sweet Sweet Retirement conservé en anglais. Quêtes événementielles réservées à l'audit final.
