@@ -1,19 +1,5 @@
-Dreamlight Collection — bêta 09.13.29
-Encanto, Hercule, Vice-Versa et La Princesse et la Grenouille
-
-Remplacer quests-data.js et quests.js à la racine du dépôt.
-Dans index.html, actualiser les paramètres de cache : quests-data.js?v=191329 et quests.js?v=191329.
-Version affichée : Web — bêta 09.13.29.
-
-550 fiches (33 nouvelles quêtes officielles et une fiche secret Bing Bong), 7912 objectifs (697 nouveaux), 210 compteurs numériques dans les nouvelles fiches.
-516 anciens identifiants de fiches et d'objectifs préservés ; seul le prérequis alternatif de Merlin est enrichi, avec validation automatique si Une vraie pagaille divine est terminée. La validation manuelle reste possible pour Pocahontas, à raccorder lors de son lot.
-La lettre d'Antonio est classée dans l'Île de l'Éternité. Bing Bong est classé dans Secrets des royaumes et exclu du total de quêtes permanentes.
-
-Sources : neuf guides HTML Neko'Antre fournis par Aude, index Quests du Dreamlight Valley Wiki déjà archivé. Compléments web (Tiana, Antonio) :
-https://dreamlightvalleywiki.com/Back_from_the_Bayou
-https://dreamlightvalleywiki.com/Little_Louis%27s_Big_Break
-https://dreamlightvalleywiki.com/Dreamlight_Gastronomy
-https://dreamlightvalleywiki.com/Villagers_on_Parade
-https://dreamlightvalleywiki.com/A_Letter_for_Antonio
-
-Vérifications : node --check sur les deux JS, unicité des IDs, objectifs et anciennes positions sauvegardés, dépendances nommées nouvelles résolues, absence de cycle parmi les nouvelles quêtes. Pas de test sur iPad ni en jeu. Certaines récompenses, quantités non explicitées par les guides et prérequis restent à confirmer ; les titres français des récompenses traduites du wiki sont descriptifs. Sweet Sweet Retirement conservé en anglais. Quêtes événementielles réservées à l'audit final.
+Dreamlight Collection — bêta 09.13.30
+Remplacer quests-data.js et quests.js à la racine (moteur inchangé). Dans index.html : quests-data.js?v=191330, quests.js?v=191330 ; Web — bêta 09.13.30.
+592 fiches, 583 quêtes recensées hors suivis complémentaires ; 42 nouvelles fiches, 609 objectifs, 175 compteurs, 8521 objectifs au total. 550 anciens IDs et objectifs conservés. Raccordements : Villageois du mois, Jeux d’entraînement, fête de Mushu, Rocher du Crâne, prérequis alternatif de Merlin.
+Sources : 10 guides HTML Neko’Antre fournis et index Quests du Dreamlight Valley Wiki archivé. Compléments pour séparer les quêtes de Mulan et L’Oublié : https://dreamlightvalleywiki.com/A_Defender%27s_Training ; https://dreamlightvalleywiki.com/Training_Treasures ; https://dreamlightvalleywiki.com/Clearing_the_Road ; https://dreamlightvalleywiki.com/Protecting_the_Camp ; https://dreamlightvalleywiki.com/A_Forgotten_Name.
+Trésors d’entraînement est une quête officielle (pas un secret hors journal). Carte d’accès classée Secrets des royaumes. Les titres anglais des royaumes sont conservés lorsque le titre FR n’est pas établi. Le titre du défi de Buzz est descriptif. Certaines récompenses, quantités et prérequis secondaires restent à confirmer. Un nom oublié : délai contradictoire entre guides ; condition Poetic License encore manuelle jusqu’au lot de L’Oublié. Pas de test navigateur/iPad ni en jeu. Contrôles : syntaxe JS, IDs, longueurs, références nouvelles, absence de cycles des prérequis de complétion des nouvelles fiches, intégrité ZIP.
