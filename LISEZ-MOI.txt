@@ -1,17 +1,7 @@
-DREAMLIGHT COLLECTION BÊTA — 09.13.22 — MER DES SOUVENIRS
-
-Base : correctif 09.13.21 Vallon des contes.
-Remplacer quests-data.js et quests.js à la racine du dépôt.
-Dans index.html ACTUEL, mettre à jour les références de scripts :
-  quests-data.js?v=191322
-  quests.js?v=191322
-  Web — bêta 09.13.22 (numéro affiché)
-Ne pas remplacer index.html par une ancienne version.
-
-270 entrées au catalogue, dont les 225 précédentes inchangées. Mer des souvenirs : 24 quêtes d’histoire (dont 10 échos engloutis), 20 quêtes d’amitié (4 par villageois), 1 quête bonus Deluxe d’Ariel. 609 objectifs ajoutés, 76 compteurs numériques. Les 10 échos sont associés aux quêtes principales avec validation automatique de l’objectif correspondant ; le suivi manuel reste possible.
-
-Dans Filtres et tris, cocher « Inclure la quête Deluxe — Mer des souvenirs » si l’édition correspondante est possédée. Cette préférence est enregistrée par partie. Sans Deluxe, le filtre Mer des souvenirs recense 44 quêtes ; avec Deluxe, 45. La quête d’Ariel demande également de confirmer la possession et la récupération du courrier.
-
-Sources : archives fournies Output Lag (histoire, amitié, échos, Gardiennes, Undersea Reunion), Wiki FR des cinq villageois et Wiki EN Worst! Pirates! Ever! Les titres français non attestés sont provisoires ; certains lieux et ressources conservent leur nom anglais pour éviter une fausse traduction officielle. Les guides généralistes condensent certaines étapes : la checklist ne garantit pas la reproduction exacte du journal de jeu, et plusieurs recettes/quantités restent à vérifier. Les niveaux approximatifs d’ouverture ne bloquent pas automatiquement les quêtes. Les épreuves des Gardiennes se valident au seuil requis, pas en imposant toutes les énigmes ; le seuil exact de Résilience reste à confirmer et se valide manuellement.
-
-Contrôles : syntaxe JavaScript des deux fichiers, identifiants uniques, tableaux d’objectifs alignés, références et dépendances sans cycle de fin, conservation intégrale des 225 anciennes entrées, présence des fichiers portraits dans l’archive d’origine. Test de rendu simulé Node : filtre Mer des souvenirs 44/45, activation/désactivation Deluxe persistante, blocage et disponibilité d’un écho. Aucun test visuel réel dans Safari/iPad, aucun changement de GitHub ou de sauvegarde.
+09.13.23 — Montagnes de Florespérance
+Remplacer quests-data.js et quests.js à la racine. Dans index.html, passer les deux paramètres de cache à v=191323 et l’affichage à Web — bêta 09.13.23.
+311 entrées (41 nouvelles, une fiche Blanche-Neige complétée avec son ID conservé). La nouvelle expédition est raccordée à Une journée tigrifique.
+Les quêtes de la foire et les mini-épreuves de Tigrou ont une validation automatique des objectifs parents avec possibilité de correction manuelle.
+Sven : filtre indépendant Deluxe/Ultimate, désactivé par défaut sauf progression déjà présente. Niveaux des montures : prérequis manuels (pas de synchronisation avec les montures du jeu).
+Sources : archives françaises Neko’Antre et archives anglaises Dreamlight Valley Wiki fournies. Intitulés de certaines annexes traduits, non confirmés en jeu. Les étapes sont reformulées à partir des guides ; certains détails non documentés restent à contrôler. Les attributions de quêtes d’histoire suivent les interlocuteurs du guide.
+Tests : structure, identifiants, dépendances et syntaxe JavaScript ; pas de test réel sur iPad.
