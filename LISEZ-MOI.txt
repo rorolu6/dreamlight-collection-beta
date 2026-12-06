@@ -1,7 +1,13 @@
-09.13.23 — Montagnes de Florespérance
-Remplacer quests-data.js et quests.js à la racine. Dans index.html, passer les deux paramètres de cache à v=191323 et l’affichage à Web — bêta 09.13.23.
-311 entrées (41 nouvelles, une fiche Blanche-Neige complétée avec son ID conservé). La nouvelle expédition est raccordée à Une journée tigrifique.
-Les quêtes de la foire et les mini-épreuves de Tigrou ont une validation automatique des objectifs parents avec possibilité de correction manuelle.
-Sven : filtre indépendant Deluxe/Ultimate, désactivé par défaut sauf progression déjà présente. Niveaux des montures : prérequis manuels (pas de synchronisation avec les montures du jeu).
-Sources : archives françaises Neko’Antre et archives anglaises Dreamlight Valley Wiki fournies. Intitulés de certaines annexes traduits, non confirmés en jeu. Les étapes sont reformulées à partir des guides ; certains détails non documentés restent à contrôler. Les attributions de quêtes d’histoire suivent les interlocuteurs du guide.
-Tests : structure, identifiants, dépendances et syntaxe JavaScript ; pas de test réel sur iPad.
+09.13.24 — Vallée : histoire et premier lot de villageois
+
+Remplacer quests-data.js et quests.js à la racine. Dans index.html : v=191324 pour les deux scripts, version affichée Web — bêta 09.13.24.
+
+Catalogue : 331 quêtes (+20), dont 45 quêtes d’histoire de la Vallée, concordant avec l’inventaire Wiki archivé. 311 identifiants historiques préservés, ainsi que les identifiants d’objectifs et leur correspondance historique. 23 anciennes fiches ajustées.
+
+Audit : guides Neko’Antre de Merlin, Mickey, Minnie, Donald, Daisy, Dingo, Picsou, histoire principale et guides de déblocage transmis ; inventaire Quests et Merlin Wiki ; pages complémentaires du Wiki pour les récompenses, Flower Power, Developed Decorating, Remembering Old Times, A Garden in the Desert et The Ones That Got Away.
+
+Minnie : 10 de chaque matériau depuis la 1.25, contrairement à l’ancien guide français. Les quêtes en cours anciennes peuvent différer.
+Le pouvoir des fleurs : deux collectes, choix du destinataire. Sous-quêtes de reliques : démarrage de la principale et validation automatique des quatre sous-quêtes. Deux intitulés français restent non confirmés (Developed Decorating, Village Project: Gear Loose and Fancy Free), affichés en anglais.
+Les prérequis vers Sulli, les royaumes, Timon/Pumbaa, Pocahontas, Hercule, Kristoff, etc. restent manuels tant que les fiches correspondantes ne sont pas intégrées. Les événements saisonniers, quêtes secrètes globales et récurrentes sont reportés à l’audit final. Certaines récompenses non renseignées et quantités divergentes restent à confirmer. Les guides sont des résumés, pas une transcription exhaustive du journal de jeu.
+
+Contrôles : syntaxe JS, unicité des IDs, conservation des objectifs historiques, références résolues, absence de cycles des prérequis de fin. Pas de test navigateur/iPad ni de déploiement GitHub effectué.
