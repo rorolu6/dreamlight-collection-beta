@@ -1,1 +1,3 @@
-Catalogue préparatoire, non intégré au module existant. Ne remplace aucun fichier de la bêta. Les noms marqués a_verifier sont en anglais. Les tarifs et niveaux ne sont pas encore intégrés. Sources : Dreamlight Valley Wiki et My Dreamlight Valley, archives du 4 décembre 2026.
+09.13.19.1 — Correctif du filtre des univers
+Remplacer quests-data.js et quests.js à la racine.
+Dans index.html actuel, remplacer uniquement les paramètres v= des scripts quests-data.js et quests.js par 1913191, et le numéro affiché Web — bêta par 09.13.19.1. Ne pas remplacer index.html par une ancienne copie.
