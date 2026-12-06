@@ -1,1 +1,1 @@
-Remplacer uniquement quests.js à la racine. Dans index.html, actualiser le paramètre de cache de quests.js (v=1913192) et le numéro affiché (09.13.19.2). Ne pas modifier quests-data.js.
+Remplacer quests.js à la racine. Dans index.html, actualiser le paramètre de cache de quests.js à v=1913193 et la version affichée à 09.13.19.3. Ne pas remplacer quests-data.js. Inclut les miniatures de la 09.13.19.2.
