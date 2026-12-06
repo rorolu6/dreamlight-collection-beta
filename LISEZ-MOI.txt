@@ -1,17 +1,17 @@
-DREAMLIGHT COLLECTION BÊTA — 09.13.21 — VALLON DES CONTES
+DREAMLIGHT COLLECTION BÊTA — 09.13.22 — MER DES SOUVENIRS
 
-Base : correctif 09.13.20 Bois de Lumiel.
+Base : correctif 09.13.21 Vallon des contes.
 Remplacer quests-data.js et quests.js à la racine du dépôt.
 Dans index.html ACTUEL, mettre à jour les références de scripts :
-  quests-data.js?v=191321
-  quests.js?v=191321
-  Web — bêta 09.13.21 (numéro affiché)
+  quests-data.js?v=191322
+  quests.js?v=191322
+  Web — bêta 09.13.22 (numéro affiché)
 Ne pas remplacer index.html par une ancienne version.
 
-225 quêtes au total : les 173 précédentes sont inchangées ; 52 nouvelles, dont 29 d’histoire, 21 d’amitié des cinq villageois et 2 secrètes. 945 nouveaux objectifs et 255 compteurs.
-Le Port des mondes multiples conserve son identifiant et peut apparaître avec le filtre Vallon des contes, sans doublon lorsque les deux extensions sont cochées.
-Les épreuves des Trois Petits Cochons et des trois fées se répercutent automatiquement sur les objectifs correspondants de la quête principale ; validation manuelle conservée.
+270 entrées au catalogue, dont les 225 précédentes inchangées. Mer des souvenirs : 24 quêtes d’histoire (dont 10 échos engloutis), 20 quêtes d’amitié (4 par villageois), 1 quête bonus Deluxe d’Ariel. 609 objectifs ajoutés, 76 compteurs numériques. Les 10 échos sont associés aux quêtes principales avec validation automatique de l’objectif correspondant ; le suivi manuel reste possible.
 
-Sources : archives fournies IGN, Neko’Antre, Dreamlight Valley Wiki et jeuxvideo.com. Objectifs adaptés en checklist. Quelques titres/attributions et détails de guides restent à confirmer en jeu ; notamment la mini-quête des Trois Petits Cochons (titre provisoire) et A Hoot and a Half (titre anglais conservé). Les donneurs non jouables (Codicole, vitraux des fées) n’ont pas de portrait dans le catalogue des villageois. Les quantités non précisées restent sans compteur. Les guides français résument certaines étapes ; exhaustivité des objectifs officiels non garantie. Certains prérequis sont manuels.
+Dans Filtres et tris, cocher « Inclure la quête Deluxe — Mer des souvenirs » si l’édition correspondante est possédée. Cette préférence est enregistrée par partie. Sans Deluxe, le filtre Mer des souvenirs recense 44 quêtes ; avec Deluxe, 45. La quête d’Ariel demande également de confirmer la possession et la récupération du courrier.
 
-Contrôles : syntaxe JavaScript, intégrité ZIP, identifiants uniques, tableaux d’objectifs et compteurs alignés, références des nouvelles quêtes et absence de cycle dans les dépendances de fin, conservation intégrale des 173 anciennes entrées. Pas de test navigateur/iPad ni modification de GitHub ou de sauvegarde.
+Sources : archives fournies Output Lag (histoire, amitié, échos, Gardiennes, Undersea Reunion), Wiki FR des cinq villageois et Wiki EN Worst! Pirates! Ever! Les titres français non attestés sont provisoires ; certains lieux et ressources conservent leur nom anglais pour éviter une fausse traduction officielle. Les guides généralistes condensent certaines étapes : la checklist ne garantit pas la reproduction exacte du journal de jeu, et plusieurs recettes/quantités restent à vérifier. Les niveaux approximatifs d’ouverture ne bloquent pas automatiquement les quêtes. Les épreuves des Gardiennes se valident au seuil requis, pas en imposant toutes les énigmes ; le seuil exact de Résilience reste à confirmer et se valide manuellement.
+
+Contrôles : syntaxe JavaScript des deux fichiers, identifiants uniques, tableaux d’objectifs alignés, références et dépendances sans cycle de fin, conservation intégrale des 225 anciennes entrées, présence des fichiers portraits dans l’archive d’origine. Test de rendu simulé Node : filtre Mer des souvenirs 44/45, activation/désactivation Deluxe persistante, blocage et disponibilité d’un écho. Aucun test visuel réel dans Safari/iPad, aucun changement de GitHub ou de sauvegarde.
