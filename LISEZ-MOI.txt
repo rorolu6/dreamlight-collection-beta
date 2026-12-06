@@ -1,3 +1,1 @@
-09.13.19.1 — Correctif du filtre des univers
-Remplacer quests-data.js et quests.js à la racine.
-Dans index.html actuel, remplacer uniquement les paramètres v= des scripts quests-data.js et quests.js par 1913191, et le numéro affiché Web — bêta par 09.13.19.1. Ne pas remplacer index.html par une ancienne copie.
+Remplacer uniquement quests.js à la racine. Dans index.html, actualiser le paramètre de cache de quests.js (v=1913192) et le numéro affiché (09.13.19.2). Ne pas modifier quests-data.js.
