@@ -1,0 +1,1 @@
+Correctif saison 26 — à fusionner à la racine de la bêta du 6 décembre. Ne supprimer aucun fichier existant. Remplacer index.html, shell.js, starpath/index.html, starpath/data.js et ajouter starpath/art/season26/. Ancienne saison conservée. Semaines 2–7 à compléter. Traductions provisoires et divergences des sources à vérifier en jeu.
